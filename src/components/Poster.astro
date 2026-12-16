@@ -1,0 +1,219 @@
+---
+import type { ImageMetadata } from 'astro';
+import { Image } from 'astro:assets';
+import { hash, type Film } from '../lib/goya';
+
+interface Props {
+	film: Film;
+	/** Activa la transición compartida entre páginas (debe ser único por página). */
+	transition?: boolean;
+	/** Ancho aproximado en px al que se mostrará, para optimizar el póster real. */
+	width?: number;
+	/** Atributo `sizes`: ancho real en pantalla, para no descargar más píxeles de los necesarios. */
+	sizes?: string;
+	loading?: 'lazy' | 'eager';
+	/** Imagen principal de la página: se descarga con prioridad alta. */
+	priority?: boolean;
+	class?: string;
+}
+
+const {
+	film,
+	transition = false,
+	width = 400,
+	sizes = `${width}px`,
+	priority = false,
+	loading = priority ? 'eager' : 'lazy',
+	class: className,
+} = Astro.props;
+
+// Si existe src/assets/posters/<slug>.(jpg|png|webp|avif) se usa el póster real;
+// si no, se compone un cartel tipográfico a partir del título.
+const posters = import.meta.glob<{ default: ImageMetadata }>(
+	'../assets/posters/*.{jpg,jpeg,png,webp,avif}',
+	{ eager: true },
+);
+const image = Object.entries(posters).find(
+	([path]) => path.split('/').pop()?.replace(/\.[^.]+$/, '') === film.slug,
+)?.[1].default;
+
+const palettes = [
+	{ a: '#7d0f20', b: '#1c0508', accent: '#f0dcae' }, // terciopelo rojo
+	{ a: '#4a0d1c', b: '#0f0507', accent: '#e9b872' }, // burdeos
+	{ a: '#1f2a44', b: '#07090f', accent: '#d8b36a' }, // noche americana
+	{ a: '#17382f', b: '#050b09', accent: '#e3c98a' }, // verde botella
+	{ a: '#3b1d3f', b: '#0b060c', accent: '#e7b6a0' }, // ciruela
+	{ a: '#5a3a12', b: '#0e0903', accent: '#f4e3bd' }, // ámbar
+	{ a: '#0f3b45', b: '#03090b', accent: '#e8c17a' }, // petróleo
+	{ a: '#2b2623', b: '#080706', accent: '#d8b36a' }, // carbón
+];
+
+const seed = hash(film.pelicula);
+const palette = palettes[seed % palettes.length];
+const spotX = 20 + ((seed >>> 3) % 60);
+const variant = (seed >>> 7) % 2 === 0 ? 'bottom' : 'center';
+
+// Tamaño del título en unidades de contenedor: lo limita tanto la longitud
+// total como la palabra más larga, para que nunca desborde el cartel.
+const longestWord = Math.max(...film.pelicula.split(/\s+/).map((word) => word.length));
+const byLength =
+	film.pelicula.length <= 8 ? 20 : film.pelicula.length <= 16 ? 15 : film.pelicula.length <= 28 ? 11.5 : 9;
+const titleSize = Math.min(byLength, 80 / (longestWord * 0.64)).toFixed(2);
+
+const style = [
+	`--a:${palette.a}`,
+	`--b:${palette.b}`,
+	`--accent:${palette.accent}`,
+	`--spot-x:${spotX}%`,
+	`--title-size:${titleSize}cqw`,
+	transition ? `view-transition-name:poster-${film.slug}` : '',
+]
+	.filter(Boolean)
+	.join(';');
+---
+
+<div class:list={['poster', `poster--${variant}`, className]} style={style}>
+	{
+		image ? (
+			<Image
+				src={image}
+				alt={`Póster de ${film.pelicula}`}
+				width={width}
+				height={Math.round(width * 1.5)}
+				widths={[Math.round(width * 0.625), width, Math.round(width * 1.5), width * 2]}
+				sizes={sizes}
+				quality={70}
+				fit="cover"
+				loading={loading}
+				fetchpriority={priority ? 'high' : undefined}
+				class="poster__image"
+			/>
+		) : (
+			<div class="poster__art" aria-hidden="true">
+				<p class="poster__top">
+					<span>Goya 2027</span>
+					<span>N.º {film.posicion}</span>
+				</p>
+				<p class="poster__title">{film.pelicula}</p>
+				<p class="poster__bottom">
+					<span class="poster__count">{film.nominaciones}</span>
+					<span>{film.nominaciones === 1 ? 'nominación' : 'nominaciones'}</span>
+				</p>
+			</div>
+		)
+	}
+</div>
+
+<style>
+	.poster {
+		container-type: inline-size;
+		position: relative;
+		aspect-ratio: 2 / 3;
+		overflow: hidden;
+		border-radius: 3px;
+		background-color: var(--b);
+		background-image:
+			radial-gradient(120% 70% at var(--spot-x) 0%, color-mix(in srgb, var(--a) 100%, white 12%) 0%, transparent 62%),
+			linear-gradient(170deg, var(--a) 0%, var(--b) 78%);
+		box-shadow:
+			0 1px 0 rgb(255 255 255 / 0.08) inset,
+			0 0 0 1px rgb(255 255 255 / 0.06),
+			0 24px 40px -22px rgb(0 0 0 / 0.9);
+	}
+
+	/* Grano de película */
+	.poster::after {
+		content: '';
+		position: absolute;
+		inset: 0;
+		pointer-events: none;
+		opacity: 0.16;
+		mix-blend-mode: overlay;
+		background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+	}
+
+	.poster__image {
+		position: absolute;
+		inset: 0;
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+	}
+
+	.poster__art {
+		position: absolute;
+		inset: 0;
+		display: flex;
+		flex-direction: column;
+		padding: 8cqw;
+		color: var(--color-cream);
+	}
+
+	/* Marco fino interior, como los carteles clásicos */
+	.poster__art::before {
+		content: '';
+		position: absolute;
+		inset: 3.5cqw;
+		border: 1px solid color-mix(in srgb, var(--accent) 38%, transparent);
+		border-radius: 1px;
+		pointer-events: none;
+	}
+
+	.poster__top,
+	.poster__bottom {
+		display: flex;
+		justify-content: space-between;
+		align-items: baseline;
+		gap: 2cqw;
+		font-size: max(4.2cqw, 8px);
+		font-weight: 600;
+		letter-spacing: 0.22em;
+		text-transform: uppercase;
+		color: var(--accent);
+	}
+
+	.poster__title {
+		margin-block: auto;
+		font-family: var(--font-display);
+		font-size: var(--title-size);
+		font-weight: 800;
+		line-height: 0.98;
+		letter-spacing: -0.015em;
+		text-wrap: balance;
+		overflow-wrap: break-word;
+		text-shadow: 0 2px 18px rgb(0 0 0 / 0.45);
+	}
+
+	.poster--center .poster__title {
+		text-align: center;
+		font-style: italic;
+		font-weight: 700;
+	}
+
+	.poster--bottom .poster__title {
+		margin-bottom: 7cqw;
+	}
+
+	.poster--center .poster__top,
+	.poster--center .poster__bottom {
+		justify-content: center;
+	}
+
+	.poster--center .poster__top span:last-child {
+		display: none;
+	}
+
+	.poster__bottom {
+		justify-content: flex-start;
+		letter-spacing: 0.18em;
+	}
+
+	.poster__count {
+		font-family: var(--font-display);
+		font-size: 11cqw;
+		font-weight: 700;
+		letter-spacing: 0;
+		line-height: 1;
+		color: var(--color-cream);
+	}
+</style>

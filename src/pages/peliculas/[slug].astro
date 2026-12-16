@@ -1,0 +1,257 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Backdrop from '../../components/Backdrop.astro';
+import Poster from '../../components/Poster.astro';
+import Trailer from '../../components/Trailer.astro';
+import {
+	awardsLabel,
+	categorySlug,
+	countryName,
+	films,
+	listFormat,
+	nominationsLabel,
+	peopleOf,
+	shortCategory,
+	slugify,
+	type Film,
+} from '../../lib/goya';
+
+export function getStaticPaths() {
+	return films.map((film, index) => ({
+		params: { slug: film.slug },
+		props: { film, prev: films[index - 1], next: films[index + 1] },
+	}));
+}
+
+interface Props {
+	film: Film;
+	prev?: Film;
+	next?: Film;
+}
+
+const { film, prev, next } = Astro.props;
+const info = film.tmdb;
+
+const facts = info
+	? [
+			info.fecha_estreno?.slice(0, 4),
+			info.duracion && `${info.duracion} min`,
+			info.generos.slice(0, 3).join(', '),
+			info.paises.map(countryName).join(', '),
+		].filter(Boolean)
+	: [];
+const originalTitle = info && slugify(info.titulo_original) !== film.slug ? info.titulo_original : undefined;
+
+const watch = info?.donde_ver;
+const watchGroups = watch
+	? [
+			{ label: 'Suscripción', names: watch.suscripcion },
+			{ label: 'Alquiler', names: watch.alquiler },
+			{ label: 'Compra', names: watch.compra },
+		]
+			.map((group) => ({ ...group, names: [...new Set(group.names.map((name) => name.trim()))] }))
+			.filter((group) => group.names.length > 0)
+	: [];
+
+const linkClass =
+	'inline-flex items-center gap-2 border-b border-gold pb-1 text-sm font-medium text-gold-soft transition-colors hover:border-cream hover:text-cream';
+---
+
+<Layout
+	title={film.pelicula}
+	description={`${film.pelicula}: ${nominationsLabel(film.nominaciones)} a los Premios Goya 2027.${info?.sinopsis ? ` ${info.sinopsis.slice(0, 110)}…` : ''}`}
+>
+	<div class="relative isolate">
+		<Backdrop slug={film.slug} loading="eager" class="inset-x-0 top-0 -z-10 h-[34rem] sm:h-[40rem]" />
+
+		<article class="mx-auto max-w-7xl px-5 pt-10 sm:px-8 sm:pt-16">
+			<a href="/peliculas/" class="text-xs font-medium uppercase tracking-[0.18em] text-cream/70 transition-colors hover:text-cream">
+				<span aria-hidden="true">←</span> Todas las películas
+			</a>
+
+			<div class="mt-10 grid gap-10 md:grid-cols-[minmax(0,20rem)_1fr] md:gap-16 lg:grid-cols-[minmax(0,24rem)_1fr] lg:gap-24">
+				<div class="mx-auto w-full max-w-xs md:sticky md:top-24 md:max-w-none md:self-start">
+					<Poster film={film} transition width={384} sizes="(min-width: 768px) 384px, 320px" priority />
+				</div>
+
+				<div class="min-w-0">
+					<p class="eyebrow">
+						N.º {film.posicion} en nominaciones{film.pais && ` · ${film.pais}`}
+					</p>
+					<h1 class="mt-4 font-display text-5xl font-black leading-[0.95] tracking-tight text-balance sm:text-7xl">
+						{film.pelicula}
+					</h1>
+					<p class="mt-8 flex flex-wrap items-baseline gap-x-3 gap-y-2">
+						<span class="font-display text-6xl font-bold text-carpet-bright">{film.nominaciones}</span>
+						<span class="text-sm uppercase tracking-[0.2em] text-cream/70">
+							{film.nominaciones === 1 ? 'nominación' : 'nominaciones'}
+						</span>
+						{
+							film.premios > 0 && (
+								<span class="ml-2 bg-gold px-2.5 py-1 text-xs font-bold uppercase tracking-[0.18em] text-ink">
+									★ {awardsLabel(film.premios)}
+								</span>
+							)
+						}
+					</p>
+
+					{
+						info && (
+							<div class="mt-10 max-w-2xl border-t border-cream/15 pt-8">
+								{facts.length > 0 && (
+									<p class="text-xs uppercase leading-relaxed tracking-[0.16em] text-cream/70">{facts.join(' · ')}</p>
+								)}
+								{info.direccion.length > 0 && (
+									<p class="mt-4 text-base text-cream/80">
+										Dirigida por <span class="font-medium text-cream">{listFormat.format(info.direccion)}</span>
+									</p>
+								)}
+								{originalTitle && (
+									<p class="mt-1 text-sm text-cream/60">
+										Título original: <span class="italic">{originalTitle}</span>
+									</p>
+								)}
+								{info.sinopsis && (
+									<p class="mt-6 font-display text-xl leading-relaxed text-cream/90 text-pretty">{info.sinopsis}</p>
+								)}
+								{info.sinopsis && info.sinopsis_origen && (
+									<p class="mt-3 text-xs text-cream/60">{info.sinopsis_origen}.</p>
+								)}
+							</div>
+						)
+					}
+
+					<h2 class="mt-14 font-display text-2xl font-semibold italic">Candidaturas</h2>
+					<ol class="mt-5 border-t border-line">
+						{
+							film.categorias.map(({ categoria, nominado, ganador }, index) => {
+								const personas = peopleOf(categoria, nominado);
+								return (
+									<li
+										class:list={[
+											'relative grid grid-cols-[2.5rem_1fr_auto] items-baseline gap-x-3 border-b border-line py-4',
+											ganador && 'bg-gold/10',
+										]}
+									>
+										<span class="pl-1 font-display text-sm italic text-gold/80">{String(index + 1).padStart(2, '0')}</span>
+										<span>
+											<a
+												href={`/categorias/${categorySlug(categoria)}/`}
+												class="peer block font-display text-xl leading-snug transition-colors after:absolute after:inset-0 hover:text-gold-soft"
+											>
+												{shortCategory(categoria)}
+											</a>
+											{personas.length > 0 ? (
+												<span class="block text-sm text-cream/70">
+													{personas.map((person, i) => (
+														<>
+															{i > 0 && ' y '}
+															<a href={`/personas/${person.slug}/`} class="relative z-10 inline-block py-1 underline decoration-line underline-offset-4 transition-colors hover:text-gold-soft hover:decoration-gold">
+																{person.nombre}
+															</a>
+														</>
+													))}
+												</span>
+											) : (
+												nominado && <span class="mt-0.5 block text-sm text-cream/70">{nominado}</span>
+											)}
+										</span>
+										{ganador ? (
+											<span class="pr-2 text-[0.625rem] font-bold uppercase tracking-[0.2em] text-gold">★ Goya</span>
+										) : (
+											<span aria-hidden="true" class="text-muted">→</span>
+										)}
+									</li>
+								);
+							})
+						}
+					</ol>
+
+					{
+						info?.trailer && (
+							<>
+								<h2 class="mt-14 font-display text-2xl font-semibold italic">Tráiler</h2>
+								<div class="mt-5">
+									<Trailer film={film} />
+								</div>
+							</>
+						)
+					}
+
+					{
+						watch && watchGroups.length > 0 && (
+							<>
+								<h2 class="mt-14 font-display text-2xl font-semibold italic">Dónde verla</h2>
+								<dl class="mt-5 border-t border-line">
+									{watchGroups.map((group) => (
+										<div class="grid grid-cols-[7rem_1fr] gap-x-4 border-b border-line py-3.5 sm:grid-cols-[9rem_1fr]">
+											<dt class="pt-1 text-xs uppercase tracking-[0.16em] text-muted">{group.label}</dt>
+											<dd class="flex flex-wrap gap-2">
+												{group.names.map((name) => (
+													<span class="rounded-full border border-line px-3 py-1 text-sm text-cream/85">{name}</span>
+												))}
+											</dd>
+										</div>
+									))}
+								</dl>
+								<p class="mt-3 text-xs text-muted">
+									Disponibilidad en España según JustWatch.{' '}
+									<a href={watch.enlace} rel="noopener" class="underline underline-offset-4 hover:text-cream">
+										Ver enlaces
+									</a>
+								</p>
+							</>
+						)
+					}
+
+					{
+						info && info.reparto.length > 0 && (
+							<>
+								<h2 class="mt-14 font-display text-2xl font-semibold italic">Reparto</h2>
+								<ul class="mt-5 grid gap-x-10 border-t border-line sm:grid-cols-2">
+									{info.reparto.map(({ nombre, personaje }) => (
+										<li class="border-b border-line py-3">
+											<span class="block text-base text-cream">{nombre}</span>
+											{personaje && <span class="block text-sm italic text-muted">{personaje}</span>}
+										</li>
+									))}
+								</ul>
+							</>
+						)
+					}
+
+					{
+						info && (
+							<a href={info.url} rel="noopener" class:list={['mt-10', linkClass]}>
+								Ver la ficha en TMDB <span aria-hidden="true">↗</span>
+							</a>
+						)
+					}
+				</div>
+			</div>
+		</article>
+	</div>
+
+	<nav aria-label="Otras películas" class="mx-auto mt-24 grid max-w-7xl grid-cols-2 gap-px px-5 sm:px-8">
+		<div class="border-t border-line pt-5">
+			{
+				prev && (
+					<a href={`/peliculas/${prev.slug}/`} class="group block">
+						<span class="text-xs uppercase tracking-[0.18em] text-muted">← Anterior</span>
+						<span class="mt-1 block font-display text-xl transition-colors group-hover:text-gold-soft">{prev.pelicula}</span>
+					</a>
+				)
+			}
+		</div>
+		<div class="border-t border-line pt-5 text-right">
+			{
+				next && (
+					<a href={`/peliculas/${next.slug}/`} class="group block">
+						<span class="text-xs uppercase tracking-[0.18em] text-muted">Siguiente →</span>
+						<span class="mt-1 block font-display text-xl transition-colors group-hover:text-gold-soft">{next.pelicula}</span>
+					</a>
+				)
+			}
+		</div>
+	</nav>
+</Layout>

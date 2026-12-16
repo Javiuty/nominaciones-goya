@@ -1,0 +1,3809 @@
+{
+	"la-bola-negra": {
+		"tmdb_id": 1422041,
+		"confianza": "alta",
+		"titulo": "La bola negra",
+		"titulo_original": "La bola negra",
+		"fecha_estreno": "2026-09-25",
+		"sinopsis": "Las vidas interconectadas de tres hombres en tres épocas distintas, tres existencias íntimamente ligadas por la sexualidad y el deseo, el dolor y la herencia.",
+		"duracion": 159,
+		"generos": [
+			"Drama",
+			"Bélica"
+		],
+		"paises": [
+			"ES",
+			"FR"
+		],
+		"idioma_original": "es",
+		"direccion": [
+			"Javier Ambrossi",
+			"Javier Calvo"
+		],
+		"reparto": [
+			{
+				"nombre": "Guitarricadelafuente",
+				"personaje": "Sebastián"
+			},
+			{
+				"nombre": "Miguel Bernardeau",
+				"personaje": "Rafael"
+			},
+			{
+				"nombre": "Carlos González",
+				"personaje": "Alberto"
+			},
+			{
+				"nombre": "Milo Quifes",
+				"personaje": "Carlos"
+			},
+			{
+				"nombre": "Lola Dueñas",
+				"personaje": "Teresa"
+			},
+			{
+				"nombre": "Penélope Cruz",
+				"personaje": "Nené Romero"
+			},
+			{
+				"nombre": "Glenn Close",
+				"personaje": "Isabelle Durand"
+			},
+			{
+				"nombre": "Julio Torres",
+				"personaje": "Juan Pablo"
+			}
+		],
+		"valoracion": 7.8,
+		"trailer": {
+			"youtube": "9NNU-vSeOB0",
+			"nombre": "Tráiler",
+			"idioma": "es"
+		},
+		"donde_ver": null,
+		"poster_path": "/fbMdcemhmAed9jkKTzUKYoSpSnl.jpg",
+		"backdrop_path": "/wM4LLukeBIfhjn7LcVP6VIced4p.jpg",
+		"url": "https://www.themoviedb.org/movie/1422041"
+	},
+	"el-ser-querido": {
+		"tmdb_id": 1074074,
+		"confianza": "alta",
+		"titulo": "El ser querido",
+		"titulo_original": "El ser querido",
+		"fecha_estreno": "2026-05-16",
+		"sinopsis": "Un aclamado director de cine y su hija, una actriz sin éxito, ruedan juntos una película tras años de distanciamiento y un pasado difícil del que ninguno de los dos ha querido hablar.",
+		"duracion": 136,
+		"generos": [
+			"Drama"
+		],
+		"paises": [
+			"ES",
+			"FR"
+		],
+		"idioma_original": "es",
+		"direccion": [
+			"Rodrigo Sorogoyen"
+		],
+		"reparto": [
+			{
+				"nombre": "Javier Bardem",
+				"personaje": "Esteban Martínez"
+			},
+			{
+				"nombre": "Victoria Luengo",
+				"personaje": "Emilia"
+			},
+			{
+				"nombre": "Melina Matthews",
+				"personaje": "Bárbara"
+			},
+			{
+				"nombre": "Malena Villa",
+				"personaje": "Malena"
+			},
+			{
+				"nombre": "Mourad Ouani",
+				"personaje": "Bilal"
+			},
+			{
+				"nombre": "Pepa Gracia",
+				"personaje": "Pepa"
+			},
+			{
+				"nombre": "Raúl Prieto",
+				"personaje": "Raúl"
+			},
+			{
+				"nombre": "Pablo Gómez-Pando",
+				"personaje": "Pablo"
+			}
+		],
+		"valoracion": 7.057,
+		"trailer": {
+			"youtube": "1Mwa_qonGyA",
+			"nombre": "El ser querido - Tráiler",
+			"idioma": "es"
+		},
+		"donde_ver": {
+			"enlace": "https://www.themoviedb.org/movie/1074074-el-ser-querido/watch?locale=ES",
+			"suscripcion": [
+				"Movistar Plus+",
+				"Movistar Plus+ Ficción Total "
+			],
+			"alquiler": [],
+			"compra": []
+		},
+		"poster_path": "/LdKLipXCdKHNXxUxn8l7UTdnXJ.jpg",
+		"backdrop_path": "/cOVksdufHNF6OHuH7D3yBSxSBbL.jpg",
+		"url": "https://www.themoviedb.org/movie/1074074"
+	},
+	"amarga-navidad": {
+		"tmdb_id": 1088548,
+		"confianza": "alta",
+		"titulo": "Amarga Navidad",
+		"titulo_original": "Amarga Navidad",
+		"fecha_estreno": "2026-03-20",
+		"sinopsis": "Tras el fallecimiento de su madre en diciembre, Elsa, directora de publicidad, se sumerge en el trabajo para afrontar la situación. Cuando un ataque de pánico la obliga a tomarse un descanso, decide viajar a Lanzarote con su amiga Patricia mientras su pareja se queda en Madrid.",
+		"duracion": 111,
+		"generos": [
+			"Drama",
+			"Comedia"
+		],
+		"paises": [
+			"ES"
+		],
+		"idioma_original": "es",
+		"direccion": [
+			"Pedro Almodóvar"
+		],
+		"reparto": [
+			{
+				"nombre": "Bárbara Lennie",
+				"personaje": "Elsa Rosado"
+			},
+			{
+				"nombre": "Leonardo Sbaraglia",
+				"personaje": "Raúl Durán"
+			},
+			{
+				"nombre": "Aitana Sánchez-Gijón",
+				"personaje": "Mónica"
+			},
+			{
+				"nombre": "Victoria Luengo",
+				"personaje": "Patricia"
+			},
+			{
+				"nombre": "Patrick Criado",
+				"personaje": "Bonifacio"
+			},
+			{
+				"nombre": "Milena Smit",
+				"personaje": "Natalia"
+			},
+			{
+				"nombre": "Quim Gutiérrez",
+				"personaje": "Santi"
+			},
+			{
+				"nombre": "Rossy de Palma",
+				"personaje": "Gabriela"
+			}
+		],
+		"valoracion": 6.1,
+		"trailer": {
+			"youtube": "SNbVMk-nLu4",
+			"nombre": "Tráiler Oficial",
+			"idioma": "es"
+		},
+		"donde_ver": {
+			"enlace": "https://www.themoviedb.org/movie/1088548-amarga-navidad/watch?locale=ES",
+			"suscripcion": [
+				"Movistar Plus+",
+				"Movistar Plus+ Ficción Total "
+			],
+			"alquiler": [],
+			"compra": []
+		},
+		"poster_path": "/ji29dXqoeIsQiVnXAkzI4nzxMjr.jpg",
+		"backdrop_path": "/vkaujALtN1SZGr4M54selGTImVY.jpg",
+		"url": "https://www.themoviedb.org/movie/1088548"
+	},
+	"5-minutos-mas": {
+		"tmdb_id": 1422441,
+		"confianza": "manual",
+		"titulo": "Cinco minutos más",
+		"titulo_original": "Cinco minutos más",
+		"fecha_estreno": "2027-01-22",
+		"sinopsis": "Un matrimonio en crisis decide pasar un fin de semana de turismo rural en una casa aislada en el campo. Allí se reúnen con un encargado de la agencia que les enseña la casa y les entrega las llaves. Pero antes de que les deje solos, sucede una cosa extraordinaria: el mundo entero entra en un bucle temporal. Los últimos cinco minutos se repiten una y otra vez, como si saltara la aguja de un tocadiscos.",
+		"duracion": 92,
+		"generos": [
+			"Fantasía",
+			"Comedia"
+		],
+		"paises": [
+			"ES"
+		],
+		"idioma_original": "es",
+		"direccion": [
+			"Javier Ruiz Caldera"
+		],
+		"reparto": [
+			{
+				"nombre": "Berto Romero",
+				"personaje": "Antonio"
+			},
+			{
+				"nombre": "Belén Cuesta",
+				"personaje": "Bárbara"
+			},
+			{
+				"nombre": "Javier Cámara",
+				"personaje": "Carlos"
+			},
+			{
+				"nombre": "Carlos Bernardino",
+				"personaje": "Èric"
+			},
+			{
+				"nombre": "Marc Soler Rull",
+				"personaje": "Ferran"
+			},
+			{
+				"nombre": "Cláudia Mello",
+				"personaje": "Marta"
+			},
+			{
+				"nombre": "Puchi Lagarde",
+				"personaje": "Gemma"
+			},
+			{
+				"nombre": "Tian Tosas",
+				"personaje": "Héctor"
+			}
+		],
+		"valoracion": null,
+		"trailer": null,
+		"donde_ver": null,
+		"poster_path": "/upckcK7TF3YUNPToaijHquxGYC5.jpg",
+		"backdrop_path": "/w29WS1Tjdu1PI2HoJ532hgbj5mr.jpg",
+		"url": "https://www.themoviedb.org/movie/1422441"
+	},
+	"sacamantecas": {
+		"tmdb_id": 1371661,
+		"confianza": "alta",
+		"titulo": "Sacamantecas",
+		"titulo_original": "Sacamantecas",
+		"fecha_estreno": "2026-11-06",
+		"sinopsis": "Álava, finales del siglo XIX. Mientras la III Guerra Carlista agoniza, varias mujeres aparecen estranguladas en las afueras de Vitoria. Ángela Berrosteguieta, hermana de una de las víctimas, llega en busca de justicia, decidida a demostrar que Juan Díaz de Garayo, un campesino analfabeto, es el responsable de los crímenes. Sin embargo, Pío Pinedo, jefe de los alguaciles, se enfrenta a la falta de recursos en tiempos de guerra y a la presión de las autoridades, que prefieren ocultar la creciente ola de asesinatos.",
+		"duracion": 102,
+		"generos": [
+			"Drama",
+			"Historia"
+		],
+		"paises": [
+			"BE",
+			"ES"
+		],
+		"idioma_original": "es",
+		"direccion": [
+			"David Pérez Sañudo"
+		],
+		"reparto": [
+			{
+				"nombre": "Patricia López Arnaiz",
+				"personaje": "Ángela Berrosteguieta"
+			},
+			{
+				"nombre": "Antonio de la Torre",
+				"personaje": "Juan Díaz de Garayo"
+			},
+			{
+				"nombre": "Josean Bengoetxea",
+				"personaje": "Pío Fernández de Pinedo"
+			},
+			{
+				"nombre": "Eneko Sagardoy",
+				"personaje": "Esteban"
+			},
+			{
+				"nombre": "Luis Callejo",
+				"personaje": null
+			},
+			{
+				"nombre": "Urko Olazábal",
+				"personaje": "Don Asensio"
+			},
+			{
+				"nombre": "Haizea Carneros",
+				"personaje": null
+			},
+			{
+				"nombre": "Isabel Gaudí",
+				"personaje": null
+			}
+		],
+		"valoracion": 6.5,
+		"trailer": {
+			"youtube": "w4Af1KDSkgs",
+			"nombre": "SACAMANTECAS | Tráiler Oficial | 6 de noviembre solo en cines",
+			"idioma": "es"
+		},
+		"donde_ver": null,
+		"poster_path": "/7338FnwdzX9oNpODZIJH1OliUGV.jpg",
+		"backdrop_path": "/rs4w35BjZU8L2CihVNIyGIrxU2W.jpg",
+		"url": "https://www.themoviedb.org/movie/1371661"
+	},
+	"yo-no-morire-de-amor": {
+		"tmdb_id": 1446301,
+		"confianza": "alta",
+		"titulo": "Yo no moriré de amor",
+		"titulo_original": "Yo no moriré de amor",
+		"fecha_estreno": "2026-05-08",
+		"sinopsis": "A sus 18 años, Claudia no quiere ser una heroína. La enfermedad de su madre irrumpe como una tormenta silenciosa que obliga a redefinir los roles en una familia que lleva tiempo desconectada. Entre el deber de cuidar y el deseo de vivir como cualquier chica de su edad, Claudia busca un modo de habitar esa nueva realidad, que transformará los vínculos entre toda la familia.",
+		"duracion": 94,
+		"generos": [
+			"Drama"
+		],
+		"paises": [
+			"ES",
+			"BE"
+		],
+		"idioma_original": "es",
+		"direccion": [
+			"Marta Matute"
+		],
+		"reparto": [
+			{
+				"nombre": "Júlia Mascort",
+				"personaje": "Claudia"
+			},
+			{
+				"nombre": "Sonia Almarcha",
+				"personaje": "Julia"
+			},
+			{
+				"nombre": "Tomás del Estal",
+				"personaje": "Manuel"
+			},
+			{
+				"nombre": "Laura Weissmahr",
+				"personaje": "Inés"
+			},
+			{
+				"nombre": "Guillermo Benet",
+				"personaje": "Gabriel"
+			},
+			{
+				"nombre": "Marc Domingo",
+				"personaje": "Alberto"
+			},
+			{
+				"nombre": "Lorea Intxausti",
+				"personaje": "Leire"
+			},
+			{
+				"nombre": "Sonia Ocampo",
+				"personaje": "Diana"
+			}
+		],
+		"valoracion": 6.364,
+		"trailer": {
+			"youtube": "K9m_KFAOfvk",
+			"nombre": "Yo no moriré de amor - Tráiler",
+			"idioma": "es"
+		},
+		"donde_ver": {
+			"enlace": "https://www.themoviedb.org/movie/1446301-yo-no-morire-de-amor/watch?locale=ES",
+			"suscripcion": [
+				"Movistar Plus+",
+				"Movistar Plus+ Ficción Total ",
+				"Filmin"
+			],
+			"alquiler": [
+				"Rakuten TV",
+				"Amazon Video"
+			],
+			"compra": [
+				"Rakuten TV",
+				"Amazon Video"
+			]
+		},
+		"poster_path": "/aIXjk30LJPQY1iDojD6FWOlFrnK.jpg",
+		"backdrop_path": "/uFb6uM9QqUTExBF0RpYFtWMqX5d.jpg",
+		"url": "https://www.themoviedb.org/movie/1446301"
+	},
+	"arriba-tutto": {
+		"tmdb_id": 1518395,
+		"confianza": "alta",
+		"titulo": "Arriba Tutto",
+		"titulo_original": "Arriba Tutto",
+		"fecha_estreno": "2026-10-09",
+		"sinopsis": "1905. La feliz infancia de Michi, un niño de siete años, finaliza bruscamente con la violenta muerte de su padre, un artista ambulante que ha enseñado al pequeño a ver la magia y el humor en cada rincón de la vida. Pasados los años, Michi se ha convertido en un hombre amargado, violento y consumido por el rencor. Una asombrosa aparición y el reencuentro con Conchita, su amor de la niñez, le ayudará a recuperar el paraíso perdido y la transgresora visión del mundo que le inculcó su padre.",
+		"duracion": 102,
+		"generos": [
+			"Comedia",
+			"Drama"
+		],
+		"paises": [
+			"ES",
+			"IT"
+		],
+		"idioma_original": "es",
+		"direccion": [
+			"José Mota"
+		],
+		"reparto": [
+			{
+				"nombre": "José Mota",
+				"personaje": null
+			},
+			{
+				"nombre": "Pablo Cabello",
+				"personaje": null
+			},
+			{
+				"nombre": "Karra Elejalde",
+				"personaje": null
+			},
+			{
+				"nombre": "Olivia Molina",
+				"personaje": null
+			},
+			{
+				"nombre": "Diego Anido",
+				"personaje": null
+			},
+			{
+				"nombre": "Mila Borràs",
+				"personaje": null
+			},
+			{
+				"nombre": "Luciano Scarpa",
+				"personaje": null
+			},
+			{
+				"nombre": "Eugenio Barona",
+				"personaje": null
+			}
+		],
+		"valoracion": null,
+		"trailer": {
+			"youtube": "nUaNL67g3Go",
+			"nombre": "Arriba Tutto - Tráiler",
+			"idioma": "es"
+		},
+		"donde_ver": null,
+		"poster_path": "/a8MvsDCP3sv0WXNW3I0ainSuLcd.jpg",
+		"backdrop_path": null,
+		"url": "https://www.themoviedb.org/movie/1518395"
+	},
+	"balandrau-viento-salvaje": {
+		"tmdb_id": 1442211,
+		"confianza": "alta",
+		"titulo": "Balandrau, viento salvaje",
+		"titulo_original": "Balandrau, vent salvatge",
+		"fecha_estreno": "2026-02-20",
+		"sinopsis": "El 30 de diciembre del 2000, un grupo de amigos se disponen a ascender el Balandrau. El sol acompaña a los montañeros hasta que, en cuestión de minutos, todo cambia. Una ventisca imprevisible desencadena la peor de las tormentas de la historia de los Pirineos.",
+		"duracion": 106,
+		"generos": [
+			"Drama"
+		],
+		"paises": [
+			"ES"
+		],
+		"idioma_original": "ca",
+		"direccion": [
+			"Fernando Trullols"
+		],
+		"reparto": [
+			{
+				"nombre": "Álvaro Cervantes",
+				"personaje": "Josep Maria Vilà"
+			},
+			{
+				"nombre": "Marc Martínez",
+				"personaje": "Siscu"
+			},
+			{
+				"nombre": "Bruna Cusí",
+				"personaje": "Mònica"
+			},
+			{
+				"nombre": "Anna Moliner",
+				"personaje": "Elena"
+			},
+			{
+				"nombre": "Pep Ambròs",
+				"personaje": "Peo"
+			},
+			{
+				"nombre": "Eduardo Lloveras",
+				"personaje": "Oriol"
+			},
+			{
+				"nombre": "Francesc Garrido",
+				"personaje": "Artur"
+			},
+			{
+				"nombre": "Àgata Roca",
+				"personaje": "Matilde"
+			}
+		],
+		"valoracion": 7,
+		"trailer": {
+			"youtube": "_j_ltK-fhLk",
+			"nombre": "Balandrau, viento salvaje - Tráiler español",
+			"idioma": "es"
+		},
+		"donde_ver": {
+			"enlace": "https://www.themoviedb.org/movie/1442211-balandrau-vent-salvatge/watch?locale=ES",
+			"suscripcion": [
+				"Movistar Plus+",
+				"Movistar Plus+ Ficción Total ",
+				"Filmin"
+			],
+			"alquiler": [],
+			"compra": []
+		},
+		"poster_path": "/hIrew3FzpIiUrSrYjRbqFfFLYzY.jpg",
+		"backdrop_path": "/jU3R3buyT08P7jTnLy8RYYdQqoh.jpg",
+		"url": "https://www.themoviedb.org/movie/1442211"
+	},
+	"el-director": {
+		"tmdb_id": 1550356,
+		"confianza": "alta",
+		"titulo": "El director",
+		"titulo_original": "El director",
+		"fecha_estreno": "2026-11-20",
+		"sinopsis": "Después de más de dos décadas trabajando como corresponsal de guerra, David Jiménez es nombrado director de uno de los principales periódicos del país. Su defensa de un periodismo independiente y riguroso choca rápidamente con los intereses de la empresa editora y con Cardenal, el hombre encargado de protegerlos. Mientras sus investigaciones devuelven prestigio al diario, David descubre que también está rompiendo delicados equilibrios entre medios, empresas y poder político.",
+		"duracion": 113,
+		"generos": [
+			"Drama"
+		],
+		"paises": [
+			"ES"
+		],
+		"idioma_original": "es",
+		"direccion": [
+			"Dani de la Orden"
+		],
+		"reparto": [
+			{
+				"nombre": "David Verdaguer",
+				"personaje": "David Jiménez"
+			},
+			{
+				"nombre": "Alberto San Juan",
+				"personaje": "Cardenal"
+			},
+			{
+				"nombre": "Joan Carreras",
+				"personaje": "Julio"
+			},
+			{
+				"nombre": "Guillermo Toledo",
+				"personaje": "Vidal"
+			},
+			{
+				"nombre": "Fernando Colomo",
+				"personaje": "Fernando"
+			},
+			{
+				"nombre": "Anna Alarcón",
+				"personaje": "Elena"
+			},
+			{
+				"nombre": "Carmen Machi",
+				"personaje": "Vicepresidenta"
+			},
+			{
+				"nombre": "Emma Vilarasau",
+				"personaje": "Julia"
+			}
+		],
+		"valoracion": 6.2,
+		"trailer": {
+			"youtube": "Hu6Mi3uyFzg",
+			"nombre": "El director - Teaser Tráiler",
+			"idioma": "es"
+		},
+		"donde_ver": null,
+		"poster_path": "/4yzE44Sx99RF8z7PJW0JXdhsgNt.jpg",
+		"backdrop_path": "/2hDvcWbWaCOkh8bwrVl0w6FJNog.jpg",
+		"url": "https://www.themoviedb.org/movie/1550356"
+	},
+	"la-luz": {
+		"tmdb_id": 1609604,
+		"confianza": "alta",
+		"titulo": "La luz",
+		"titulo_original": "La luz",
+		"fecha_estreno": "2026-06-05",
+		"sinopsis": "El querido párroco Manuel está dispuesto a dejar el clero y comenzar de nuevo, pero su pasado amenaza con salir a la luz. Debe afrontar las consecuencias y desafiar a la institución que le protegió.",
+		"duracion": 117,
+		"generos": [
+			"Drama"
+		],
+		"paises": [
+			"ES"
+		],
+		"idioma_original": "es",
+		"direccion": [
+			"Fernando Franco"
+		],
+		"reparto": [
+			{
+				"nombre": "Alberto San Juan",
+				"personaje": "Manuel"
+			},
+			{
+				"nombre": "Pedro Casablanc",
+				"personaje": "Obispo Alcalá"
+			},
+			{
+				"nombre": "Miguel Rellán",
+				"personaje": "Arzobispo Tamargo"
+			},
+			{
+				"nombre": "Ramón Barea",
+				"personaje": "Padre Luis"
+			},
+			{
+				"nombre": "Luis Callejo",
+				"personaje": "Iñaki"
+			},
+			{
+				"nombre": "María Galiana",
+				"personaje": "Madre"
+			},
+			{
+				"nombre": "Nacho Sánchez",
+				"personaje": "Alberto"
+			},
+			{
+				"nombre": "Pablo Gómez-Pando",
+				"personaje": "Dr. Morilla"
+			}
+		],
+		"valoracion": 7.2,
+		"trailer": {
+			"youtube": "DOTcjLSD3UU",
+			"nombre": "La Luz | TRÁILER OFICIAL | 5 de junio solo en cines",
+			"idioma": "es"
+		},
+		"donde_ver": {
+			"enlace": "https://www.themoviedb.org/movie/1609604-la-luz/watch?locale=ES",
+			"suscripcion": [
+				"Movistar Plus+",
+				"Movistar Plus+ Ficción Total "
+			],
+			"alquiler": [],
+			"compra": []
+		},
+		"poster_path": "/qLulDwGQElRTqCEzyhpOTlnBVpr.jpg",
+		"backdrop_path": "/kLJI574pFqKRWKhuO6SUxO7jsk9.jpg",
+		"url": "https://www.themoviedb.org/movie/1609604"
+	},
+	"ruega-por-nosotras": {
+		"tmdb_id": 1522071,
+		"confianza": "alta",
+		"titulo": "Ruega por nosotras",
+		"titulo_original": "Ruega por nosotras",
+		"fecha_estreno": "2026-11-06",
+		"sinopsis": "En 1974, Ana, una chica barcelonesa de 19 años, es puesta en manos del Patronato de Protección a la Mujer y trasladada a un reformatorio regentado por monjas en Madrid. Allí, es sometida a un brutal régimen disciplinario, y tratará de sobrevivir buscando consuelo y apoyo en la amistad de otras chicas en su misma situación.",
+		"duracion": 136,
+		"generos": [
+			"Drama"
+		],
+		"paises": [
+			"ES",
+			"FR"
+		],
+		"idioma_original": "es",
+		"direccion": [
+			"Daniel Monzón"
+		],
+		"reparto": [
+			{
+				"nombre": "Zoe Bonafonte",
+				"personaje": "Ana"
+			},
+			{
+				"nombre": "Manuela Calle",
+				"personaje": "Sole"
+			},
+			{
+				"nombre": "Carla Domínguez",
+				"personaje": "Pilar"
+			},
+			{
+				"nombre": "María Gandiaga",
+				"personaje": "Marifé"
+			},
+			{
+				"nombre": "Shiara Fernández",
+				"personaje": "Rosa"
+			},
+			{
+				"nombre": "Adelfa Calvo",
+				"personaje": "Hermana Socorro"
+			},
+			{
+				"nombre": "Malena Gutiérrez",
+				"personaje": "Hermana Concha"
+			},
+			{
+				"nombre": "María Cerezuela",
+				"personaje": "Hermana Lucía"
+			}
+		],
+		"valoracion": 7.364,
+		"trailer": {
+			"youtube": "JYAoX8VqKw0",
+			"nombre": "Ruega por nosotras - Trailer",
+			"idioma": "es"
+		},
+		"donde_ver": null,
+		"poster_path": "/JP5lKBmLxZOMATJ9JWV5x9DvSe.jpg",
+		"backdrop_path": "/dcms6atcKVzYPMWJwvltYkaq2zf.jpg",
+		"url": "https://www.themoviedb.org/movie/1522071"
+	},
+	"tres-adioses": {
+		"tmdb_id": 1433339,
+		"confianza": "alta",
+		"titulo": "Tres adioses",
+		"titulo_original": "Tre ciotole",
+		"fecha_estreno": "2025-10-09",
+		"sinopsis": "Marta y Antonio son una pareja que se separa tras lo que parece una discusión trivial. Marta (Alba Rohrwacher) reacciona a la ruptura encerrándose en sí misma. El único síntoma que no puede ignorar es su repentina falta de apetito. Mientras, Antonio (Elio Germano), un chef al alza, no consigue olvidarla a pesar de haber sido él quien terminó la relación.",
+		"duracion": 120,
+		"generos": [
+			"Drama",
+			"Romance"
+		],
+		"paises": [
+			"IT",
+			"ES"
+		],
+		"idioma_original": "it",
+		"direccion": [
+			"Isabel Coixet"
+		],
+		"reparto": [
+			{
+				"nombre": "Alba Rohrwacher",
+				"personaje": "Marta"
+			},
+			{
+				"nombre": "Elio Germano",
+				"personaje": "Antonio"
+			},
+			{
+				"nombre": "Francesco Carril",
+				"personaje": "Agostino"
+			},
+			{
+				"nombre": "Silvia D'Amico",
+				"personaje": "Elisa"
+			},
+			{
+				"nombre": "Sarita Choudhury",
+				"personaje": "Doctor"
+			},
+			{
+				"nombre": "Pietro Sparvoli",
+				"personaje": "Fabio"
+			},
+			{
+				"nombre": "Matteo Carlomagno",
+				"personaje": "Sergio"
+			},
+			{
+				"nombre": "Giuseppe Pestillo",
+				"personaje": "Tommaso"
+			}
+		],
+		"valoracion": 7.1,
+		"trailer": {
+			"youtube": "xOkvUm3dz5s",
+			"nombre": "Tres adioses - Tráiler español",
+			"idioma": "es"
+		},
+		"donde_ver": {
+			"enlace": "https://www.themoviedb.org/movie/1433339-tre-ciotole/watch?locale=ES",
+			"suscripcion": [
+				"Movistar Plus+ Ficción Total ",
+				"HBO Max",
+				"HBO Max Amazon Channel"
+			],
+			"alquiler": [
+				"Apple TV Store",
+				"Rakuten TV"
+			],
+			"compra": [
+				"Apple TV Store",
+				"Rakuten TV"
+			]
+		},
+		"poster_path": "/ooJChz3CumTevKFMd6fTETcmIm.jpg",
+		"backdrop_path": "/AjnySWm7IlujGTwnjfOa9vwuki3.jpg",
+		"url": "https://www.themoviedb.org/movie/1433339"
+	},
+	"viva": {
+		"tmdb_id": 1474225,
+		"confianza": "alta",
+		"titulo": "Viva",
+		"titulo_original": "Viva",
+		"fecha_estreno": "2026-06-19",
+		"sinopsis": "En un futuro marcado por la sequía extrema, Nora, una mujer a las puertas de los 40, enfrenta el retorno a su vida después de superar un cáncer de mama. Verá tambalear sus planes con la irrupción de Max, un chico de 23 años.",
+		"duracion": 113,
+		"generos": [
+			"Comedia",
+			"Drama",
+			"Romance"
+		],
+		"paises": [
+			"ES"
+		],
+		"idioma_original": "ca",
+		"direccion": [
+			"Aina Clotet"
+		],
+		"reparto": [
+			{
+				"nombre": "Aina Clotet",
+				"personaje": "Nora"
+			},
+			{
+				"nombre": "Naby Dakhli",
+				"personaje": "Tom"
+			},
+			{
+				"nombre": "Marc Soler Rull",
+				"personaje": "Max"
+			},
+			{
+				"nombre": "Guillermo Toledo",
+				"personaje": "Víctor"
+			},
+			{
+				"nombre": "Lloll Bertran",
+				"personaje": "Sònia"
+			},
+			{
+				"nombre": "Zaïra Pérez",
+				"personaje": "Ariadna"
+			},
+			{
+				"nombre": "Josh Zuckerman",
+				"personaje": "Mike (as Joshua Zuckerman)"
+			},
+			{
+				"nombre": "Sau-Ching Wong",
+				"personaje": "Zeymey"
+			}
+		],
+		"valoracion": 6.5,
+		"trailer": {
+			"youtube": "A8MFxc0QlT0",
+			"nombre": "Viva - Tráiler español",
+			"idioma": "es"
+		},
+		"donde_ver": {
+			"enlace": "https://www.themoviedb.org/movie/1474225-viva/watch?locale=ES",
+			"suscripcion": [
+				"Movistar Plus+",
+				"Movistar Plus+ Ficción Total "
+			],
+			"alquiler": [],
+			"compra": []
+		},
+		"poster_path": "/wz7HsO4RQ5hCkW0Aavv6PoqR0Wo.jpg",
+		"backdrop_path": "/uDgxGs0OW9ILPqFBAHIrQtMPdo8.jpg",
+		"url": "https://www.themoviedb.org/movie/1474225"
+	},
+	"altas-capacidades": {
+		"tmdb_id": 1435734,
+		"confianza": "alta",
+		"titulo": "Altas capacidades",
+		"titulo_original": "Altas capacidades",
+		"fecha_estreno": "2026-04-10",
+		"sinopsis": "Alicia y Gonzalo, una pareja de clase media, se encuentran con la oportunidad de matricular a su hijo Fer en un colegio laico de élite. Las aspiraciones de la pareja se llevarán por delante lo que, hasta entonces, creían incuestionable.",
+		"duracion": 101,
+		"generos": [
+			"Comedia",
+			"Drama"
+		],
+		"paises": [
+			"ES",
+			"UY"
+		],
+		"idioma_original": "es",
+		"direccion": [
+			"Víctor García León"
+		],
+		"reparto": [
+			{
+				"nombre": "Marian Álvarez",
+				"personaje": "Alicia"
+			},
+			{
+				"nombre": "Israel Elejalde",
+				"personaje": "Gonzalo"
+			},
+			{
+				"nombre": "Juan Diego Botto",
+				"personaje": "Domingo"
+			},
+			{
+				"nombre": "Natalia Reyes",
+				"personaje": "Paz"
+			},
+			{
+				"nombre": "Pilar Castro",
+				"personaje": "Mar"
+			},
+			{
+				"nombre": "Suso Nanclares",
+				"personaje": "Fer"
+			},
+			{
+				"nombre": "Mateo Holguin",
+				"personaje": "Samuel Jr."
+			},
+			{
+				"nombre": "Bea Segura",
+				"personaje": "Edurne"
+			}
+		],
+		"valoracion": 5.2,
+		"trailer": {
+			"youtube": "axbfTuxQaDs",
+			"nombre": "Altas capacidades - Tráiler",
+			"idioma": "es"
+		},
+		"donde_ver": {
+			"enlace": "https://www.themoviedb.org/movie/1435734-altas-capacidades/watch?locale=ES",
+			"suscripcion": [
+				"Movistar Plus+",
+				"Movistar Plus+ Ficción Total "
+			],
+			"alquiler": [
+				"Apple TV Store",
+				"Rakuten TV",
+				"Amazon Video"
+			],
+			"compra": [
+				"Apple TV Store",
+				"Rakuten TV",
+				"Amazon Video"
+			]
+		},
+		"poster_path": "/7baa3NkkTPWlJEkIwPwcNvSNa92.jpg",
+		"backdrop_path": "/qOORl1tX2RTxkJ0qp1fPTD9AA9z.jpg",
+		"url": "https://www.themoviedb.org/movie/1435734"
+	},
+	"aida-y-vuelta": {
+		"tmdb_id": 1370123,
+		"confianza": "alta",
+		"titulo": "Aída y vuelta",
+		"titulo_original": "Aída y vuelta",
+		"fecha_estreno": "2026-01-30",
+		"sinopsis": "Una película de metaficción centrada en el rodaje de un capítulo de la mítica serie de televisión \"Aída\".",
+		"duracion": 98,
+		"generos": [
+			"Comedia"
+		],
+		"paises": [
+			"ES"
+		],
+		"idioma_original": "es",
+		"direccion": [
+			"Paco León"
+		],
+		"reparto": [
+			{
+				"nombre": "Carmen Machi",
+				"personaje": "Carmen Machi/Aída"
+			},
+			{
+				"nombre": "Paco León",
+				"personaje": "Paco Léon/Luisma"
+			},
+			{
+				"nombre": "Miren Ibarguren",
+				"personaje": "Miren Ibarguren/Soraya"
+			},
+			{
+				"nombre": "Mariano Peña",
+				"personaje": "Mariano Peña/Mauricio"
+			},
+			{
+				"nombre": "Eduardo Casanova",
+				"personaje": "Eduardo Casanova/Fidel"
+			},
+			{
+				"nombre": "Marisol Ayuso",
+				"personaje": "Marisol Ayuso/Eugenia"
+			},
+			{
+				"nombre": "Canco Rodríguez",
+				"personaje": "Canco Rodríguez/El Barajas"
+			},
+			{
+				"nombre": "Secun de la Rosa",
+				"personaje": "Secun de la Rosa/Toni"
+			}
+		],
+		"valoracion": 6.767,
+		"trailer": {
+			"youtube": "O82ibLC4bmM",
+			"nombre": "Tráiler Oficial",
+			"idioma": "es"
+		},
+		"donde_ver": {
+			"enlace": "https://www.themoviedb.org/movie/1370123-aida-y-vuelta/watch?locale=ES",
+			"suscripcion": [
+				"Amazon Prime Video",
+				"Amazon Prime Video with Ads"
+			],
+			"alquiler": [
+				"Rakuten TV",
+				"Amazon Video"
+			],
+			"compra": []
+		},
+		"poster_path": "/k3Bk1v28P0ZVQKFL90WtttpQhEP.jpg",
+		"backdrop_path": "/5Sfl1SdrCWNHuRcPcqJP6Vcx8I8.jpg",
+		"url": "https://www.themoviedb.org/movie/1370123"
+	},
+	"corredora": {
+		"tmdb_id": 1477049,
+		"confianza": "alta",
+		"titulo": "Corredora",
+		"titulo_original": "Corredora",
+		"fecha_estreno": "2026-05-29",
+		"sinopsis": "Cris, una corredora de élite, sufre un brote psicótico que la obliga a alejarse de la alta competición. No todos a su alrededor podrán o sabrán cómo ayudarla pero Natalia, su hermana, será su refugio para aceptar su condición y redefinir su ritmo de vida.",
+		"duracion": 96,
+		"generos": [
+			"Drama"
+		],
+		"paises": [
+			"ES"
+		],
+		"idioma_original": "ca",
+		"direccion": [
+			"Laura García Alonso"
+		],
+		"reparto": [
+			{
+				"nombre": "Alba Sáez",
+				"personaje": "Cris"
+			},
+			{
+				"nombre": "Marina Salas",
+				"personaje": "Natalia"
+			},
+			{
+				"nombre": "Àlex Brendemühl",
+				"personaje": "Sergi"
+			},
+			{
+				"nombre": "Ot Serra Bas",
+				"personaje": "Max"
+			},
+			{
+				"nombre": "Marta Bayarri",
+				"personaje": "Blanca"
+			},
+			{
+				"nombre": "Jordi Farrés",
+				"personaje": "Tutor CAR"
+			},
+			{
+				"nombre": "Marta Bessa",
+				"personaje": "Tenista CAR"
+			},
+			{
+				"nombre": "Claudia Gallego",
+				"personaje": "Marta"
+			}
+		],
+		"valoracion": 7,
+		"trailer": {
+			"youtube": "bbNzYmwDxUc",
+			"nombre": "Corredora - Tráiler español",
+			"idioma": "es"
+		},
+		"donde_ver": null,
+		"poster_path": "/qghFPoXIqvgJiFaro5aaMqBol9X.jpg",
+		"backdrop_path": "/fmyhitmPLoOeUuhcc9j0yUqgC9m.jpg",
+		"url": "https://www.themoviedb.org/movie/1477049"
+	},
+	"el-mal-padre": {
+		"tmdb_id": 1736705,
+		"confianza": "alta",
+		"titulo": "El mal padre",
+		"titulo_original": "El mal padre",
+		"fecha_estreno": "2026-11-20",
+		"sinopsis": "Después de años distanciados, el célebre escritor y académico Santiago Balmes reúne a sus tres hijos para pedirles un último deseo: pasar las Navidades en la casa donde veraneaban de niños.",
+		"duracion": 120,
+		"generos": [
+			"Comedia",
+			"Drama"
+		],
+		"paises": [
+			"ES"
+		],
+		"idioma_original": "es",
+		"direccion": [
+			"Roberto Bueso"
+		],
+		"reparto": [
+			{
+				"nombre": "Eduard Fernández",
+				"personaje": "Santiago Balmes"
+			},
+			{
+				"nombre": "Adam Jezierski",
+				"personaje": "Alberto"
+			},
+			{
+				"nombre": "Francesco Carril",
+				"personaje": "Damián"
+			},
+			{
+				"nombre": "Meritxell Calvo",
+				"personaje": "Clara"
+			},
+			{
+				"nombre": "Cristina Plazas",
+				"personaje": "Diana"
+			},
+			{
+				"nombre": "María Maroto",
+				"personaje": "Irene"
+			},
+			{
+				"nombre": "Joan Solé Martí",
+				"personaje": "Enric"
+			},
+			{
+				"nombre": "Berta Bolufer",
+				"personaje": "Sofía"
+			}
+		],
+		"valoracion": 8,
+		"trailer": {
+			"youtube": "3-AgW_RineQ",
+			"nombre": "EL MAL PADRE TRAILER - 20 DE NOVIEMBRE SOLO EN CINES",
+			"idioma": "es"
+		},
+		"donde_ver": null,
+		"poster_path": "/6mkvrIjJ7913uXrUuTpaER7cijQ.jpg",
+		"backdrop_path": "/dnnMzLIaKJYzhHArwZSDEHQ4qrN.jpg",
+		"url": "https://www.themoviedb.org/movie/1736705"
+	},
+	"el-pezon-de-elena": {
+		"tmdb_id": 1715640,
+		"confianza": "alta",
+		"titulo": "El pezón de Elena",
+		"titulo_original": "El pezón de Elena",
+		"fecha_estreno": "2026-11-27",
+		"sinopsis": null,
+		"duracion": 80,
+		"generos": [
+			"Drama"
+		],
+		"paises": [],
+		"idioma_original": "es",
+		"direccion": [
+			"Eteban Magaz"
+		],
+		"reparto": [
+			{
+				"nombre": "Silvia Acosta",
+				"personaje": "Elena"
+			},
+			{
+				"nombre": "Roberto Álamo",
+				"personaje": "Sanitation worker"
+			}
+		],
+		"valoracion": null,
+		"trailer": null,
+		"donde_ver": null,
+		"poster_path": "/pCFW1aZqxSxbeqoH3rzZvGGi6cR.jpg",
+		"backdrop_path": null,
+		"url": "https://www.themoviedb.org/movie/1715640"
+	},
+	"esta-soledad": {
+		"tmdb_id": 1547311,
+		"confianza": "alta",
+		"titulo": "Esta soledad",
+		"titulo_original": "Esta soledad",
+		"fecha_estreno": "2026-10-30",
+		"sinopsis": "Tras el final de una relación después de cinco años, los dos miembros de la misma intentan salir adelante, lidiando con los problemas en sus vidas personales.",
+		"duracion": 110,
+		"generos": [
+			"Drama"
+		],
+		"paises": [
+			"ES"
+		],
+		"idioma_original": "es",
+		"direccion": [
+			"Javier Giner"
+		],
+		"reparto": [
+			{
+				"nombre": "Oriol Pla",
+				"personaje": "Leo"
+			},
+			{
+				"nombre": "Marina Salas",
+				"personaje": "Lorea"
+			},
+			{
+				"nombre": "Gemma Martínez",
+				"personaje": "Irati"
+			},
+			{
+				"nombre": "Kai Etxaniz",
+				"personaje": null
+			},
+			{
+				"nombre": "Itziar Lazkano",
+				"personaje": null
+			},
+			{
+				"nombre": "Ione Irazabal",
+				"personaje": null
+			},
+			{
+				"nombre": "Miren Gaztañaga",
+				"personaje": null
+			},
+			{
+				"nombre": "Mikel Bustamente",
+				"personaje": null
+			}
+		],
+		"valoracion": null,
+		"trailer": {
+			"youtube": "Z73fH3guhYQ",
+			"nombre": "THIS LONELINESS. Official trailer. October 30 in theaters.",
+			"idioma": "en"
+		},
+		"donde_ver": null,
+		"poster_path": "/gDsAXwxRwH9nQCv1z5GvqVwPnTI.jpg",
+		"backdrop_path": "/zppmTC0qSPBV7zJmzzXkt3aCuyj.jpg",
+		"url": "https://www.themoviedb.org/movie/1547311"
+	},
+	"ivan-y-hadoum": {
+		"tmdb_id": 1514847,
+		"confianza": "alta",
+		"titulo": "Iván & Hadoum",
+		"titulo_original": "Iván & Hadoum",
+		"fecha_estreno": "2026-06-12",
+		"sinopsis": "Iván se enamora de Hadoum en el invernadero donde trabajan. Sin embargo, su anhelado ascenso laboral interfiere en la relación, obligándole a decidir qué tipo de hombre quiere ser.",
+		"duracion": 100,
+		"generos": [
+			"Drama",
+			"Romance"
+		],
+		"paises": [
+			"ES",
+			"DE",
+			"BE"
+		],
+		"idioma_original": "es",
+		"direccion": [
+			"Ian de la Rosa"
+		],
+		"reparto": [
+			{
+				"nombre": "Silver Chicón",
+				"personaje": "Iván"
+			},
+			{
+				"nombre": "Herminia Loh",
+				"personaje": "Hadoum"
+			},
+			{
+				"nombre": "Cisco Lara",
+				"personaje": "Javi"
+			},
+			{
+				"nombre": "Alina Logunova",
+				"personaje": "Alina"
+			},
+			{
+				"nombre": "Hadoum Benghnidira Nieto",
+				"personaje": "Asmaa"
+			},
+			{
+				"nombre": "Nico Montoya",
+				"personaje": "Manuel"
+			},
+			{
+				"nombre": "Hugo Rodríguez",
+				"personaje": "Antonio"
+			},
+			{
+				"nombre": "Erika Ruíz",
+				"personaje": "Mª del Mar"
+			}
+		],
+		"valoracion": 7.4,
+		"trailer": {
+			"youtube": "gLsPhhl-yj8",
+			"nombre": "Iván & Hadoum - Tráiler",
+			"idioma": "es"
+		},
+		"donde_ver": {
+			"enlace": "https://www.themoviedb.org/movie/1514847-ivan-hadoum/watch?locale=ES",
+			"suscripcion": [
+				"Movistar Plus+",
+				"Movistar Plus+ Ficción Total ",
+				"Filmin"
+			],
+			"alquiler": [
+				"Rakuten TV"
+			],
+			"compra": [
+				"Rakuten TV"
+			]
+		},
+		"poster_path": "/9E0fCDOQxlo28jb0UZCxlilwfhk.jpg",
+		"backdrop_path": "/gckc8SQdekMG0qqTOp6OBQAaHaq.jpg",
+		"url": "https://www.themoviedb.org/movie/1514847"
+	},
+	"tadeo-jones-y-la-lampara-maravillosa": {
+		"tmdb_id": 1187326,
+		"confianza": "alta",
+		"titulo": "Tadeo Jones y La Lámpara Maravillosa",
+		"titulo_original": "Tadeo Jones y La Lámpara Maravillosa",
+		"fecha_estreno": "2026-08-26",
+		"sinopsis": "Tadeo y Sara son ahora padres de Olimpia (Oli), una adorable e intrépida niña de dos años. Y Momia no lleva nada bien haber dejado de ser el centro de atención. Mientras están de vacaciones en Londres, Sara sigue la pista hacia un objeto único: la lámpara maravillosa de Las mil y una noches. Y Momia, presa de los celos, pide un deseo: viajar en el tiempo hasta el momento en que era joven y todos le querían. Tadeo y Sara tienen que unir fuerzas para evitar que Momia cambie el curso de la historia y traer al grupo (Jeff, Belzoni y Ramona incluidos) de vuelta a casa, a su época. Esta nueva aventura los llevará a cruzar el Océano Atlántico desde Perú hasta Grecia, y de allí a lo más profundo de Oriente Medio, hasta la misma cueva de Ali Babá y los cuarenta ladrones.",
+		"duracion": 94,
+		"generos": [
+			"Animación",
+			"Comedia",
+			"Familia"
+		],
+		"paises": [
+			"ES"
+		],
+		"idioma_original": "es",
+		"direccion": [
+			"Enrique Gato"
+		],
+		"reparto": [
+			{
+				"nombre": "Óscar Barberán",
+				"personaje": "Tadeo Jones (voice)"
+			},
+			{
+				"nombre": "Michelle Jenner",
+				"personaje": "Sara Lavrof (voice)"
+			},
+			{
+				"nombre": "Luis Posada",
+				"personaje": "Momia (voice)"
+			},
+			{
+				"nombre": "Joseph Balderrama",
+				"personaje": "Mummy / Tupac (voice)"
+			},
+			{
+				"nombre": "Trevor White",
+				"personaje": "Tad (voice)"
+			}
+		],
+		"valoracion": 8.27,
+		"trailer": {
+			"youtube": "8-Bjo_rXCkM",
+			"nombre": "Official Trailer",
+			"idioma": "en"
+		},
+		"donde_ver": {
+			"enlace": "https://www.themoviedb.org/movie/1187326-tadeo-jones-y-la-lampara-maravillosa/watch?locale=ES",
+			"suscripcion": [],
+			"alquiler": [
+				"Apple TV Store",
+				"Movistar Plus+ Ficción Total ",
+				"Rakuten TV",
+				"Filmin Plus",
+				"Amazon Video"
+			],
+			"compra": [
+				"Apple TV Store",
+				"Rakuten TV",
+				"Amazon Video"
+			]
+		},
+		"poster_path": "/h1o41jo5iNvuyQLw5m1ZWGXJ9bj.jpg",
+		"backdrop_path": "/zbpimMxf6Ms96v3Zypuv8WltMSO.jpg",
+		"url": "https://www.themoviedb.org/movie/1187326"
+	},
+	"abril-hoy-no-es-invierno": {
+		"tmdb_id": 1517514,
+		"confianza": "alta",
+		"titulo": "Abril, hoy no es invierno",
+		"titulo_original": "Abril, hoy no es invierno",
+		"fecha_estreno": "2025-09-19",
+		"sinopsis": "Ángeles Blanco es abogada de una asociación que asiste a personas con parálisis cerebral. Un día recibe en el teléfono un mensaje: un SOS. Nada más. Ángeles responde rápidamente. Pregunta por más datos, insiste, pero no hay respuesta. Tras varios días de silencio llega otro mensaje: de nuevo un SOS, esta vez seguido de un icono de llanto. Ángeles sabe que alguien la necesita al otro de ese teléfono, y que si quiere ayudarla va a tener que encontrar el modo de comunicarse con ella.",
+		"duracion": 13,
+		"generos": [
+			"Documental"
+		],
+		"paises": [
+			"ES"
+		],
+		"idioma_original": "es",
+		"direccion": [
+			"Mabel Lozano"
+		],
+		"reparto": [
+			{
+				"nombre": "Mabel Lozano",
+				"personaje": "Narradora (voice)"
+			}
+		],
+		"valoracion": null,
+		"trailer": null,
+		"donde_ver": {
+			"enlace": "https://www.themoviedb.org/movie/1517514-abril-hoy-no-es-invierno/watch?locale=ES",
+			"suscripcion": [
+				"Filmin"
+			],
+			"alquiler": [],
+			"compra": []
+		},
+		"poster_path": "/jUjazLgQV8y4Y0sOms88jNBeBLv.jpg",
+		"backdrop_path": "/2qEKkJW5VBVR8ejmbeNr3c93fJc.jpg",
+		"url": "https://www.themoviedb.org/movie/1517514"
+	},
+	"anguita-el-hombre-de-los-tres-siglos": {
+		"tmdb_id": 1802792,
+		"confianza": "alta",
+		"titulo": "Anguita. El hombre de los tres siglos",
+		"titulo_original": "Anguita. El hombre de los tres siglos",
+		"fecha_estreno": "2026-11-10",
+		"sinopsis": "Hijo, padre, maestro y político.  ¿Quién es Julio Anguita?  Un retrato íntimo de uno de los políticos más singulares de la democracia española y una reflexión sobre el precio personal de la coherencia, el poder y el compromiso político.  Esta es la historia de un ciudadano que dedicó su vida a educar.  Un maestro que quiso explicar su visión del mundo hasta el último aliento, convertido hoy en un personaje histórico de nuestro país.  Hijo, padre, maestro y político. Una vida compleja detrás del hermetismo. Un personaje poliédrico, admirado por compañeros y adversarios, que trasciende su ideología.",
+		"duracion": 89,
+		"generos": [],
+		"paises": [],
+		"idioma_original": "es",
+		"direccion": [
+			"Hugo Cabezas"
+		],
+		"reparto": [],
+		"valoracion": null,
+		"trailer": {
+			"youtube": "Sp_6UUEtTa8",
+			"nombre": "Anguita. El hombre de los tres siglos. Teaser Oficial",
+			"idioma": "es"
+		},
+		"donde_ver": null,
+		"poster_path": "/frLnw4oiwluG7Dd6SCipwbqOEuI.jpg",
+		"backdrop_path": null,
+		"url": "https://www.themoviedb.org/movie/1802792"
+	},
+	"bajo-el-mismo-sol": {
+		"tmdb_id": 1025393,
+		"confianza": "alta",
+		"titulo": "Bajo el mismo sol",
+		"titulo_original": "Bajo el mismo sol",
+		"fecha_estreno": "2026-06-19",
+		"sinopsis": "1819. Un joven heredero español, una tejedora china y un desertor haitiano luchan por encontrar su lugar y su humanidad en el tenso cruce de culturas del Caribe colonial, mientras se embarcan en la ambiciosa empresa de establecer una fábrica de seda en pleno corazón de la isla La Española.",
+		"duracion": 104,
+		"generos": [
+			"Drama",
+			"Historia"
+		],
+		"paises": [
+			"DO",
+			"ES"
+		],
+		"idioma_original": "es",
+		"direccion": [
+			"Ulises Porra"
+		],
+		"reparto": [
+			{
+				"nombre": "David Castillo",
+				"personaje": "Lázaro"
+			},
+			{
+				"nombre": "Valentina Shen Wu",
+				"personaje": "Mei"
+			},
+			{
+				"nombre": "Jean Jean",
+				"personaje": "Baptiste"
+			},
+			{
+				"nombre": "Cecile van Welie",
+				"personaje": "Hermana Cecile"
+			},
+			{
+				"nombre": "Toni Regueiro",
+				"personaje": "Vicario"
+			},
+			{
+				"nombre": "Danny Radhames Vasquez Castillo",
+				"personaje": "Gordo"
+			},
+			{
+				"nombre": "Victor Ramirez",
+				"personaje": "Felix"
+			},
+			{
+				"nombre": "Augustin Rousseau",
+				"personaje": "General Vincent"
+			}
+		],
+		"valoracion": 7,
+		"trailer": {
+			"youtube": "SbW1qdAXzyE",
+			"nombre": "Bajo el mismo sol - Tráiler",
+			"idioma": "es"
+		},
+		"donde_ver": null,
+		"poster_path": "/h6y0NFIkDPUWjk1qn0wdmn2tnHo.jpg",
+		"backdrop_path": "/dMBTLE8ECw5fDU9ZW9fNqKBMuJD.jpg",
+		"url": "https://www.themoviedb.org/movie/1025393"
+	},
+	"cada-dia-nace-un-listo": {
+		"tmdb_id": 1446912,
+		"confianza": "alta",
+		"titulo": "Cada día nace un listo",
+		"titulo_original": "Cada día nace un listo",
+		"fecha_estreno": "2026-06-05",
+		"sinopsis": "Toni Lomas alcanzó la fama cuando participó en un exitoso talent show. Ahora no tiene donde caerse muerto. Su situación cambia cuando Malena, un amor del pasado, le pone en contacto con Junior, el hijo de un rico empresario, para que robe un valioso cuadro de la casa familiar. Para llevar a cabo el golpe, Toni buscará dos aliados: la Mari y el Gallego, formando un equipo en el que cada uno persigue sus propios intereses.",
+		"duracion": 97,
+		"generos": [
+			"Comedia"
+		],
+		"paises": [
+			"ES"
+		],
+		"idioma_original": "es",
+		"direccion": [
+			"Arantxa Echevarría"
+		],
+		"reparto": [
+			{
+				"nombre": "Hugo Silva",
+				"personaje": "Toni Lomas"
+			},
+			{
+				"nombre": "Susi Sánchez",
+				"personaje": "Mari"
+			},
+			{
+				"nombre": "Dafne Fernández",
+				"personaje": "Malena"
+			},
+			{
+				"nombre": "Jaime Olías",
+				"personaje": "Junior"
+			},
+			{
+				"nombre": "Ginés García Millán",
+				"personaje": "Álvarez Candela"
+			},
+			{
+				"nombre": "Diego Anido",
+				"personaje": "El Gallego"
+			},
+			{
+				"nombre": "Sofía Otero",
+				"personaje": "Jennifer"
+			},
+			{
+				"nombre": "Marina Ostolaza",
+				"personaje": "Jessica"
+			}
+		],
+		"valoracion": 5.654,
+		"trailer": {
+			"youtube": "67KblsBlfdY",
+			"nombre": "Cada día nace un listo - Tráiler",
+			"idioma": "es"
+		},
+		"donde_ver": {
+			"enlace": "https://www.themoviedb.org/movie/1446912-cada-dia-nace-un-listo/watch?locale=ES",
+			"suscripcion": [
+				"Netflix",
+				"Netflix Standard with Ads"
+			],
+			"alquiler": [
+				"Apple TV Store",
+				"Rakuten TV",
+				"Amazon Video",
+				"Acontra Plus"
+			],
+			"compra": [
+				"Apple TV Store",
+				"Rakuten TV",
+				"Amazon Video"
+			]
+		},
+		"poster_path": "/h9MlIuR0HGdmY0T16C9Sy0LJ7l9.jpg",
+		"backdrop_path": "/jvxp3EuQQI0UNYrVhxNeeSvauED.jpg",
+		"url": "https://www.themoviedb.org/movie/1446912"
+	},
+	"calle-malaga": {
+		"tmdb_id": 1399462,
+		"confianza": "alta",
+		"titulo": "Calle Málaga",
+		"titulo_original": "Calle Málaga",
+		"fecha_estreno": "2025-10-31",
+		"sinopsis": "María Ángeles, una mujer de 79 años, vive sola en Tánger disfrutando de su rutina y la ciudad que la vio crecer. Cuando su hija llega desde Madrid para vender el apartamento familiar, ella se resiste a perder su hogar y lucha por recuperar sus pertenencias y recuerdos.",
+		"duracion": 116,
+		"generos": [
+			"Drama"
+		],
+		"paises": [
+			"MA",
+			"FR",
+			"ES",
+			"DE",
+			"BE"
+		],
+		"idioma_original": "es",
+		"direccion": [
+			"Maryam Touzani"
+		],
+		"reparto": [
+			{
+				"nombre": "Carmen Maura",
+				"personaje": "María Ángeles Muñoz"
+			},
+			{
+				"nombre": "Marta Etura",
+				"personaje": "Clara"
+			},
+			{
+				"nombre": "Ahmed Boulane",
+				"personaje": "Abslam"
+			},
+			{
+				"nombre": "Miguel Garcés",
+				"personaje": "Doctor Tovar"
+			},
+			{
+				"nombre": "María Alfonsa Rosso",
+				"personaje": "Josefa"
+			},
+			{
+				"nombre": "La Imèn",
+				"personaje": "Soukaina"
+			},
+			{
+				"nombre": "Tarik Rmili",
+				"personaje": "Agente Inmobiliario"
+			},
+			{
+				"nombre": "Mohamed Naimane",
+				"personaje": "Vendedor Assilah"
+			}
+		],
+		"valoracion": 7.517,
+		"trailer": {
+			"youtube": "S4us7BqwcF4",
+			"nombre": "Calle Málaga - Trailer",
+			"idioma": "es"
+		},
+		"donde_ver": {
+			"enlace": "https://www.themoviedb.org/movie/1399462-calle-malaga/watch?locale=ES",
+			"suscripcion": [
+				"Movistar Plus+",
+				"Movistar Plus+ Ficción Total "
+			],
+			"alquiler": [
+				"Filmin Plus"
+			],
+			"compra": []
+		},
+		"poster_path": "/fWagBXNDk44UaupYtwQOAvDwGiT.jpg",
+		"backdrop_path": "/81jteI5xIztDCFPhMXBTmT5MdW9.jpg",
+		"url": "https://www.themoviedb.org/movie/1399462"
+	},
+	"caminando-con-el-diablo": {
+		"tmdb_id": 1465685,
+		"confianza": "alta",
+		"titulo": "Caminando con el diablo",
+		"titulo_original": "Caminando con el diablo",
+		"fecha_estreno": "2026-03-06",
+		"sinopsis": "España, años ochenta. Miguel y Alicia arrastran la desaparición de su hijo Gabriel. Miguel se consume por la culpa de aquella noche de alcohol en la que lo perdió. Para Alicia, en cambio, quien murió ese día no fue su hijo, sino su marido. Lejos de ese infierno, Philippe, un niño francés de diez años, viaja en caravana junto a sus padres. Sus caminos se cruzan con los de Miguel y Alicia. Ese encuentro desencadena un viaje sin retorno al lado más oscuro del ser humano.",
+		"duracion": 84,
+		"generos": [
+			"Suspense"
+		],
+		"paises": [
+			"ES",
+			"UY"
+		],
+		"idioma_original": "es",
+		"direccion": [
+			"Rubén Pérez-Barrena"
+		],
+		"reparto": [
+			{
+				"nombre": "Tamar Novas",
+				"personaje": "Miguel"
+			},
+			{
+				"nombre": "Marina Salas",
+				"personaje": "Alicia"
+			},
+			{
+				"nombre": "Iván Marcos",
+				"personaje": "Tomás"
+			},
+			{
+				"nombre": "Annick Weerts",
+				"personaje": "Marie"
+			},
+			{
+				"nombre": "Alban Petit",
+				"personaje": "Philippe"
+			},
+			{
+				"nombre": "Mateo Medina",
+				"personaje": "Álamo"
+			},
+			{
+				"nombre": "Vicente Vergara",
+				"personaje": "Ibáñez"
+			},
+			{
+				"nombre": "Andrea Guardiola",
+				"personaje": "Merche"
+			}
+		],
+		"valoracion": 5.5,
+		"trailer": {
+			"youtube": "FKR2BQfJihQ",
+			"nombre": "CAMINANDO CON EL DIABLO. Tráiler oficial. 6 de marzo en cines.",
+			"idioma": "es"
+		},
+		"donde_ver": {
+			"enlace": "https://www.themoviedb.org/movie/1465685-caminando-con-el-diablo/watch?locale=ES",
+			"suscripcion": [
+				"Amazon Prime Video",
+				"Amazon Prime Video with Ads"
+			],
+			"alquiler": [],
+			"compra": []
+		},
+		"poster_path": "/mLYGRXd3t7YGPVgxd7UIfAu2vW0.jpg",
+		"backdrop_path": "/5lOl5DuXQF6vI7wySoIDcv3JgHC.jpg",
+		"url": "https://www.themoviedb.org/movie/1465685"
+	},
+	"cara-de-cona": {
+		"tmdb_id": 1611213,
+		"confianza": "alta",
+		"titulo": "Cara de cona",
+		"titulo_original": "Cara de cona",
+		"fecha_estreno": "2026-03-01",
+		"sinopsis": "Moncho vive y trabaja desde hace años en una pequeña aldea de la Galicia rural. Su paz interior se ve perturbada por la llegada de Pardavila, un vecino bonachón hacia el que siente un odio irracional. Decidido a hacerle la vida imposible, Moncho contempla atónito como todos sus intentos de hacerle infeliz fracasan. Ideará entonces un plan retorcido: un crimen perfecto del que nadie pueda culparle jamás y del que ni el mismo pueda avergonzarse.",
+		"duracion": 17,
+		"generos": [
+			"Comedia",
+			"Crimen"
+		],
+		"paises": [
+			"ES"
+		],
+		"idioma_original": "es",
+		"direccion": [
+			"Guillermo de Oliveira"
+		],
+		"reparto": [
+			{
+				"nombre": "Milo Taboada",
+				"personaje": "Moncho"
+			},
+			{
+				"nombre": "Diego Anido",
+				"personaje": "Pablo Pardavila"
+			},
+			{
+				"nombre": "Nancho Novo",
+				"personaje": "Braulio"
+			},
+			{
+				"nombre": "Alejandro Valverde",
+				"personaje": "Pepe Pita"
+			},
+			{
+				"nombre": "Noah De Diego",
+				"personaje": "Locutor TV"
+			},
+			{
+				"nombre": "Cristina Andrade",
+				"personaje": "Uxía"
+			}
+		],
+		"valoracion": 9,
+		"trailer": null,
+		"donde_ver": {
+			"enlace": "https://www.themoviedb.org/movie/1611213-cara-de-cona/watch?locale=ES",
+			"suscripcion": [
+				"Movistar Plus+",
+				"Movistar Plus+ Ficción Total "
+			],
+			"alquiler": [],
+			"compra": []
+		},
+		"poster_path": "/jnIjIF4CZlWUDemqhvbDngHtyMI.jpg",
+		"backdrop_path": "/rjqRX4cUBJlwRW5zbDP2yRSiZuK.jpg",
+		"url": "https://www.themoviedb.org/movie/1611213"
+	},
+	"carlos-saura-ese-nino-de-la-fotografia": {
+		"tmdb_id": 1650219,
+		"confianza": "manual",
+		"titulo": "Ese niño de la fotografía. Carlos Saura",
+		"titulo_original": "Ese niño de la fotografía. Carlos Saura",
+		"fecha_estreno": "2026-03-09",
+		"sinopsis": "Carlos Saura falleció en febrero del 2023 a los 91 años dejando más de 50 películas que han sido premiadas en los festivales más prestigiosos del mundo, miles de fotografías, dibujos, obras de teatro, novelas y un largo etcétera. Sin embargo, poca gente conoce cómo vivió sus últimos años culminando una de las carreras más prolíficas de la historia del cine y de la cultura contemporánea. A través de su archivo personal e inédito, Anna Saura nos ofrece la cosmovisión de su padre como ejemplo de vida y pasión por la creatividad sin límites.",
+		"duracion": 80,
+		"generos": [
+			"Documental",
+			"Familia"
+		],
+		"paises": [
+			"ES"
+		],
+		"idioma_original": "es",
+		"direccion": [
+			"Anna Saura Ramón"
+		],
+		"reparto": [
+			{
+				"nombre": "Anna Saura Ramón",
+				"personaje": null
+			},
+			{
+				"nombre": "Carlos Saura",
+				"personaje": null
+			},
+			{
+				"nombre": "Eulalia Ramon Estrach",
+				"personaje": null
+			}
+		],
+		"valoracion": null,
+		"trailer": null,
+		"donde_ver": null,
+		"poster_path": "/dxHjc7TxgUH10VAIPrzRURY3jIR.jpg",
+		"backdrop_path": "/i3sgb4jvdgoHhatRgNDweXQksBU.jpg",
+		"url": "https://www.themoviedb.org/movie/1650219"
+	},
+	"coward": {
+		"tmdb_id": 1437981,
+		"confianza": "manual",
+		"titulo": "Cobarde",
+		"titulo_original": "Les Braves",
+		"fecha_estreno": "2026-10-21",
+		"sinopsis": "En 1916, en pleno frente belga de la Primera Guerra Mundial, Pierre acaba de incorporarse al ejército con ganas de demostrar su valía. En la retaguardia conoce a Francis, que organiza espectáculos para levantar la moral de las tropas. Mientras la violencia arrecia, ambos buscan alguna forma de escapar —aunque sea por un instante— de la brutalidad de la guerra.",
+		"duracion": 127,
+		"generos": [
+			"Drama",
+			"Romance",
+			"Bélica"
+		],
+		"paises": [
+			"BE",
+			"FR",
+			"NL",
+			"GB"
+		],
+		"idioma_original": "fr",
+		"direccion": [
+			"Lukas Dhont"
+		],
+		"reparto": [
+			{
+				"nombre": "Emmanuel Macchia",
+				"personaje": "Pierre"
+			},
+			{
+				"nombre": "Valentin Campagne",
+				"personaje": "Francis"
+			},
+			{
+				"nombre": "Jef Jacobs",
+				"personaje": "Jozef Stevens"
+			},
+			{
+				"nombre": "Willem De Schryver",
+				"personaje": "Jacobs"
+			},
+			{
+				"nombre": "Liam Jacqmin",
+				"personaje": "Blanckaert"
+			},
+			{
+				"nombre": "Mistral Guidotti",
+				"personaje": "Gustaaf Cooreman"
+			},
+			{
+				"nombre": "Jonas Wertz",
+				"personaje": "Jozef"
+			},
+			{
+				"nombre": "Boris Bouchat",
+				"personaje": "Thomas"
+			}
+		],
+		"valoracion": 7.488,
+		"trailer": {
+			"youtube": "T1SAZTIZnrQ",
+			"nombre": "Coward - Official Trailer",
+			"idioma": "en"
+		},
+		"donde_ver": null,
+		"poster_path": "/uN8NTdWa6TfPCa9kJWwh8fKJn8Z.jpg",
+		"backdrop_path": "/m8s442rSiRc6tXxmxeqs7UWTP2D.jpg",
+		"url": "https://www.themoviedb.org/movie/1437981"
+	},
+	"cronos": {
+		"tmdb_id": 1549315,
+		"confianza": "alta",
+		"titulo": "Cronos",
+		"titulo_original": "Cronos",
+		"fecha_estreno": "2026-09-04",
+		"sinopsis": "Sigue los cuatro días sucedidos a raíz de la activación de un dispositivo policial el 17 de agosto de 2017 a las 17:34, como reacción al acto terrorista de las Ramblas de Barcelona, hasta concluir con el abatimiento del último terrorista huido.",
+		"duracion": 118,
+		"generos": [
+			"Suspense",
+			"Drama"
+		],
+		"paises": [
+			"ES"
+		],
+		"idioma_original": "ca",
+		"direccion": [
+			"Fernando González Molina"
+		],
+		"reparto": [
+			{
+				"nombre": "Enric Auquer",
+				"personaje": "Jaume"
+			},
+			{
+				"nombre": "Diana Gómez",
+				"personaje": "Daniela"
+			},
+			{
+				"nombre": "Mónica López",
+				"personaje": "Anna"
+			},
+			{
+				"nombre": "Pablo Derqui",
+				"personaje": "Major Trapero"
+			},
+			{
+				"nombre": "Israel Elejalde",
+				"personaje": null
+			},
+			{
+				"nombre": "Xavi Sáez",
+				"personaje": null
+			},
+			{
+				"nombre": "David Vert",
+				"personaje": null
+			},
+			{
+				"nombre": "Joan Pedrola",
+				"personaje": null
+			}
+		],
+		"valoracion": 6,
+		"trailer": {
+			"youtube": "s-S_w_5a0SE",
+			"nombre": "Cronos - Teaser tráiler",
+			"idioma": "es"
+		},
+		"donde_ver": null,
+		"poster_path": "/wZ6UtSmbZdOln1Fctb8HWbhpIQV.jpg",
+		"backdrop_path": "/vLdqmucUqbolrjQbwncr4Po25Eq.jpg",
+		"url": "https://www.themoviedb.org/movie/1549315"
+	},
+	"cronica-del-cansancio": {
+		"tmdb_id": 1711424,
+		"confianza": "alta",
+		"titulo": "Crónica del cansancio",
+		"titulo_original": "Crónica del cansancio",
+		"fecha_estreno": "2026-07-08",
+		"sinopsis": "'Crónica del cansancio' recorre la historia del acceso a la vivienda, el control de la población y el endeudamiento de la clase trabajadora proponiendo un viaje que atraviesa diferentes generaciones hasta llegar hasta nuestro presente.",
+		"duracion": 21,
+		"generos": [],
+		"paises": [],
+		"idioma_original": "es",
+		"direccion": [
+			"Natalia Marín"
+		],
+		"reparto": [
+			{
+				"nombre": "María Albaladejo",
+				"personaje": "Voice"
+			}
+		],
+		"valoracion": null,
+		"trailer": null,
+		"donde_ver": null,
+		"poster_path": "/4gXU9b2wIpDwcUYPDqUqEP6W21F.jpg",
+		"backdrop_path": "/ewQELGrtbd7FylcPQ9xdpWEBFJH.jpg",
+		"url": "https://www.themoviedb.org/movie/1711424"
+	},
+	"deprisa-deprisa": {
+		"tmdb_id": 1703928,
+		"confianza": "alta",
+		"titulo": "Deprisa, deprisa",
+		"titulo_original": "Deprisa, deprisa",
+		"fecha_estreno": "2026-06-26",
+		"sinopsis": "Una pareja formada por una artista y un informático debaten sobre el concepto de progreso. Lo que empieza con las máquinas de autocobro, pasará por la mecanización del Holocausto, las estafas hechas con Inteligencia Artificial y Sofía de Borbón.",
+		"duracion": 15,
+		"generos": [
+			"Documental"
+		],
+		"paises": [
+			"ES"
+		],
+		"idioma_original": "es",
+		"direccion": [
+			"Claudia García de Mateos"
+		],
+		"reparto": [
+			{
+				"nombre": "Claudia García de Mateos",
+				"personaje": "Voz en off (voice)"
+			},
+			{
+				"nombre": "Javier Sánchez Martínez",
+				"personaje": "Voz en off (voice)"
+			},
+			{
+				"nombre": "Teresa Madueño Caballero",
+				"personaje": "Self"
+			},
+			{
+				"nombre": "Jordi Huguet Riba",
+				"personaje": "Self"
+			},
+			{
+				"nombre": "Davide Romelli",
+				"personaje": "Self"
+			},
+			{
+				"nombre": "Jose Luis Lázaro",
+				"personaje": "Self"
+			},
+			{
+				"nombre": "Sergi Merchan",
+				"personaje": "Self"
+			},
+			{
+				"nombre": "Eva Fernández Gimenez",
+				"personaje": "Self"
+			}
+		],
+		"valoracion": null,
+		"trailer": {
+			"youtube": "qQ4aEoNAdH4",
+			"nombre": "Deprisa, deprisa | Hurry, Hurry | Tráiler Oficial",
+			"idioma": "es"
+		},
+		"donde_ver": {
+			"enlace": "https://www.themoviedb.org/movie/1703928-deprisa-deprisa/watch?locale=ES",
+			"suscripcion": [
+				"Movistar Plus+ Ficción Total ",
+				"FlixOlé",
+				"FlixOlé Amazon Channel"
+			],
+			"alquiler": [
+				"Amazon Video"
+			],
+			"compra": [
+				"Amazon Video"
+			]
+		},
+		"poster_path": "/cUxRXttxYP3rdLhYERtwy2LWJ4C.jpg",
+		"backdrop_path": "/bagghDv7TOas2Z73TnZw31lQAtK.jpg",
+		"url": "https://www.themoviedb.org/movie/1703928"
+	},
+	"el-cuerpo-de-cristo": {
+		"tmdb_id": 1570967,
+		"confianza": "alta",
+		"titulo": "El cuerpo de Cristo",
+		"titulo_original": "El cuerpo de Cristo",
+		"fecha_estreno": "2025-11-21",
+		"sinopsis": "Adela padece un trastorno mental que no reconoce como tal, lo que la lleva a buscar la solución en la religión y en los ritos populares. La protagonista se siente incomprendida tanto por su familia como por el entorno médico y psiquiátrico, donde la medicación se presenta como el remedio absoluto a todos sus problemas. Pero ella necesita que alguien escuche lo que realmente le ocurre. Cree estar vigilada, siente una presencia que a veces la toca y le hace daño dejándola prostrada en cama durante días. El único lugar donde su realidad tiene cabida es en la religión, lo que la lleva a visitar a una curandera a la que le confiesa cómo y cuándo empezó todo.",
+		"duracion": 13,
+		"generos": [
+			"Animación",
+			"Drama"
+		],
+		"paises": [
+			"ES"
+		],
+		"idioma_original": "es",
+		"direccion": [
+			"Bea Lema"
+		],
+		"reparto": [
+			{
+				"nombre": "Ana Santos",
+				"personaje": "Adela"
+			},
+			{
+				"nombre": "Andres Bellas",
+				"personaje": "Médico 1"
+			},
+			{
+				"nombre": "Pichu Vallejo",
+				"personaje": "Curandera"
+			},
+			{
+				"nombre": "César Cambeiro",
+				"personaje": "Julio"
+			},
+			{
+				"nombre": "Ana Ouro",
+				"personaje": "Sofia"
+			},
+			{
+				"nombre": "Ana Lemos",
+				"personaje": "Enfermera"
+			},
+			{
+				"nombre": "Nora Abad",
+				"personaje": "Médico 2"
+			},
+			{
+				"nombre": "Luis Iglesias",
+				"personaje": "Cura"
+			}
+		],
+		"valoracion": 6.7,
+		"trailer": {
+			"youtube": "Tp0733RprD0",
+			"nombre": "El Cuerpo de Cristo - Tráiler",
+			"idioma": "es"
+		},
+		"donde_ver": {
+			"enlace": "https://www.themoviedb.org/movie/1570967-el-cuerpo-de-cristo/watch?locale=ES",
+			"suscripcion": [
+				"Movistar Plus+",
+				"Movistar Plus+ Ficción Total "
+			],
+			"alquiler": [],
+			"compra": []
+		},
+		"poster_path": "/4cPx42GlQlNusu07CnmMGjarrFU.jpg",
+		"backdrop_path": "/lEdvjq6eYxJYv1iSvl0SjSM9knc.jpg",
+		"url": "https://www.themoviedb.org/movie/1570967"
+	},
+	"el-fantasma-de-la-quinta": {
+		"tmdb_id": 1484061,
+		"confianza": "alta",
+		"titulo": "El fantasma de la quinta",
+		"titulo_original": "El fantasma de la quinta",
+		"fecha_estreno": "2025-06-07",
+		"sinopsis": "En 1819, un exhausto Francisco de Goya se retira a La Quinta del Sordo para pasar sus últimos días alejado de la vida pública y centrado en su obra. Lamentablemente, en la profunda soledad de esa modesta casa de campo, el pintor cae gravemente enfermo. Más cerca de la muerte que nunca, Francisco de Goya es visitado por los fantasmas de su pasado. Atormentado por estas visitas y con su salud deteriorándose rápidamente, Goya pinta las Pinturas Negras en las paredes de su hogar como último recurso para expulsar a los fantasmas de su vida, perdiendo casi todo en el proceso, incluida su cordura y casi su vida.",
+		"duracion": 18,
+		"generos": [
+			"Animación",
+			"Terror",
+			"Drama",
+			"Fantasía",
+			"Historia"
+		],
+		"paises": [
+			"ES"
+		],
+		"idioma_original": "es",
+		"direccion": [
+			"James A. Castillo"
+		],
+		"reparto": [
+			{
+				"nombre": "Maribel Verdú",
+				"personaje": "Voice"
+			},
+			{
+				"nombre": "Luis Fernando Rios",
+				"personaje": "Francisco de Goya"
+			},
+			{
+				"nombre": "Irene Muro",
+				"personaje": "Stand in de voz"
+			}
+		],
+		"valoracion": 8,
+		"trailer": {
+			"youtube": "UC2GJT3PUS0",
+			"nombre": "The Quinta's Ghost | Official Clip",
+			"idioma": "es"
+		},
+		"donde_ver": {
+			"enlace": "https://www.themoviedb.org/movie/1484061-el-fantasma-de-la-quinta/watch?locale=ES",
+			"suscripcion": [
+				"Movistar Plus+",
+				"Movistar Plus+ Ficción Total "
+			],
+			"alquiler": [],
+			"compra": []
+		},
+		"poster_path": "/mvqbpw31mXcDJHU5ZpC5GXj8Qt6.jpg",
+		"backdrop_path": "/buLpNo4JYLFqouMmxiYJcjna2jg.jpg",
+		"url": "https://www.themoviedb.org/movie/1484061"
+	},
+	"evolution": {
+		"tmdb_id": 1571101,
+		"confianza": "alta",
+		"titulo": "Evolution",
+		"titulo_original": "Evolution",
+		"fecha_estreno": "2026-02-06",
+		"sinopsis": "Cuando una sustancia extraterrestre mezcla el ADN de Zoe con el de sus exóticas mascotas, empieza una divertidísima aventura donde los humanos se animalizan, los animales se humanizan y todos tienen que ponerse de acuerdo para salvar el mundo.",
+		"duracion": 94,
+		"generos": [
+			"Animación",
+			"Familia",
+			"Comedia"
+		],
+		"paises": [
+			"ES"
+		],
+		"idioma_original": "eu",
+		"direccion": [
+			"Julio Soto Gúrpide",
+			"Zayra Muñoz Dominguez"
+		],
+		"reparto": [
+			{
+				"nombre": "Elena Jiménez",
+				"personaje": "Zoe (voice)"
+			},
+			{
+				"nombre": "Claudia Caneda",
+				"personaje": "Peggy (voice) (as Claudia Martínez de Aguirre Caneda)"
+			},
+			{
+				"nombre": "Juan Amador Pulido Fernández",
+				"personaje": "Gordon (voice)"
+			},
+			{
+				"nombre": "Luis Posada",
+				"personaje": "Rufus (voice) (as Luis Posada Cugat)"
+			},
+			{
+				"nombre": "Andrea Villaverde Hernández",
+				"personaje": "Blinky (voice)"
+			},
+			{
+				"nombre": "Iker Bengoetxea Goya",
+				"personaje": "Womby / Kyle (voice)"
+			},
+			{
+				"nombre": "Rodrigo Martín Sacristán",
+				"personaje": "TJ (voice)"
+			},
+			{
+				"nombre": "Silvia Sarmentera",
+				"personaje": "Ronnie (voice)"
+			}
+		],
+		"valoracion": 7.032,
+		"trailer": {
+			"youtube": "vW0--NNLT74",
+			"nombre": "Evolution (2025) - Official English Trailer",
+			"idioma": "en"
+		},
+		"donde_ver": {
+			"enlace": "https://www.themoviedb.org/movie/1571101-evolution/watch?locale=ES",
+			"suscripcion": [
+				"Amazon Prime Video",
+				"Amazon Prime Video with Ads"
+			],
+			"alquiler": [
+				"Apple TV Store",
+				"Rakuten TV",
+				"Amazon Video"
+			],
+			"compra": [
+				"Apple TV Store",
+				"Rakuten TV",
+				"Amazon Video"
+			]
+		},
+		"poster_path": "/vzkouNc5lH0RMRe0ZCEtFHDV2ms.jpg",
+		"backdrop_path": "/zihczzQLrtNufyLoofytqQi6yep.jpg",
+		"url": "https://www.themoviedb.org/movie/1571101"
+	},
+	"fatherland": {
+		"tmdb_id": 1437696,
+		"confianza": "alta",
+		"titulo": "Fatherland",
+		"titulo_original": "Fatherland",
+		"fecha_estreno": "2026-06-19",
+		"sinopsis": "En 1949, Thomas Mann, premio Nobel de Literatura, regresa por primera vez a Alemania tras el final de la guerra, acompañado por su hija Erika (actriz, escritora y piloto de rallies). A bordo de un Buick negro, emprenden un viaje duro por el país que abandonaron dieciséis años antes, cuando los nazis llegaron al poder. Desde Fráncfort (bajo control estadounidense) hasta Weimar (bajo control soviético), padre e hija atraviesan una Alemania en ruinas, ya partida en dos por la Guerra Fría.",
+		"duracion": 82,
+		"generos": [
+			"Drama",
+			"Historia"
+		],
+		"paises": [
+			"PL",
+			"DE",
+			"FR",
+			"IT",
+			"GB"
+		],
+		"idioma_original": "en",
+		"direccion": [
+			"Paweł Pawlikowski"
+		],
+		"reparto": [
+			{
+				"nombre": "Sandra Hüller",
+				"personaje": "Erika Mann"
+			},
+			{
+				"nombre": "Hanns Zischler",
+				"personaje": "Thomas Mann"
+			},
+			{
+				"nombre": "August Diehl",
+				"personaje": "Klaus Mann"
+			},
+			{
+				"nombre": "Anna Madeley",
+				"personaje": "Betty Knox"
+			},
+			{
+				"nombre": "Devid Striesow",
+				"personaje": "Johannes R. Becher"
+			},
+			{
+				"nombre": "David Menkin",
+				"personaje": "Arthur Quint"
+			},
+			{
+				"nombre": "Joachim Meyerhoff",
+				"personaje": "Gustaf Gründgens"
+			},
+			{
+				"nombre": "Enno Trebs",
+				"personaje": "Wieland Wagner"
+			}
+		],
+		"valoracion": 7,
+		"trailer": {
+			"youtube": "52zHLYf25M0",
+			"nombre": "Official Trailer #2 [Subtitled]",
+			"idioma": "en"
+		},
+		"donde_ver": null,
+		"poster_path": "/mb1lrVrsCumVG9MApkTJLu58CZC.jpg",
+		"backdrop_path": "/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
+		"url": "https://www.themoviedb.org/movie/1437696"
+	},
+	"fjord": {
+		"tmdb_id": 1401459,
+		"confianza": "alta",
+		"titulo": "Fjord",
+		"titulo_original": "Fjord",
+		"fecha_estreno": "2026-06-13",
+		"sinopsis": "Los Gheorghius, una pareja rumano‑noruega muy devota, se instala en un pueblo remoto junto a un fiordo, donde entablan una estrecha amistad con sus vecinos, los Halbergs. Sus hijos se hacen amigos pese a haber sido educados de forma muy distinta. Todo cambia cuando la adolescente Elia Gheorghiu aparece en el colegio con moratones, y la comunidad se pregunta si la educación tradicional que reciben los hijos de los Gheorghiu puede estar relacionada.",
+		"duracion": 146,
+		"generos": [
+			"Drama"
+		],
+		"paises": [
+			"RO",
+			"NO",
+			"FR",
+			"FI",
+			"DK",
+			"SE",
+			"US"
+		],
+		"idioma_original": "ro",
+		"direccion": [
+			"Cristian Mungiu"
+		],
+		"reparto": [
+			{
+				"nombre": "Sebastian Stan",
+				"personaje": "Mihai Gheorghiu"
+			},
+			{
+				"nombre": "Renate Reinsve",
+				"personaje": "Lisbet Gheorghiu"
+			},
+			{
+				"nombre": "Lisa Carlehed",
+				"personaje": "Mia Halberg"
+			},
+			{
+				"nombre": "Ellen Dorrit Petersen",
+				"personaje": "Gunda"
+			},
+			{
+				"nombre": "Lisa Loven Kongsli",
+				"personaje": "Frida"
+			},
+			{
+				"nombre": "Henrikke Lund Olsen",
+				"personaje": "Noora Halberg"
+			},
+			{
+				"nombre": "Markus Tønseth",
+				"personaje": "Mats Halberg"
+			},
+			{
+				"nombre": "Vanessa Ceban",
+				"personaje": "Elia Gheorghiu"
+			}
+		],
+		"valoracion": 7.3,
+		"trailer": {
+			"youtube": "frg59VOungA",
+			"nombre": "Official Trailer [Subtitled]",
+			"idioma": "en"
+		},
+		"donde_ver": null,
+		"poster_path": "/9L7ND90Rl6RANG5l0Z5ZfsI3RET.jpg",
+		"backdrop_path": "/rCYzSP07jCA1HuFvrwgaEAPHitT.jpg",
+		"url": "https://www.themoviedb.org/movie/1401459"
+	},
+	"geratzen-den-hori-lo-que-queda": {
+		"tmdb_id": 1573995,
+		"confianza": "alta",
+		"titulo": "Lo que queda",
+		"titulo_original": "Geratzen den hori",
+		"fecha_estreno": "2025-11-23",
+		"sinopsis": "Tras la muerte de su madre en 2011, el director emprende un viaje íntimo a través de los objetos personales y recuerdos que de ella quedan en el presente. Este cortometraje documental explora el duelo y la enfermedad y su relación con la dignidad, los cuidados y la transmisión, reivindicando el cine como herramienta para revelar el pasado.",
+		"duracion": 18,
+		"generos": [
+			"Documental"
+		],
+		"paises": [
+			"ES"
+		],
+		"idioma_original": "eu",
+		"direccion": [
+			"Aitor Gametxo"
+		],
+		"reparto": [],
+		"valoracion": null,
+		"trailer": null,
+		"donde_ver": null,
+		"poster_path": "/3Pr32t30TTPl3N0qRUvjRE1qS1R.jpg",
+		"backdrop_path": null,
+		"url": "https://www.themoviedb.org/movie/1573995"
+	},
+	"hamnet": {
+		"tmdb_id": 858024,
+		"confianza": "alta",
+		"titulo": "Hamnet",
+		"titulo_original": "Hamnet",
+		"fecha_estreno": "2025-11-26",
+		"sinopsis": "Descubre la poderosa historia de amor que inspiró la creación de Hamlet, la intemporal obra maestra de Shakespeare.  La historia de Agnes, la esposa de William Shakespeare, en su lucha por superar la tragedia familiar que irrumpe en su vida. Una historia con el telón de fondo de la creación de una de las más conocidas e importantes obras de Shakespeare, 'Hamlet'.",
+		"duracion": 125,
+		"generos": [
+			"Drama",
+			"Romance"
+		],
+		"paises": [
+			"GB",
+			"US"
+		],
+		"idioma_original": "en",
+		"direccion": [
+			"Chloé Zhao"
+		],
+		"reparto": [
+			{
+				"nombre": "Jessie Buckley",
+				"personaje": "Agnes"
+			},
+			{
+				"nombre": "Paul Mescal",
+				"personaje": "Will"
+			},
+			{
+				"nombre": "Emily Watson",
+				"personaje": "Mary"
+			},
+			{
+				"nombre": "Joe Alwyn",
+				"personaje": "Bartholomew"
+			},
+			{
+				"nombre": "Jacobi Jupe",
+				"personaje": "Hamnet"
+			},
+			{
+				"nombre": "Noah Jupe",
+				"personaje": "Hamlet"
+			},
+			{
+				"nombre": "Olivia Lynes",
+				"personaje": "Judith"
+			},
+			{
+				"nombre": "Justine Mitchell",
+				"personaje": "Joan"
+			}
+		],
+		"valoracion": 7.738,
+		"trailer": {
+			"youtube": "Ith7z6FzLe0",
+			"nombre": "Tráiler Oficial en español",
+			"idioma": "es"
+		},
+		"donde_ver": {
+			"enlace": "https://www.themoviedb.org/movie/858024-hamnet/watch?locale=ES",
+			"suscripcion": [
+				"Movistar Plus+ Ficción Total ",
+				"SkyShowtime",
+				"Sky Showtime Amazon Channel"
+			],
+			"alquiler": [
+				"Apple TV Store",
+				"Rakuten TV",
+				"Filmin Plus"
+			],
+			"compra": [
+				"Apple TV Store",
+				"Rakuten TV",
+				"Amazon Video"
+			]
+		},
+		"poster_path": "/qXF968t2LfHZJ8Zrq2NgMGNomnE.jpg",
+		"backdrop_path": "/yt9m5CiU2MZkQoNl1kqLPODNR4t.jpg",
+		"url": "https://www.themoviedb.org/movie/858024"
+	},
+	"hangar-rojo": {
+		"tmdb_id": 1563588,
+		"confianza": "alta",
+		"titulo": "Hangar Rojo",
+		"titulo_original": "Hangar Rojo",
+		"fecha_estreno": "2026-05-08",
+		"sinopsis": "Mientras el golpe militar de 1973 se despliega en Chile, el Capitán Jorge Silva se debate entre el deber y la conciencia cuando su escuela de aviación se transforma en un centro de detención.",
+		"duracion": 81,
+		"generos": [
+			"Drama",
+			"Historia",
+			"Suspense"
+		],
+		"paises": [
+			"CL",
+			"AR",
+			"IT"
+		],
+		"idioma_original": "es",
+		"direccion": [
+			"Juan Pablo Sallato"
+		],
+		"reparto": [
+			{
+				"nombre": "Nicolás Zárate",
+				"personaje": "Jorge Silva"
+			},
+			{
+				"nombre": "Boris Quercia",
+				"personaje": "Colonel Soler"
+			},
+			{
+				"nombre": "Marcial Tagle",
+				"personaje": "Colonel Jahn"
+			},
+			{
+				"nombre": "Catalina Stuardo",
+				"personaje": "Rosa"
+			},
+			{
+				"nombre": "Arón Hernández",
+				"personaje": "Sargent Hernández"
+			},
+			{
+				"nombre": "Taiu Braver Iosovich",
+				"personaje": "Felipe Agüero Piwonka"
+			},
+			{
+				"nombre": "Juan Cano",
+				"personaje": "Caporal Mujica"
+			}
+		],
+		"valoracion": 7.62,
+		"trailer": {
+			"youtube": "XT0Dd_ZUj9g",
+			"nombre": "Official Trailer",
+			"idioma": "en"
+		},
+		"donde_ver": {
+			"enlace": "https://www.themoviedb.org/movie/1563588-hangar-rojo/watch?locale=ES",
+			"suscripcion": [],
+			"alquiler": [
+				"Movistar Plus+ Ficción Total ",
+				"Amazon Video"
+			],
+			"compra": [
+				"Amazon Video"
+			]
+		},
+		"poster_path": "/e2smZi0wCDFgCbx2gSwbCetPZhF.jpg",
+		"backdrop_path": "/7dvto6jc3R9w46uphDkupiLvqnv.jpg",
+		"url": "https://www.themoviedb.org/movie/1563588"
+	},
+	"historias-del-buen-valle": {
+		"tmdb_id": 1457842,
+		"confianza": "alta",
+		"titulo": "Historias del buen valle",
+		"titulo_original": "Historias del buen valle",
+		"fecha_estreno": "2025-12-17",
+		"sinopsis": "En un barrio periférico donde se encuentran el mundo rural y el urbano, las casas de los primeros migrantes de la posguerra conviven con los nuevos bloques de una ciudad dormitorio donde se concentra la última oleada migratoria. Este rincón humilde se ha convertido en una auténtica aldea global, un retrato sereno y humanista de los conflictos sociales, generacionales e identitarios del mundo actual.",
+		"duracion": 125,
+		"generos": [
+			"Documental"
+		],
+		"paises": [
+			"FR",
+			"ES"
+		],
+		"idioma_original": "es",
+		"direccion": [
+			"José Luis Guerín"
+		],
+		"reparto": [],
+		"valoracion": 6.2,
+		"trailer": {
+			"youtube": "65R3rRHqJ88",
+			"nombre": "Trailer | Good Valley Stories | José Luis Guerin",
+			"idioma": "en"
+		},
+		"donde_ver": {
+			"enlace": "https://www.themoviedb.org/movie/1457842-historias-del-buen-valle/watch?locale=ES",
+			"suscripcion": [
+				"Movistar Plus+",
+				"Movistar Plus+ Ficción Total ",
+				"Filmin"
+			],
+			"alquiler": [],
+			"compra": []
+		},
+		"poster_path": "/vB8WLfHFsKBoQsoEZKHNqZVIqcx.jpg",
+		"backdrop_path": "/6xMTahcNVJHTPlJRihXisHGFiDP.jpg",
+		"url": "https://www.themoviedb.org/movie/1457842"
+	},
+	"in-memoriam": {
+		"tmdb_id": 1665282,
+		"confianza": "manual",
+		"titulo": "In Memoriam",
+		"titulo_original": "In Memoriam",
+		"fecha_estreno": "2026-04-18",
+		"sinopsis": "Alicia, una actriz de 40 años en plena crisis, acude a la Academia de Cine a preguntar: «Si yo me muero ahora… ¿saldría en el 'In Memoriam' de los Goya?»",
+		"duracion": 18,
+		"generos": [],
+		"paises": [
+			"ES"
+		],
+		"idioma_original": "es",
+		"direccion": [
+			"Teresa Bellón",
+			"César F. Calvillo"
+		],
+		"reparto": [
+			{
+				"nombre": "Cristina Soria",
+				"personaje": "Alicia"
+			},
+			{
+				"nombre": "José Troncoso",
+				"personaje": "Javi"
+			},
+			{
+				"nombre": "Betsy Túrnez",
+				"personaje": "La Ginecóloga"
+			},
+			{
+				"nombre": "Pilar Gómez",
+				"personaje": "La de la Academia"
+			},
+			{
+				"nombre": "Toni Acosta",
+				"personaje": "Self"
+			}
+		],
+		"valoracion": null,
+		"trailer": null,
+		"donde_ver": {
+			"enlace": "https://www.themoviedb.org/movie/1665282-in-memoriam/watch?locale=ES",
+			"suscripcion": [
+				"Movistar Plus+",
+				"Movistar Plus+ Ficción Total "
+			],
+			"alquiler": [],
+			"compra": []
+		},
+		"poster_path": "/oCJqHe2qqqsIYDwIlhXWLu63k6f.jpg",
+		"backdrop_path": null,
+		"url": "https://www.themoviedb.org/movie/1665282"
+	},
+	"jaleos": {
+		"tmdb_id": 1736729,
+		"confianza": "alta",
+		"titulo": "Jaleos",
+		"titulo_original": "Jaleos",
+		"fecha_estreno": "2026-09-26",
+		"sinopsis": "A partir de materiales de archivo y una estructura fragmentada y polifónica, la película propone una historia del flamenco que lo vincula con la modernidad, lo popular y lo político. A través de relatos, asociaciones inesperadas y figuras de distintos tiempos y contextos, el filme explora un flamenco impuro, en constante diálogo con el mundo, donde conviven tradición, cultura de masas e imaginario contemporáneo.",
+		"duracion": 78,
+		"generos": [
+			"Documental"
+		],
+		"paises": [
+			"ES"
+		],
+		"idioma_original": "es",
+		"direccion": [
+			"Isaki Lacuesta"
+		],
+		"reparto": [],
+		"valoracion": null,
+		"trailer": null,
+		"donde_ver": null,
+		"poster_path": "/6eJaRsrcmguzLDAGP1nWXzLDYTY.jpg",
+		"backdrop_path": null,
+		"url": "https://www.themoviedb.org/movie/1736729"
+	},
+	"jasmine-y-jambo": {
+		"tmdb_id": 1304939,
+		"confianza": "alta",
+		"titulo": "Jasmine & Jambo",
+		"titulo_original": "Jasmine & Jambo",
+		"fecha_estreno": "2026-12-11",
+		"sinopsis": null,
+		"duracion": 64,
+		"generos": [
+			"Comedia",
+			"Familia",
+			"Música",
+			"Animación"
+		],
+		"paises": [
+			"ES"
+		],
+		"idioma_original": "ca",
+		"direccion": [
+			"Sílvia Cortés"
+		],
+		"reparto": [
+			{
+				"nombre": "Anna Moliner",
+				"personaje": "Jasmine (voice)"
+			},
+			{
+				"nombre": "Tomeu Penya",
+				"personaje": "Jambo (voice)"
+			},
+			{
+				"nombre": "Clara Cortés",
+				"personaje": null
+			}
+		],
+		"valoracion": null,
+		"trailer": null,
+		"donde_ver": null,
+		"poster_path": "/kQ0MoYfE3UhTwSXSnrwVmERtMm4.jpg",
+		"backdrop_path": "/7zbpTABDEqjJmfupWe9f0JjIK26.jpg",
+		"url": "https://www.themoviedb.org/movie/1304939"
+	},
+	"la-pieta": {
+		"tmdb_id": 1648662,
+		"confianza": "alta",
+		"titulo": "La Pietà",
+		"titulo_original": "La Pietà",
+		"fecha_estreno": "2026-12-03",
+		"sinopsis": "Hace más de un siglo, Flosi Björnsson y sus ocho hermanos se aislaron al pie del Vatnajökull, el glaciar más grande de Islandia. Ninguno de ellos se casó ni tuvo hijos. Consagraron sus vidas al glaciar mucho antes de que nadie hablara de su deshielo.  Como el esqueleto de una ballena varado en la orilla, su granja ha permanecido sellada hasta ahora. El fotógrafo Ragnar Axelsson regresa al lugar donde pasó los veranos de su infancia. Al abrir las puertas de la granja, la voz de Flosi resuena una vez más, llamando invisiblemente a otros peregrinos que acuden al glaciar. Su crujido compone un réquiem. Un inmenso manto blanco cubre la piel del glaciar, como un sudario sobre el cuerpo de un hijo moribundo.",
+		"duracion": 82,
+		"generos": [
+			"Documental"
+		],
+		"paises": [
+			"ES",
+			"IS",
+			"LT"
+		],
+		"idioma_original": "is",
+		"direccion": [
+			"Rafa Molés",
+			"Pepe Andreu"
+		],
+		"reparto": [
+			{
+				"nombre": "Ragnar Axelsson",
+				"personaje": "Himself"
+			},
+			{
+				"nombre": "Ingvar E. Sigurðsson",
+				"personaje": "Voiceover"
+			}
+		],
+		"valoracion": null,
+		"trailer": {
+			"youtube": "-0Ck1TgYl2c",
+			"nombre": "LA PIETÀ - TRÁILER OFICIAL (HD)",
+			"idioma": "es"
+		},
+		"donde_ver": null,
+		"poster_path": "/tiAHeGxOLLeXqNTRvd47WBVvYHG.jpg",
+		"backdrop_path": "/rPbH1X2ZuDLCgSY0woa9EoYSX1y.jpg",
+		"url": "https://www.themoviedb.org/movie/1648662"
+	},
+	"la-vida-es-verdi": {
+		"tmdb_id": 1634018,
+		"confianza": "alta",
+		"titulo": "La vida es Verdi",
+		"titulo_original": "La vida és Verdi",
+		"fecha_estreno": "2026-07-17",
+		"sinopsis": "En 2026 se celebra el centenario de los Cines Verdi, el cine en activo más antiguo de Barcelona. Con humor y a través de la mirada de dos niñas, el documental recorre la historia de la sala y de las personas que le han dado vida. Así se dibuja el retrato de un cine que ha dejado huella en el barrio de Gràcia, en la ciudad de Barcelona y en varias generaciones de cinéfilos.",
+		"duracion": 92,
+		"generos": [
+			"Documental",
+			"Comedia"
+		],
+		"paises": [
+			"ES"
+		],
+		"idioma_original": "ca",
+		"direccion": [
+			"Berta García-Lacht"
+		],
+		"reparto": [
+			{
+				"nombre": "Isabel Coixet",
+				"personaje": null
+			},
+			{
+				"nombre": "Albert Serra",
+				"personaje": null
+			},
+			{
+				"nombre": "J. A. Bayona",
+				"personaje": null
+			},
+			{
+				"nombre": "Richard Gere",
+				"personaje": null
+			}
+		],
+		"valoracion": 7.7,
+		"trailer": null,
+		"donde_ver": {
+			"enlace": "https://www.themoviedb.org/movie/1634018-la-vida-es-verdi/watch?locale=ES",
+			"suscripcion": [],
+			"alquiler": [
+				"Rakuten TV",
+				"Filmin Plus",
+				"Amazon Video",
+				"Acontra Plus"
+			],
+			"compra": [
+				"Rakuten TV",
+				"Amazon Video"
+			]
+		},
+		"poster_path": "/s8ysDDcSCU4idgj4UpxG8Mde8Wk.jpg",
+		"backdrop_path": null,
+		"url": "https://www.themoviedb.org/movie/1634018"
+	},
+	"la-violinista": {
+		"tmdb_id": 748681,
+		"confianza": "manual",
+		"titulo": "El violinista",
+		"titulo_original": "The Violinist",
+		"fecha_estreno": "2026-09-17",
+		"sinopsis": "Nos encontramos en Singapur, a finales de la década de 1930. Kai y Fei son amigos de la infancia y aspirantes a violinistas. Cuando Japón invade Malaya en 1941, Kai decide renunciar a su carrera musical para unirse a las fuerzas antijaponesas. Tras la guerra, Kai desaparece. Decidida a encontrarlo, Fei actúa por todo el Sudeste Asiático mientras busca cualquier noticia sobre él. Sin embargo, a medida que pasa el tiempo, Fei debe decidir si ha de encontrar su propia música para definir los años que le quedan de vida.",
+		"duracion": 114,
+		"generos": [
+			"Animación",
+			"Historia",
+			"Música",
+			"Drama"
+		],
+		"paises": [
+			"SG",
+			"ES",
+			"IT",
+			"CO",
+			"MY",
+			"CA"
+		],
+		"idioma_original": "en",
+		"direccion": [
+			"Ervin Han",
+			"Raúl García"
+		],
+		"reparto": [
+			{
+				"nombre": "Tan Kheng Hua",
+				"personaje": "Fei (voice)"
+			},
+			{
+				"nombre": "田邊和也",
+				"personaje": "Takeshi Inoue (voice)"
+			},
+			{
+				"nombre": "Adrian Pang",
+				"personaje": "Lim Bo Seng (voice)"
+			},
+			{
+				"nombre": "Ayden Sng",
+				"personaje": "Kai (voice)"
+			},
+			{
+				"nombre": "Enrique Arce",
+				"personaje": "Hugo (voice)"
+			},
+			{
+				"nombre": "Fang Rong Foo",
+				"personaje": "Young Fei (voice)"
+			},
+			{
+				"nombre": "Inma Sancho",
+				"personaje": "Young Kai (voice)"
+			}
+		],
+		"valoracion": null,
+		"trailer": {
+			"youtube": "38fqIdZ4aZM",
+			"nombre": "Tráiler: La Violinista - Estreno 13/11",
+			"idioma": "es"
+		},
+		"donde_ver": null,
+		"poster_path": "/eS83uVLN6OAH5ZLrUPyoWDVXI2b.jpg",
+		"backdrop_path": "/cM880xhKvr8vp7nfacFi8g6wWkG.jpg",
+		"url": "https://www.themoviedb.org/movie/748681"
+	},
+	"la-virgen-de-la-tosquera": {
+		"tmdb_id": 862739,
+		"confianza": "alta",
+		"titulo": "La virgen de la tosquera",
+		"titulo_original": "La virgen de la tosquera",
+		"fecha_estreno": "2026-01-15",
+		"sinopsis": "Un verano caluroso, a inicios del nuevo milenio. Natalia, Mariela y Josefina, inseparables amigas desde la secundaria, se enamoran perdidamente de Diego. El idilio se interrumpe cuando Diego conoce a Silvia, una mujer de 26 años sumamente llamativa y particular.  Natalia, con ayuda de su abuela Rita, realiza un hechizo contra Diego y Silvia, apelando a macumbas vernáculas. Pero el conjuro no funciona. Esta historia se va escribiendo en los alrededores de la Tosquera, un paraje extraño de un suburbio campestre que Silvia les hace descubrir, donde hay una laguna oculta. Y a medida que el verano avanza, algo empieza a cambiar. Adaptación de cuentos del libro \"Los peligros de fumar en la cama\" de Mariana Enríquez.",
+		"duracion": 95,
+		"generos": [
+			"Terror",
+			"Suspense"
+		],
+		"paises": [
+			"AR",
+			"ES",
+			"MX"
+		],
+		"idioma_original": "es",
+		"direccion": [
+			"Laura Casabé"
+		],
+		"reparto": [
+			{
+				"nombre": "Dolores Oliverio",
+				"personaje": "Natalia"
+			},
+			{
+				"nombre": "Fernanda Echevarría",
+				"personaje": "Silvia"
+			},
+			{
+				"nombre": "Luisa Merelas",
+				"personaje": "Rita"
+			},
+			{
+				"nombre": "Isabel Bracamonte",
+				"personaje": "Josefina"
+			},
+			{
+				"nombre": "Candela Flores",
+				"personaje": "Mariela"
+			},
+			{
+				"nombre": "Agustín Sosa",
+				"personaje": "Diego"
+			},
+			{
+				"nombre": "Dady Brieva",
+				"personaje": "Gerardo"
+			},
+			{
+				"nombre": "Maicol Orihuela",
+				"personaje": "Kechu"
+			}
+		],
+		"valoracion": 5.9,
+		"trailer": {
+			"youtube": "YtmkwXtz-oQ",
+			"nombre": "‘The Virgin Of The Quarry Lake’ first trailer",
+			"idioma": "en"
+		},
+		"donde_ver": {
+			"enlace": "https://www.themoviedb.org/movie/862739-la-virgen-de-la-tosquera/watch?locale=ES",
+			"suscripcion": [
+				"Movistar Plus+",
+				"Movistar Plus+ Ficción Total "
+			],
+			"alquiler": [],
+			"compra": []
+		},
+		"poster_path": "/nLw8adzoWXzF13aHgPVgnfn2rKD.jpg",
+		"backdrop_path": "/bL3zF1MzeqFI4Jnd3avwflzzlor.jpg",
+		"url": "https://www.themoviedb.org/movie/862739"
+	},
+	"moscas": {
+		"tmdb_id": 1437703,
+		"confianza": "alta",
+		"titulo": "Moscas",
+		"titulo_original": "Moscas",
+		"fecha_estreno": "2026-07-01",
+		"sinopsis": "Olga lleva una vida estrictamente controlada y sin ataduras en un enorme edificio de apartamentos. Cuando, por necesidad económica, alquila una habitación a un hombre que también introduce a escondidas a su hijo de nueve años, surge un vínculo inesperado.",
+		"duracion": 101,
+		"generos": [
+			"Drama",
+			"Comedia"
+		],
+		"paises": [
+			"MX"
+		],
+		"idioma_original": "es",
+		"direccion": [
+			"Fernando Eimbcke"
+		],
+		"reparto": [
+			{
+				"nombre": "Bastián Escobar",
+				"personaje": "Cristian"
+			},
+			{
+				"nombre": "Teresa Sánchez",
+				"personaje": "Olga"
+			},
+			{
+				"nombre": "Hugo Ramirez",
+				"personaje": "Tulio"
+			},
+			{
+				"nombre": "Enrique Arreola",
+				"personaje": "Isaac"
+			},
+			{
+				"nombre": "Liam Rivera",
+				"personaje": "Niño en maquinita"
+			},
+			{
+				"nombre": "Evelyn Velazquez",
+				"personaje": "Guardia enojona"
+			},
+			{
+				"nombre": "Paco Peralta",
+				"personaje": "Guardia del hospital"
+			},
+			{
+				"nombre": "Luis Santamaria",
+				"personaje": "Guardia acceso servicio"
+			}
+		],
+		"valoracion": 7.6,
+		"trailer": {
+			"youtube": "wtuCOy5ZW6A",
+			"nombre": "Official Trailer [Subtitled]",
+			"idioma": "en"
+		},
+		"donde_ver": null,
+		"poster_path": "/hs9huYKLyKdcI8LJw9DZ8eiW850.jpg",
+		"backdrop_path": "/dlVvlYfvpD05KYbKFxEUvskvWWd.jpg",
+		"url": "https://www.themoviedb.org/movie/1437703"
+	},
+	"narciso": {
+		"tmdb_id": 1056494,
+		"confianza": "manual",
+		"titulo": "Narciso",
+		"titulo_original": "Narciso",
+		"fecha_estreno": "2026-04-09",
+		"sinopsis": "Asunción, 1959. Él era un Adonis: Joven, guapo, atrevido. Un niño salvaje en una ciudad controlada por un régimen militar. Era deseado tanto por hombres como por mujeres, pero su gran amor era el rock & roll. Una madrugada, su cuerpo apareció atado a su cama, completamente quemado.",
+		"duracion": 100,
+		"generos": [
+			"Drama",
+			"Misterio",
+			"Crimen",
+			"Suspense"
+		],
+		"paises": [
+			"PY",
+			"DE",
+			"BR",
+			"ES",
+			"FR",
+			"PT",
+			"UY"
+		],
+		"idioma_original": "es",
+		"direccion": [
+			"Marcelo Martinessi"
+		],
+		"reparto": [
+			{
+				"nombre": "Diro Romero",
+				"personaje": "Narciso"
+			},
+			{
+				"nombre": "Manuel Cuenca",
+				"personaje": "Lulu"
+			},
+			{
+				"nombre": "Margarita Irún",
+				"personaje": "Goya"
+			},
+			{
+				"nombre": "Arturo Fleitas",
+				"personaje": "Dracula"
+			},
+			{
+				"nombre": "Nahuel Pérez Biscayart",
+				"personaje": "Mr. Wesson"
+			},
+			{
+				"nombre": "Mona Martínez",
+				"personaje": "Nenucha"
+			},
+			{
+				"nombre": "Aníbal Ortíz",
+				"personaje": null
+			},
+			{
+				"nombre": "Natalia Cálcena",
+				"personaje": null
+			}
+		],
+		"valoracion": 9,
+		"trailer": {
+			"youtube": "m2KcpHD-UnU",
+			"nombre": "Official Trailer",
+			"idioma": "en"
+		},
+		"donde_ver": null,
+		"poster_path": "/vaEHXPsVChowbuPfaUKfJ344dAr.jpg",
+		"backdrop_path": "/d5ghx4ZT0mXQxDbcg31oolwp7F2.jpg",
+		"url": "https://www.themoviedb.org/movie/1056494"
+	},
+	"no-al-poalets": {
+		"tmdb_id": 1631620,
+		"confianza": "manual",
+		"titulo": "No als poalets",
+		"titulo_original": "No als poalets",
+		"fecha_estreno": "2026-02-20",
+		"sinopsis": "Los poalets, unos «inofensivos» cubos para reciclar, han dividido al pueblo. Multitud de pancartas y pintadas de «No als poalets» inundan balcones y calles. Comienza la cuenta atrás para las elecciones. Las urnas dirán si esta delirante polarización triunfa y logra voltear el destino del pueblo.",
+		"duracion": 20,
+		"generos": [
+			"Documental"
+		],
+		"paises": [
+			"ES"
+		],
+		"idioma_original": "ca",
+		"direccion": [
+			"Laura García Andreu"
+		],
+		"reparto": [],
+		"valoracion": null,
+		"trailer": null,
+		"donde_ver": {
+			"enlace": "https://www.themoviedb.org/movie/1631620-no-als-poalets/watch?locale=ES",
+			"suscripcion": [
+				"Filmin"
+			],
+			"alquiler": [],
+			"compra": []
+		},
+		"poster_path": "/jdgYiqMfzRAEG2dnOiFIIHVht3.jpg",
+		"backdrop_path": null,
+		"url": "https://www.themoviedb.org/movie/1631620"
+	},
+	"pinchu-es-asi": {
+		"tmdb_id": 1676480,
+		"confianza": "alta",
+		"titulo": "Pinchu es así",
+		"titulo_original": "Pinchu es así",
+		"fecha_estreno": "2026-04-18",
+		"sinopsis": "Pinchu es un guarrete y todos y todas le ríen la gracia, incluida su novia Jimena. Sólo Bea es capaz de verlo tal y como es, aunque tendrá que plantearse si ella está justificando de la misma forma el comportamiento de un ser muy querido",
+		"duracion": 9,
+		"generos": [
+			"Animación"
+		],
+		"paises": [
+			"ES"
+		],
+		"idioma_original": "es",
+		"direccion": [
+			"Carmen Córdoba González"
+		],
+		"reparto": [
+			{
+				"nombre": "Alba Flores",
+				"personaje": "Bea (voice)"
+			},
+			{
+				"nombre": "Helena Lanza",
+				"personaje": "Sol (voice)"
+			},
+			{
+				"nombre": "María Zaragoza",
+				"personaje": "Rebeca (voice)"
+			},
+			{
+				"nombre": "Nüll García",
+				"personaje": "Jimena (voice)"
+			},
+			{
+				"nombre": "Eduardo Rosa",
+				"personaje": "Pinchu (voice)"
+			}
+		],
+		"valoracion": null,
+		"trailer": null,
+		"donde_ver": {
+			"enlace": "https://www.themoviedb.org/movie/1676480-pinchu-es-asi/watch?locale=ES",
+			"suscripcion": [
+				"Movistar Plus+",
+				"Movistar Plus+ Ficción Total "
+			],
+			"alquiler": [],
+			"compra": []
+		},
+		"poster_path": "/cseUesl72uE09y06vuiN47WCKCW.jpg",
+		"backdrop_path": "/t6mF8edXFxzSkTon4iGoNY7c9iE.jpg",
+		"url": "https://www.themoviedb.org/movie/1676480"
+	},
+	"pioneras-solo-querian-jugar": {
+		"tmdb_id": 1444595,
+		"confianza": "alta",
+		"titulo": "Pioneras: solo querían jugar",
+		"titulo_original": "Pioneras: solo querían jugar",
+		"fecha_estreno": "2026-06-12",
+		"sinopsis": "España, años setenta. A pesar de que la ideología franquista siguen profundamente arraigada en la sociedad, un grupo de jóvenes pioneras y un promotor ambicioso están a punto de cambiar la historia del fútbol femenino.",
+		"duracion": 106,
+		"generos": [
+			"Drama"
+		],
+		"paises": [
+			"ES",
+			"PT"
+		],
+		"idioma_original": "es",
+		"direccion": [
+			"Marta Díaz de Lope Díaz"
+		],
+		"reparto": [
+			{
+				"nombre": "Daniel Ibáñez",
+				"personaje": "Javier Poga"
+			},
+			{
+				"nombre": "Aixa Villagrán",
+				"personaje": "Edelmira"
+			},
+			{
+				"nombre": "Sofía de Iznájar",
+				"personaje": "Nati"
+			},
+			{
+				"nombre": "Bruna Lucadamo",
+				"personaje": "Belén"
+			},
+			{
+				"nombre": "Nora Otxoteko",
+				"personaje": "María"
+			},
+			{
+				"nombre": "Leire Aguiar",
+				"personaje": "Ana"
+			},
+			{
+				"nombre": "Lorea Carballo",
+				"personaje": "Ángeles"
+			},
+			{
+				"nombre": "Miriam Rubio",
+				"personaje": "Pepa"
+			}
+		],
+		"valoracion": 7.139,
+		"trailer": null,
+		"donde_ver": {
+			"enlace": "https://www.themoviedb.org/movie/1444595-pioneras-solo-querian-jugar/watch?locale=ES",
+			"suscripcion": [
+				"Movistar Plus+",
+				"Movistar Plus+ Ficción Total "
+			],
+			"alquiler": [
+				"Apple TV Store",
+				"Rakuten TV",
+				"Filmin Plus",
+				"Amazon Video"
+			],
+			"compra": [
+				"Apple TV Store",
+				"Rakuten TV",
+				"Amazon Video"
+			]
+		},
+		"poster_path": "/coXlNNeiySibclnnqzHOuQIqGm.jpg",
+		"backdrop_path": "/vJryAefq6Ec6NiYdKTvXbFMRalB.jpg",
+		"url": "https://www.themoviedb.org/movie/1444595"
+	},
+	"pobre-marciano": {
+		"tmdb_id": 1516828,
+		"confianza": "alta",
+		"titulo": "Pobre Marciano",
+		"titulo_original": "Pobre Marciano",
+		"fecha_estreno": "2026-05-07",
+		"sinopsis": "El nombre que tienen en México puede marcar el destino. ¿Quién decía que era el pobre Marciano Martínez Muela, que solo quería un amigo con quien cantar? Pero el universo siempre conspira para que tus sueños sean complejos.",
+		"duracion": 7,
+		"generos": [
+			"Animación",
+			"Comedia"
+		],
+		"paises": [
+			"ES"
+		],
+		"idioma_original": "es",
+		"direccion": [
+			"Álex Rey"
+		],
+		"reparto": [
+			{
+				"nombre": "Álex Rey",
+				"personaje": "Voz en off"
+			}
+		],
+		"valoracion": null,
+		"trailer": {
+			"youtube": "vGDnHPx4uOw",
+			"nombre": "POBRE MARCIANO. Tráiler.",
+			"idioma": "es"
+		},
+		"donde_ver": {
+			"enlace": "https://www.themoviedb.org/movie/1516828-pobre-marciano/watch?locale=ES",
+			"suscripcion": [
+				"Movistar Plus+",
+				"Movistar Plus+ Ficción Total "
+			],
+			"alquiler": [],
+			"compra": []
+		},
+		"poster_path": "/wwPpz3ZLqR4bVE3VMutR2Ztkvep.jpg",
+		"backdrop_path": "/vNys62mdI7wBrNqL1Tuu1shQUs.jpg",
+		"url": "https://www.themoviedb.org/movie/1516828"
+	},
+	"porque-hoy-es-sabado": {
+		"tmdb_id": 1516110,
+		"confianza": "alta",
+		"titulo": "Porque hoy es sábado",
+		"titulo_original": "Porque Hoje é Sábado",
+		"fecha_estreno": "2025-07-13",
+		"sinopsis": "Un sábado cualquiera se convierte en un conflicto interno para una mujer atrapada entre las exigencias de su vida doméstica y el deseo urgente de escapar. Un retrato íntimo de la rutina, la presión y la necesidad de encontrar un espacio propio.",
+		"duracion": 13,
+		"generos": [
+			"Animación",
+			"Drama"
+		],
+		"paises": [
+			"ES",
+			"PT",
+			"FR"
+		],
+		"idioma_original": "pt",
+		"direccion": [
+			"Alice Guimarães"
+		],
+		"reparto": [
+			{
+				"nombre": "Alice Guimarães",
+				"personaje": "(Voice)"
+			},
+			{
+				"nombre": "Maria Da Luz Medeiros",
+				"personaje": "(Voice)"
+			},
+			{
+				"nombre": "Dan Weisselberg",
+				"personaje": "(Voice)"
+			},
+			{
+				"nombre": "Laura Medeiros",
+				"personaje": "(Voice)"
+			},
+			{
+				"nombre": "Ema Leitâo Simôes",
+				"personaje": "(Voice)"
+			},
+			{
+				"nombre": "Ana Ribeiro Miranda",
+				"personaje": "(Voice)"
+			}
+		],
+		"valoracion": 7.3,
+		"trailer": null,
+		"donde_ver": {
+			"enlace": "https://www.themoviedb.org/movie/1516110-porque-hoje-e-sabado/watch?locale=ES",
+			"suscripcion": [
+				"Movistar Plus+",
+				"Movistar Plus+ Ficción Total "
+			],
+			"alquiler": [],
+			"compra": []
+		},
+		"poster_path": "/B4aJ9cJIGZ7HUG9VeN7BJkEzqa.jpg",
+		"backdrop_path": "/vgJSOxlrBxLVWAsr8K8os9COSK8.jpg",
+		"url": "https://www.themoviedb.org/movie/1516110"
+	},
+	"rose": {
+		"tmdb_id": 1176962,
+		"confianza": "alta",
+		"titulo": "Rose",
+		"titulo_original": "Rose",
+		"fecha_estreno": "2026-04-17",
+		"sinopsis": "En medio de la agitación de la Guerra de los Treinta Años, un misterioso soldado aparece en una apartada aldea protestante afirmando ser el heredero de una mansión abandonada hace mucho tiempo. Su búsqueda de reconocimiento y aceptación se ve complicada por un secreto: ha llegado a la aldea bajo una identidad y un nombre falsos, y fingiendo pertenecer a otro género. Sin embargo, Rose —que es el verdadero nombre del soldado— no se detendrá ante nada para lograr sus objetivos.",
+		"duracion": 94,
+		"generos": [
+			"Drama",
+			"Historia",
+			"Bélica"
+		],
+		"paises": [
+			"AT",
+			"DE"
+		],
+		"idioma_original": "de",
+		"direccion": [
+			"Markus Schleinzer"
+		],
+		"reparto": [
+			{
+				"nombre": "Sandra Hüller",
+				"personaje": "Rose"
+			},
+			{
+				"nombre": "Caro Braun",
+				"personaje": "Suzanna"
+			},
+			{
+				"nombre": "Marisa Growaldt",
+				"personaje": "The Narrator (voice)"
+			},
+			{
+				"nombre": "Robert Gwisdek",
+				"personaje": "The Bailiff"
+			},
+			{
+				"nombre": "Godehard Giese",
+				"personaje": "The Large-Scale Farmer"
+			},
+			{
+				"nombre": "Maria Dragus",
+				"personaje": "His Wife"
+			},
+			{
+				"nombre": "Larisa Faber",
+				"personaje": "His Deceased Wife"
+			},
+			{
+				"nombre": "Annalisa Hohl",
+				"personaje": "His Daughter"
+			}
+		],
+		"valoracion": 7.66,
+		"trailer": {
+			"youtube": "ZLyQudmbc0o",
+			"nombre": "ROSE - Markus Schleinzer - Trailer - Berlinale 2026 - Sandra Hüller - Berlin Film Festival 2026",
+			"idioma": "es"
+		},
+		"donde_ver": null,
+		"poster_path": "/3myAuZIQdQNrAXpQKA4zk5Z163s.jpg",
+		"backdrop_path": "/1KUzZMCBOtInUFoGUEJJsQyQKVi.jpg",
+		"url": "https://www.themoviedb.org/movie/1176962"
+	},
+	"ser-un-hombre": {
+		"tmdb_id": 1528509,
+		"confianza": "alta",
+		"titulo": "Ser un hombre",
+		"titulo_original": "Ser un hombre",
+		"fecha_estreno": "2025-08-08",
+		"sinopsis": "Miguelito, un inocente niño de siete años, acompaña a su padre y a su abuelo en una cacería que le cambiará para siempre.",
+		"duracion": 20,
+		"generos": [
+			"Drama"
+		],
+		"paises": [
+			"ES"
+		],
+		"idioma_original": "es",
+		"direccion": [
+			"Lucas Parra"
+		],
+		"reparto": [
+			{
+				"nombre": "Raúl Prieto",
+				"personaje": "Miguel"
+			},
+			{
+				"nombre": "Lucas Catalán",
+				"personaje": "Miguelito"
+			},
+			{
+				"nombre": "José Luis Rasero",
+				"personaje": "Abuelo Luis"
+			},
+			{
+				"nombre": "Nico Montoya",
+				"personaje": "Emilio"
+			},
+			{
+				"nombre": "Judit Farrés",
+				"personaje": "Silvia"
+			}
+		],
+		"valoracion": 8,
+		"trailer": {
+			"youtube": "K4N4bioLucU",
+			"nombre": "SER UN HOMBRE - Tráiler oficial",
+			"idioma": "es"
+		},
+		"donde_ver": {
+			"enlace": "https://www.themoviedb.org/movie/1528509-ser-un-hombre/watch?locale=ES",
+			"suscripcion": [
+				"Movistar Plus+",
+				"Movistar Plus+ Ficción Total "
+			],
+			"alquiler": [],
+			"compra": []
+		},
+		"poster_path": "/xQSn7lS47i65lH9bWhnIhgMShh4.jpg",
+		"backdrop_path": "/xww3Mkx9KUkeUMxi9Tv449xwhhA.jpg",
+		"url": "https://www.themoviedb.org/movie/1528509"
+	},
+	"talk-me": {
+		"tmdb_id": 1470477,
+		"confianza": "alta",
+		"titulo": "Talk Me",
+		"titulo_original": "Talk Me",
+		"fecha_estreno": "2026-03-16",
+		"sinopsis": "En un mundo donde el sexo casual es rutina y las conversaciones sinceras son tabú, Pedro, un mestizo atrapado en un matrimonio sin pasión, encuentra un escape a través de la música. Cuando conoce a Kira, otra forastera que comparte su anhelo por una verdadera intimidad, ambos inician un arriesgado affair basado en palabras, decididos a huir de sus represivos pueblos hacia \"La Gran Ciudad\", donde la gente habla libremente unos con otros.",
+		"duracion": 20,
+		"generos": [
+			"Drama",
+			"Romance",
+			"Comedia"
+		],
+		"paises": [
+			"US",
+			"ES"
+		],
+		"idioma_original": "es",
+		"direccion": [
+			"Joecar Hanna"
+		],
+		"reparto": [
+			{
+				"nombre": "Joecar Hanna",
+				"personaje": "Pedro"
+			},
+			{
+				"nombre": "Albert Carbó",
+				"personaje": "Tomás"
+			},
+			{
+				"nombre": "Carlos Gorbe",
+				"personaje": "Fernando"
+			},
+			{
+				"nombre": "Melanie Smith",
+				"personaje": "Kira"
+			}
+		],
+		"valoracion": null,
+		"trailer": null,
+		"donde_ver": null,
+		"poster_path": "/A8phgDCLxHC3ShdJnbqMLU4PoJi.jpg",
+		"backdrop_path": "/kqYfc4vEc7oJLopFSvKWiqigKEn.jpg",
+		"url": "https://www.themoviedb.org/movie/1470477"
+	},
+	"todo-lo-que-nunca-fuimos": {
+		"tmdb_id": 1497463,
+		"confianza": "alta",
+		"titulo": "Todo lo que nunca fuimos",
+		"titulo_original": "Todo lo que nunca fuimos",
+		"fecha_estreno": "2026-06-04",
+		"sinopsis": "Cuando a su hermano mayor le ofrecen un trabajo lejos de casa, una joven aspirante a pintora, destrozada por un trágico accidente que se llevó a sus padres, le pide a su mejor amigo que cuide de ella. A medida que su atracción mutua crece hasta proporciones insoportables, los dos deben decidir si reprimir su amor o dejar que suceda.",
+		"duracion": 107,
+		"generos": [
+			"Drama",
+			"Romance"
+		],
+		"paises": [
+			"ES",
+			"US"
+		],
+		"idioma_original": "es",
+		"direccion": [
+			"Jorge Alonso"
+		],
+		"reparto": [
+			{
+				"nombre": "Margarida Corceiro",
+				"personaje": "Leah Jones"
+			},
+			{
+				"nombre": "Maxi Iglesias",
+				"personaje": "Axel Nguyen"
+			},
+			{
+				"nombre": "Natalia Rodríguez",
+				"personaje": "Elena"
+			},
+			{
+				"nombre": "Sebastián Zurita",
+				"personaje": "Oliver"
+			},
+			{
+				"nombre": "Adriana Hormigos",
+				"personaje": "Belén"
+			},
+			{
+				"nombre": "Javier Tolosa",
+				"personaje": "Alejandro"
+			},
+			{
+				"nombre": "Alan Miranda",
+				"personaje": "Axel de niño"
+			},
+			{
+				"nombre": "Joan Pedrola",
+				"personaje": "Pablo"
+			}
+		],
+		"valoracion": 8.147,
+		"trailer": {
+			"youtube": "yIFKEesrzIQ",
+			"nombre": "Todo lo que nunca fuimos - Tráiler",
+			"idioma": "es"
+		},
+		"donde_ver": {
+			"enlace": "https://www.themoviedb.org/movie/1497463-todo-lo-que-nunca-fuimos/watch?locale=ES",
+			"suscripcion": [
+				"Movistar Plus+ Ficción Total ",
+				"HBO Max",
+				"HBO Max Amazon Channel"
+			],
+			"alquiler": [
+				"Apple TV Store",
+				"Rakuten TV",
+				"Filmin Plus",
+				"Amazon Video"
+			],
+			"compra": [
+				"Apple TV Store",
+				"Rakuten TV",
+				"Amazon Video"
+			]
+		},
+		"poster_path": "/zqxIT48mWFsC4NSjGEHAcp1pjEo.jpg",
+		"backdrop_path": "/liVDJBzSplrboMCykKydhaaR215.jpg",
+		"url": "https://www.themoviedb.org/movie/1497463"
+	},
+	"una-vocal": {
+		"tmdb_id": 1565368,
+		"confianza": "alta",
+		"titulo": "Una vocal",
+		"titulo_original": "Una vocal",
+		"fecha_estreno": "2025-05-12",
+		"sinopsis": "Ana y Amparo, hija y madre, se enfrentan a los recuerdos familiares en uno de los lugares más extraños de su vida: la salita de espera de un anatómico forense. Al otro lado les espera el cadáver del hombre que les ha destrozado la vida. Están allí para reconocerlo , después de que este haya sufrido un terrible accidente.",
+		"duracion": 14,
+		"generos": [
+			"Comedia"
+		],
+		"paises": [
+			"ES"
+		],
+		"idioma_original": "es",
+		"direccion": [
+			"Polo Menárguez"
+		],
+		"reparto": [
+			{
+				"nombre": "Sonia Almarcha",
+				"personaje": "Amparo"
+			},
+			{
+				"nombre": "Mirela Balić",
+				"personaje": "Ana"
+			},
+			{
+				"nombre": "Fran Cantos",
+				"personaje": "Forense"
+			},
+			{
+				"nombre": "Lydia Paredes",
+				"personaje": "Enfermera"
+			},
+			{
+				"nombre": "Pau Sansa",
+				"personaje": "Enfermero"
+			}
+		],
+		"valoracion": 6,
+		"trailer": {
+			"youtube": "7XN12MteLy8",
+			"nombre": "DAMA Cortos: ‘Una vocal’, de Polo Menárguez",
+			"idioma": "es"
+		},
+		"donde_ver": {
+			"enlace": "https://www.themoviedb.org/movie/1565368-una-vocal/watch?locale=ES",
+			"suscripcion": [
+				"Movistar Plus+",
+				"Movistar Plus+ Ficción Total "
+			],
+			"alquiler": [],
+			"compra": []
+		},
+		"poster_path": "/o8CaY51iJDlADUx1mL6gwg1ykJw.jpg",
+		"backdrop_path": "/3JGFs5nVof2o2pKMqNfWSxArcts.jpg",
+		"url": "https://www.themoviedb.org/movie/1565368"
+	},
+	"winnipeg-el-barco-de-la-esperanza": {
+		"tmdb_id": 815043,
+		"confianza": "alta",
+		"titulo": "Winnipeg, El Barco de la Esperanza",
+		"titulo_original": "Winnipeg, El Barco de la Esperanza",
+		"fecha_estreno": "2026-07-10",
+		"sinopsis": null,
+		"duracion": 82,
+		"generos": [
+			"Aventura",
+			"Animación",
+			"Drama",
+			"Historia",
+			"Bélica"
+		],
+		"paises": [
+			"CL",
+			"FR",
+			"ES"
+		],
+		"idioma_original": "es",
+		"direccion": [
+			"Elio Quiroga",
+			"Beñat Beitia"
+		],
+		"reparto": [],
+		"valoracion": null,
+		"trailer": {
+			"youtube": "8wrBnxUn1xc",
+			"nombre": "Winnipeg, el barco de la esperanza - Tráiler",
+			"idioma": "es"
+		},
+		"donde_ver": null,
+		"poster_path": "/kbyVwqt7QRW40YQJdMdBRka89Z4.jpg",
+		"backdrop_path": "/4zJ562gmJwdRV8VeneQgEpKjQjo.jpg",
+		"url": "https://www.themoviedb.org/movie/815043"
+	}
+}

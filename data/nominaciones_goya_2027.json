@@ -1,0 +1,920 @@
+{
+  "edicion": "Premios Goya 2027",
+  "fuente": "RTVE",
+  "fecha_gala": "2027-02-06",
+  "lugar_gala": "Navarra Arena, Pamplona",
+  "total_categorias": 28,
+  "total_nominaciones": 140,
+  "total_titulos": 62,
+  "peliculas": [
+    {
+      "posicion": 1,
+      "pelicula": "La bola negra",
+      "nominaciones": 20,
+      "categorias": [
+        {
+          "categoria": "Mejor película"
+        },
+        {
+          "categoria": "Mejor dirección",
+          "nominado": "Javier Calvo y Javier Ambrossi"
+        },
+        {
+          "categoria": "Mejor actriz de reparto",
+          "nominado": "Lola Dueñas"
+        },
+        {
+          "categoria": "Mejor actriz de reparto",
+          "nominado": "Penélope Cruz"
+        },
+        {
+          "categoria": "Mejor actor de reparto",
+          "nominado": "Carlos González"
+        },
+        {
+          "categoria": "Mejor actor de reparto",
+          "nominado": "Miguel Bernardeau"
+        },
+        {
+          "categoria": "Mejor actriz revelación",
+          "nominado": "Yenesi"
+        },
+        {
+          "categoria": "Mejor actor revelación",
+          "nominado": "Guitarricadelafuente"
+        },
+        {
+          "categoria": "Mejor actor revelación",
+          "nominado": "Milo Quifes"
+        },
+        {
+          "categoria": "Mejor guion adaptado"
+        },
+        {
+          "categoria": "Mejor música original"
+        },
+        {
+          "categoria": "Mejor canción original",
+          "nominado": "\"La nieve\""
+        },
+        {
+          "categoria": "Mejor dirección de producción"
+        },
+        {
+          "categoria": "Mejor dirección de fotografía"
+        },
+        {
+          "categoria": "Mejor montaje"
+        },
+        {
+          "categoria": "Mejor dirección de arte"
+        },
+        {
+          "categoria": "Mejor maquillaje y peluquería"
+        },
+        {
+          "categoria": "Mejor diseño de vestuario"
+        },
+        {
+          "categoria": "Mejor sonido"
+        },
+        {
+          "categoria": "Mejores efectos especiales"
+        }
+      ]
+    },
+    {
+      "posicion": 2,
+      "pelicula": "El ser querido",
+      "nominaciones": 14,
+      "categorias": [
+        {
+          "categoria": "Mejor película"
+        },
+        {
+          "categoria": "Mejor dirección",
+          "nominado": "Rodrigo Sorogoyen"
+        },
+        {
+          "categoria": "Mejor actriz protagonista",
+          "nominado": "Victoria Luengo"
+        },
+        {
+          "categoria": "Mejor actor protagonista",
+          "nominado": "Javier Bardem"
+        },
+        {
+          "categoria": "Mejor actor de reparto",
+          "nominado": "Raúl Arévalo"
+        },
+        {
+          "categoria": "Mejor guion original"
+        },
+        {
+          "categoria": "Mejor dirección de producción"
+        },
+        {
+          "categoria": "Mejor dirección de fotografía"
+        },
+        {
+          "categoria": "Mejor montaje"
+        },
+        {
+          "categoria": "Mejor dirección de arte"
+        },
+        {
+          "categoria": "Mejor maquillaje y peluquería"
+        },
+        {
+          "categoria": "Mejor diseño de vestuario"
+        },
+        {
+          "categoria": "Mejor sonido"
+        },
+        {
+          "categoria": "Mejores efectos especiales"
+        }
+      ]
+    },
+    {
+      "posicion": 3,
+      "pelicula": "Amarga Navidad",
+      "nominaciones": 9,
+      "categorias": [
+        {
+          "categoria": "Mejor dirección",
+          "nominado": "Pedro Almodóvar"
+        },
+        {
+          "categoria": "Mejor actriz protagonista",
+          "nominado": "Bárbara Lennie"
+        },
+        {
+          "categoria": "Mejor actriz de reparto",
+          "nominado": "Aitana Sánchez-Gijón"
+        },
+        {
+          "categoria": "Mejor guion adaptado"
+        },
+        {
+          "categoria": "Mejor música original"
+        },
+        {
+          "categoria": "Mejor dirección de producción"
+        },
+        {
+          "categoria": "Mejor dirección de fotografía"
+        },
+        {
+          "categoria": "Mejor dirección de arte"
+        },
+        {
+          "categoria": "Mejor sonido"
+        }
+      ]
+    },
+    {
+      "posicion": 4,
+      "pelicula": "5 minutos más",
+      "nominaciones": 7,
+      "categorias": [
+        {
+          "categoria": "Mejor película"
+        },
+        {
+          "categoria": "Mejor dirección",
+          "nominado": "Javier Ruiz Caldera"
+        },
+        {
+          "categoria": "Mejor actor de reparto",
+          "nominado": "Javier Cámara"
+        },
+        {
+          "categoria": "Mejor guion original"
+        },
+        {
+          "categoria": "Mejor montaje"
+        },
+        {
+          "categoria": "Mejor sonido"
+        },
+        {
+          "categoria": "Mejores efectos especiales"
+        }
+      ]
+    },
+    {
+      "posicion": 5,
+      "pelicula": "Sacamantecas",
+      "nominaciones": 6,
+      "categorias": [
+        {
+          "categoria": "Mejor dirección de producción"
+        },
+        {
+          "categoria": "Mejor dirección de fotografía"
+        },
+        {
+          "categoria": "Mejor dirección de arte"
+        },
+        {
+          "categoria": "Mejor maquillaje y peluquería"
+        },
+        {
+          "categoria": "Mejor diseño de vestuario"
+        },
+        {
+          "categoria": "Mejores efectos especiales"
+        }
+      ]
+    },
+    {
+      "posicion": 6,
+      "pelicula": "Yo no moriré de amor",
+      "nominaciones": 5,
+      "categorias": [
+        {
+          "categoria": "Mejor actriz de reparto",
+          "nominado": "Sonia Almarcha"
+        },
+        {
+          "categoria": "Mejor actriz revelación",
+          "nominado": "Júlia Mascort"
+        },
+        {
+          "categoria": "Mejor actor revelación",
+          "nominado": "Guillermo Benet"
+        },
+        {
+          "categoria": "Mejor dirección novel",
+          "nominado": "Marta Matute"
+        },
+        {
+          "categoria": "Mejor guion original"
+        }
+      ]
+    },
+    {
+      "posicion": 7,
+      "pelicula": "Arriba Tutto",
+      "nominaciones": 4,
+      "categorias": [
+        {
+          "categoria": "Mejor canción original",
+          "nominado": "\"Canto de los quedan\""
+        },
+        {
+          "categoria": "Mejor dirección de arte"
+        },
+        {
+          "categoria": "Mejor maquillaje y peluquería"
+        },
+        {
+          "categoria": "Mejor diseño de vestuario"
+        }
+      ]
+    },
+    {
+      "posicion": 8,
+      "pelicula": "Balandrau, viento salvaje",
+      "nominaciones": 3,
+      "categorias": [
+        {
+          "categoria": "Mejor actor protagonista",
+          "nominado": "Álvaro Cervantes"
+        },
+        {
+          "categoria": "Mejor música original"
+        },
+        {
+          "categoria": "Mejores efectos especiales"
+        }
+      ]
+    },
+    {
+      "posicion": 8,
+      "pelicula": "El director",
+      "nominaciones": 3,
+      "categorias": [
+        {
+          "categoria": "Mejor película"
+        },
+        {
+          "categoria": "Mejor actor protagonista",
+          "nominado": "David Verdaguer"
+        },
+        {
+          "categoria": "Mejor guion adaptado"
+        }
+      ]
+    },
+    {
+      "posicion": 8,
+      "pelicula": "La luz",
+      "nominaciones": 3,
+      "categorias": [
+        {
+          "categoria": "Mejor actor protagonista",
+          "nominado": "Alberto San Juan"
+        },
+        {
+          "categoria": "Mejor guion original"
+        },
+        {
+          "categoria": "Mejor montaje"
+        }
+      ]
+    },
+    {
+      "posicion": 8,
+      "pelicula": "Ruega por nosotras",
+      "nominaciones": 3,
+      "categorias": [
+        {
+          "categoria": "Mejor actriz de reparto",
+          "nominado": "Adelfa Calvo"
+        },
+        {
+          "categoria": "Mejor actriz revelación",
+          "nominado": "Manuela Calle"
+        },
+        {
+          "categoria": "Mejor maquillaje y peluquería"
+        }
+      ]
+    },
+    {
+      "posicion": 8,
+      "pelicula": "Tres adioses",
+      "nominaciones": 3,
+      "categorias": [
+        {
+          "categoria": "Mejor película"
+        },
+        {
+          "categoria": "Mejor dirección",
+          "nominado": "Isabel Coixet"
+        },
+        {
+          "categoria": "Mejor guion adaptado"
+        }
+      ]
+    },
+    {
+      "posicion": 8,
+      "pelicula": "Viva",
+      "nominaciones": 3,
+      "categorias": [
+        {
+          "categoria": "Mejor actriz protagonista",
+          "nominado": "Aina Clotet"
+        },
+        {
+          "categoria": "Mejor actor revelación",
+          "nominado": "Marc Soler"
+        },
+        {
+          "categoria": "Mejor dirección novel",
+          "nominado": "Aina Clotet"
+        }
+      ]
+    },
+    {
+      "posicion": 14,
+      "pelicula": "Altas capacidades",
+      "nominaciones": 2,
+      "categorias": [
+        {
+          "categoria": "Mejor actor de reparto",
+          "nominado": "Juan Diego Botto"
+        },
+        {
+          "categoria": "Mejor guion original"
+        }
+      ]
+    },
+    {
+      "posicion": 14,
+      "pelicula": "Aída y vuelta",
+      "nominaciones": 2,
+      "categorias": [
+        {
+          "categoria": "Mejor guion adaptado"
+        },
+        {
+          "categoria": "Mejor montaje"
+        }
+      ]
+    },
+    {
+      "posicion": 14,
+      "pelicula": "Corredora",
+      "nominaciones": 2,
+      "categorias": [
+        {
+          "categoria": "Mejor actriz revelación",
+          "nominado": "Alba Sáez"
+        },
+        {
+          "categoria": "Mejor dirección novel",
+          "nominado": "Laura García Alonso"
+        }
+      ]
+    },
+    {
+      "posicion": 14,
+      "pelicula": "El mal padre",
+      "nominaciones": 2,
+      "categorias": [
+        {
+          "categoria": "Mejor actor protagonista",
+          "nominado": "Eduard Fernández"
+        },
+        {
+          "categoria": "Mejor actriz revelación",
+          "nominado": "Meritxell Calvo"
+        }
+      ]
+    },
+    {
+      "posicion": 14,
+      "pelicula": "El pezón de Elena",
+      "nominaciones": 2,
+      "categorias": [
+        {
+          "categoria": "Mejor música original"
+        },
+        {
+          "categoria": "Mejor canción original",
+          "nominado": "\"El lugar de tus recuerdos\""
+        }
+      ]
+    },
+    {
+      "posicion": 14,
+      "pelicula": "Esta soledad",
+      "nominaciones": 2,
+      "categorias": [
+        {
+          "categoria": "Mejor actriz protagonista",
+          "nominado": "Marina Salas"
+        },
+        {
+          "categoria": "Mejor dirección novel",
+          "nominado": "Javier Giner"
+        }
+      ]
+    },
+    {
+      "posicion": 14,
+      "pelicula": "Iván & Hadoum",
+      "nominaciones": 2,
+      "categorias": [
+        {
+          "categoria": "Mejor actor revelación",
+          "nominado": "Silver Chicón"
+        },
+        {
+          "categoria": "Mejor dirección novel",
+          "nominado": "Ian de la Rosa"
+        }
+      ]
+    },
+    {
+      "posicion": 14,
+      "pelicula": "Tadeo Jones y la lámpara maravillosa",
+      "nominaciones": 2,
+      "categorias": [
+        {
+          "categoria": "Mejor música original"
+        },
+        {
+          "categoria": "Mejor película de animación"
+        }
+      ]
+    },
+    {
+      "posicion": 22,
+      "pelicula": "Abril, hoy no es invierno",
+      "nominaciones": 1,
+      "categorias": [
+        {
+          "categoria": "Mejor cortometraje documental"
+        }
+      ]
+    },
+    {
+      "posicion": 22,
+      "pelicula": "Anguita. El hombre de los tres siglos",
+      "nominaciones": 1,
+      "categorias": [
+        {
+          "categoria": "Mejor película documental"
+        }
+      ]
+    },
+    {
+      "posicion": 22,
+      "pelicula": "Bajo el mismo sol",
+      "nominaciones": 1,
+      "categorias": [
+        {
+          "categoria": "Mejor película iberoamericana"
+        }
+      ],
+      "pais": "República Dominicana"
+    },
+    {
+      "posicion": 22,
+      "pelicula": "Cada día nace un listo",
+      "nominaciones": 1,
+      "categorias": [
+        {
+          "categoria": "Mejor sonido"
+        }
+      ]
+    },
+    {
+      "posicion": 22,
+      "pelicula": "Calle Málaga",
+      "nominaciones": 1,
+      "categorias": [
+        {
+          "categoria": "Mejor actriz protagonista",
+          "nominado": "Carmen Maura"
+        }
+      ]
+    },
+    {
+      "posicion": 22,
+      "pelicula": "Caminando con el diablo",
+      "nominaciones": 1,
+      "categorias": [
+        {
+          "categoria": "Mejor dirección de fotografía"
+        }
+      ]
+    },
+    {
+      "posicion": 22,
+      "pelicula": "Cara de cona",
+      "nominaciones": 1,
+      "categorias": [
+        {
+          "categoria": "Mejor cortometraje de ficción"
+        }
+      ]
+    },
+    {
+      "posicion": 22,
+      "pelicula": "Carlos Saura. Ese niño de la fotografía",
+      "nominaciones": 1,
+      "categorias": [
+        {
+          "categoria": "Mejor película documental"
+        }
+      ]
+    },
+    {
+      "posicion": 22,
+      "pelicula": "Coward",
+      "nominaciones": 1,
+      "categorias": [
+        {
+          "categoria": "Mejor película europea"
+        }
+      ],
+      "pais": "Bélgica"
+    },
+    {
+      "posicion": 22,
+      "pelicula": "Cronos",
+      "nominaciones": 1,
+      "categorias": [
+        {
+          "categoria": "Mejor dirección de producción"
+        }
+      ]
+    },
+    {
+      "posicion": 22,
+      "pelicula": "Crónica del cansancio",
+      "nominaciones": 1,
+      "categorias": [
+        {
+          "categoria": "Mejor cortometraje documental"
+        }
+      ]
+    },
+    {
+      "posicion": 22,
+      "pelicula": "Deprisa deprisa",
+      "nominaciones": 1,
+      "categorias": [
+        {
+          "categoria": "Mejor cortometraje documental"
+        }
+      ]
+    },
+    {
+      "posicion": 22,
+      "pelicula": "El cuerpo de Cristo",
+      "nominaciones": 1,
+      "categorias": [
+        {
+          "categoria": "Mejor cortometraje de animación"
+        }
+      ]
+    },
+    {
+      "posicion": 22,
+      "pelicula": "El fantasma de la Quinta",
+      "nominaciones": 1,
+      "categorias": [
+        {
+          "categoria": "Mejor cortometraje de animación"
+        }
+      ]
+    },
+    {
+      "posicion": 22,
+      "pelicula": "Evolution",
+      "nominaciones": 1,
+      "categorias": [
+        {
+          "categoria": "Mejor película de animación"
+        }
+      ]
+    },
+    {
+      "posicion": 22,
+      "pelicula": "Fatherland",
+      "nominaciones": 1,
+      "categorias": [
+        {
+          "categoria": "Mejor película europea"
+        }
+      ],
+      "pais": "Polonia"
+    },
+    {
+      "posicion": 22,
+      "pelicula": "Fjord",
+      "nominaciones": 1,
+      "categorias": [
+        {
+          "categoria": "Mejor película europea"
+        }
+      ],
+      "pais": "Rumanía"
+    },
+    {
+      "posicion": 22,
+      "pelicula": "Geratzen den hori (Lo que queda)",
+      "nominaciones": 1,
+      "categorias": [
+        {
+          "categoria": "Mejor cortometraje documental"
+        }
+      ]
+    },
+    {
+      "posicion": 22,
+      "pelicula": "Hamnet",
+      "nominaciones": 1,
+      "categorias": [
+        {
+          "categoria": "Mejor película europea"
+        }
+      ],
+      "pais": "Reino Unido"
+    },
+    {
+      "posicion": 22,
+      "pelicula": "Hangar rojo",
+      "nominaciones": 1,
+      "categorias": [
+        {
+          "categoria": "Mejor película iberoamericana"
+        }
+      ],
+      "pais": "Chile"
+    },
+    {
+      "posicion": 22,
+      "pelicula": "Historias del buen valle",
+      "nominaciones": 1,
+      "categorias": [
+        {
+          "categoria": "Mejor película documental"
+        }
+      ]
+    },
+    {
+      "posicion": 22,
+      "pelicula": "In memoriam",
+      "nominaciones": 1,
+      "categorias": [
+        {
+          "categoria": "Mejor cortometraje de ficción"
+        }
+      ]
+    },
+    {
+      "posicion": 22,
+      "pelicula": "Jaleos",
+      "nominaciones": 1,
+      "categorias": [
+        {
+          "categoria": "Mejor película documental"
+        }
+      ]
+    },
+    {
+      "posicion": 22,
+      "pelicula": "Jasmine & Jambo",
+      "nominaciones": 1,
+      "categorias": [
+        {
+          "categoria": "Mejor película de animación"
+        }
+      ]
+    },
+    {
+      "posicion": 22,
+      "pelicula": "La pietà",
+      "nominaciones": 1,
+      "categorias": [
+        {
+          "categoria": "Mejor película documental"
+        }
+      ]
+    },
+    {
+      "posicion": 22,
+      "pelicula": "La vida es Verdi",
+      "nominaciones": 1,
+      "categorias": [
+        {
+          "categoria": "Mejor canción original",
+          "nominado": "\"El primer beso\""
+        }
+      ]
+    },
+    {
+      "posicion": 22,
+      "pelicula": "La violinista",
+      "nominaciones": 1,
+      "categorias": [
+        {
+          "categoria": "Mejor película de animación"
+        }
+      ]
+    },
+    {
+      "posicion": 22,
+      "pelicula": "La virgen de la Tosquera",
+      "nominaciones": 1,
+      "categorias": [
+        {
+          "categoria": "Mejor película iberoamericana"
+        }
+      ],
+      "pais": "Argentina"
+    },
+    {
+      "posicion": 22,
+      "pelicula": "Moscas",
+      "nominaciones": 1,
+      "categorias": [
+        {
+          "categoria": "Mejor película iberoamericana"
+        }
+      ],
+      "pais": "México"
+    },
+    {
+      "posicion": 22,
+      "pelicula": "Narciso",
+      "nominaciones": 1,
+      "categorias": [
+        {
+          "categoria": "Mejor película iberoamericana"
+        }
+      ],
+      "pais": "Paraguay"
+    },
+    {
+      "posicion": 22,
+      "pelicula": "No al poalets",
+      "nominaciones": 1,
+      "categorias": [
+        {
+          "categoria": "Mejor cortometraje documental"
+        }
+      ]
+    },
+    {
+      "posicion": 22,
+      "pelicula": "Pinchu es así",
+      "nominaciones": 1,
+      "categorias": [
+        {
+          "categoria": "Mejor cortometraje de animación"
+        }
+      ]
+    },
+    {
+      "posicion": 22,
+      "pelicula": "Pioneras. Solo querían jugar",
+      "nominaciones": 1,
+      "categorias": [
+        {
+          "categoria": "Mejor diseño de vestuario"
+        }
+      ]
+    },
+    {
+      "posicion": 22,
+      "pelicula": "Pobre Marciano",
+      "nominaciones": 1,
+      "categorias": [
+        {
+          "categoria": "Mejor cortometraje de animación"
+        }
+      ]
+    },
+    {
+      "posicion": 22,
+      "pelicula": "Porque hoy es sábado",
+      "nominaciones": 1,
+      "categorias": [
+        {
+          "categoria": "Mejor cortometraje de animación"
+        }
+      ]
+    },
+    {
+      "posicion": 22,
+      "pelicula": "Rose",
+      "nominaciones": 1,
+      "categorias": [
+        {
+          "categoria": "Mejor película europea"
+        }
+      ],
+      "pais": "Austria"
+    },
+    {
+      "posicion": 22,
+      "pelicula": "Ser un hombre",
+      "nominaciones": 1,
+      "categorias": [
+        {
+          "categoria": "Mejor cortometraje de ficción"
+        }
+      ]
+    },
+    {
+      "posicion": 22,
+      "pelicula": "Talk Me",
+      "nominaciones": 1,
+      "categorias": [
+        {
+          "categoria": "Mejor cortometraje de ficción"
+        }
+      ]
+    },
+    {
+      "posicion": 22,
+      "pelicula": "Todo lo que nunca fuimos",
+      "nominaciones": 1,
+      "categorias": [
+        {
+          "categoria": "Mejor canción original",
+          "nominado": "\"Let it happen\""
+        }
+      ]
+    },
+    {
+      "posicion": 22,
+      "pelicula": "Una vocal",
+      "nominaciones": 1,
+      "categorias": [
+        {
+          "categoria": "Mejor cortometraje de ficción"
+        }
+      ]
+    },
+    {
+      "posicion": 22,
+      "pelicula": "Winnipeg, el barco de la esperanza",
+      "nominaciones": 1,
+      "categorias": [
+        {
+          "categoria": "Mejor película de animación"
+        }
+      ]
+    }
+  ]
+}

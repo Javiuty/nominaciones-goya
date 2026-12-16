@@ -1,0 +1,4827 @@
+{
+	"javier-calvo": {
+		"tmdb_id": 1443615,
+		"confianza": "alta",
+		"nombre": "Javier Calvo",
+		"biografia": "Francisco Javier Calvo Guirao (Javier Calvo) (21 de enero de 1991) es un actor, director, guionista y productor español, conocido por su papel de Fer (Fernando Redondo) en la serie de televisión Física o química. En su últimos años, junto a su pareja Francisco Javier García de la Camacha Gutiérrez-Ambrossi (Javier Ambrosi), ha desarrollado proyectos de grandes éxitos como La llamada, Paquita Salas y Veneno.",
+		"nacimiento": "1991-01-21",
+		"lugar_nacimiento": "Madrid, Madrid, Spain",
+		"departamento": "Directing",
+		"filmografia": [
+			{
+				"tmdb_id": 1088548,
+				"titulo": "Amarga Navidad",
+				"anio": 2026,
+				"roles": [
+					"Invitado fiesta (Uncredited)"
+				]
+			},
+			{
+				"tmdb_id": 1794882,
+				"titulo": "Cara o Cruz",
+				"anio": 2026,
+				"roles": [
+					"Self"
+				]
+			},
+			{
+				"tmdb_id": 1858155,
+				"titulo": "Making LA BOLA NEGRA",
+				"anio": 2026,
+				"roles": [
+					"Reparto"
+				]
+			},
+			{
+				"tmdb_id": 1422041,
+				"titulo": "La bola negra",
+				"anio": 2026,
+				"roles": [
+					"Dirección",
+					"Guion"
+				]
+			},
+			{
+				"tmdb_id": 1226489,
+				"titulo": "Homenaje María Teresa Campos",
+				"anio": 2024,
+				"roles": [
+					"Reparto"
+				]
+			},
+			{
+				"tmdb_id": 900459,
+				"titulo": "Más de Veneno: El Documental",
+				"anio": 2020,
+				"roles": [
+					"Dirección"
+				]
+			},
+			{
+				"tmdb_id": 575333,
+				"titulo": "Convoy 48: La última resistencia",
+				"anio": 2019,
+				"roles": [
+					"Rodriguez"
+				]
+			},
+			{
+				"tmdb_id": 426338,
+				"titulo": "La llamada",
+				"anio": 2017,
+				"roles": [
+					"Dirección",
+					"Guion"
+				]
+			},
+			{
+				"tmdb_id": 1742998,
+				"titulo": "Paquita Salas",
+				"anio": 2016,
+				"roles": [
+					"Dirección"
+				]
+			},
+			{
+				"tmdb_id": 1387956,
+				"titulo": "Tu cubata detonate",
+				"anio": 2013,
+				"roles": [
+					"Reparto"
+				]
+			},
+			{
+				"tmdb_id": 1696923,
+				"titulo": "Niebla",
+				"anio": 2013,
+				"roles": [
+					"Reparto"
+				]
+			},
+			{
+				"tmdb_id": 656011,
+				"titulo": "Rotos",
+				"anio": 2012,
+				"roles": [
+					"Reparto"
+				]
+			}
+		],
+		"ids_peliculas": [
+			656011,
+			1226489,
+			575333,
+			229237,
+			135235,
+			1387956,
+			1696923,
+			1696924,
+			1088548,
+			1794882,
+			1858155,
+			900459,
+			917792,
+			1239198,
+			426338,
+			1404695,
+			1422041,
+			897183,
+			1508562,
+			698445,
+			1696737,
+			1742998,
+			1609857,
+			1704191
+		],
+		"profile_path": "/4XfEHAholH6DI1flBpQDHYGSC1l.jpg",
+		"url": "https://www.themoviedb.org/person/1443615"
+	},
+	"javier-ambrossi": {
+		"tmdb_id": 95606,
+		"confianza": "alta",
+		"nombre": "Javier Ambrossi",
+		"biografia": "Francisco Javier García de la Camacha Gutiérrez-Ambrossi (24 de junio de 1984) más conocido como Javier Ambrossi, es un director, guionista, actor y presentador español. Es hermano de la actriz Macarena García.",
+		"nacimiento": "1984-06-24",
+		"lugar_nacimiento": "  Madrid, Spain",
+		"departamento": "Directing",
+		"filmografia": [
+			{
+				"tmdb_id": 1088548,
+				"titulo": "Amarga Navidad",
+				"anio": 2026,
+				"roles": [
+					"Invitado fiesta (Uncredited)"
+				]
+			},
+			{
+				"tmdb_id": 1794882,
+				"titulo": "Cara o Cruz",
+				"anio": 2026,
+				"roles": [
+					"Self"
+				]
+			},
+			{
+				"tmdb_id": 1858155,
+				"titulo": "Making LA BOLA NEGRA",
+				"anio": 2026,
+				"roles": [
+					"Reparto"
+				]
+			},
+			{
+				"tmdb_id": 1422041,
+				"titulo": "La bola negra",
+				"anio": 2026,
+				"roles": [
+					"Dirección",
+					"Guion"
+				]
+			},
+			{
+				"tmdb_id": 1226489,
+				"titulo": "Homenaje María Teresa Campos",
+				"anio": 2024,
+				"roles": [
+					"Reparto"
+				]
+			},
+			{
+				"tmdb_id": 900459,
+				"titulo": "Más de Veneno: El Documental",
+				"anio": 2020,
+				"roles": [
+					"Dirección"
+				]
+			},
+			{
+				"tmdb_id": 426338,
+				"titulo": "La llamada",
+				"anio": 2017,
+				"roles": [
+					"Dirección",
+					"Guion"
+				]
+			},
+			{
+				"tmdb_id": 1742998,
+				"titulo": "Paquita Salas",
+				"anio": 2016,
+				"roles": [
+					"Dirección"
+				]
+			},
+			{
+				"tmdb_id": 1696775,
+				"titulo": "La mesa baila",
+				"anio": 2013,
+				"roles": [
+					"Reparto"
+				]
+			},
+			{
+				"tmdb_id": 266462,
+				"titulo": "La Migala",
+				"anio": 2011,
+				"roles": [
+					"Pet shop salesman"
+				]
+			},
+			{
+				"tmdb_id": 1696774,
+				"titulo": "Logaritmo Neperiano",
+				"anio": 2010,
+				"roles": [
+					"Reparto"
+				]
+			},
+			{
+				"tmdb_id": 1696732,
+				"titulo": "En la misma cama",
+				"anio": 2009,
+				"roles": [
+					"Reparto",
+					"Guion"
+				]
+			}
+		],
+		"ids_peliculas": [
+			26521,
+			266462,
+			1226489,
+			257479,
+			1696732,
+			1696772,
+			1696774,
+			1696775,
+			1088548,
+			1794882,
+			1858155,
+			900459,
+			917792,
+			1239198,
+			426338,
+			1404695,
+			1422041,
+			897183,
+			1508562,
+			698445,
+			1696737,
+			1742998,
+			1609857
+		],
+		"profile_path": "/i1hmPzhaOSJ3pu7KYnbC9E6OoLm.jpg",
+		"url": "https://www.themoviedb.org/person/95606"
+	},
+	"lola-duenas": {
+		"tmdb_id": 2759,
+		"confianza": "alta",
+		"nombre": "Lola Dueñas",
+		"biografia": "María Dolores Dueñas Navarro, más conocida como Lola Dueñas (Madrid, 6 de octubre de 1971), es una actriz española.",
+		"nacimiento": "1971-10-06",
+		"lugar_nacimiento": "Barcelona, Spain",
+		"departamento": "Acting",
+		"filmografia": [
+			{
+				"tmdb_id": 1422041,
+				"titulo": "La bola negra",
+				"anio": 2026,
+				"roles": [
+					"Teresa"
+				]
+			},
+			{
+				"tmdb_id": 1485495,
+				"titulo": "La Mancha",
+				"anio": 2024,
+				"roles": [
+					"Reparto"
+				]
+			},
+			{
+				"tmdb_id": 805320,
+				"titulo": "Bird Box Barcelona",
+				"anio": 2023,
+				"roles": [
+					"Isabel"
+				]
+			},
+			{
+				"tmdb_id": 1108329,
+				"titulo": "Sobre todo de noche",
+				"anio": 2023,
+				"roles": [
+					"Vera"
+				]
+			},
+			{
+				"tmdb_id": 1005309,
+				"titulo": "A Noiva",
+				"anio": 2023,
+				"roles": [
+					"Mme. Gonzalez"
+				]
+			},
+			{
+				"tmdb_id": 1056270,
+				"titulo": "Tormenta de verano",
+				"anio": 2022,
+				"roles": [
+					"Reparto"
+				]
+			},
+			{
+				"tmdb_id": 785303,
+				"titulo": "Robuste",
+				"anio": 2022,
+				"roles": [
+					"Reparto"
+				]
+			},
+			{
+				"tmdb_id": 814638,
+				"titulo": "Cet autre hiver",
+				"anio": 2021,
+				"roles": [
+					"Lili"
+				]
+			},
+			{
+				"tmdb_id": 1430679,
+				"titulo": "Te lo digo a mí",
+				"anio": 2020,
+				"roles": [
+					"Bea adulta"
+				]
+			},
+			{
+				"tmdb_id": 575562,
+				"titulo": "Love Me Not",
+				"anio": 2019,
+				"roles": [
+					"Reparto"
+				]
+			},
+			{
+				"tmdb_id": 580625,
+				"titulo": "7 razones para huir",
+				"anio": 2019,
+				"roles": [
+					"Work: The Wife"
+				]
+			},
+			{
+				"tmdb_id": 518719,
+				"titulo": "Il se passe quelque chose",
+				"anio": 2018,
+				"roles": [
+					"Dolores"
+				]
+			}
+		],
+		"ids_peliculas": [
+			64,
+			219,
+			1913,
+			8088,
+			805320,
+			28204,
+			15953,
+			1108329,
+			45765,
+			66002,
+			330333,
+			57243,
+			144789,
+			115472,
+			116505,
+			190853,
+			187912,
+			173419,
+			188858,
+			234201,
+			253281,
+			256755,
+			269776,
+			276147,
+			1005309,
+			54148,
+			302627,
+			336585,
+			336553,
+			347669,
+			347812,
+			1056270,
+			326382,
+			378446,
+			1315586,
+			437302,
+			56002,
+			518719,
+			533989,
+			575562,
+			580625,
+			276943,
+			40938,
+			814638,
+			785303,
+			1421035,
+			1421044,
+			1422041,
+			1430679,
+			1485495
+		],
+		"profile_path": "/i0jGxljHTZ9PzWGhwsrBtvkcJ7f.jpg",
+		"url": "https://www.themoviedb.org/person/2759"
+	},
+	"penelope-cruz": {
+		"tmdb_id": 955,
+		"confianza": "alta",
+		"nombre": "Penélope Cruz",
+		"biografia": "Penélope Cruz Sánchez (28 de abril de 1974) es una actriz y modelo española ganadora de un Óscar. Su filmografía incluye múltiples películas en lengua española y otros idiomas: inglés, italiano y francés. Varias de estas producciones han alcanzado gran éxito en Europa y América, y han proporcionado a la actriz otros premios de carácter nacional e internacional: un Premio Óscar, tres Premios Goya, el Premio BAFTA y el Premio David de Donatello.",
+		"nacimiento": "1974-04-28",
+		"lugar_nacimiento": "Madrid, Spain",
+		"departamento": "Acting",
+		"filmografia": [
+			{
+				"tmdb_id": 1266643,
+				"titulo": "Sed de sangre",
+				"anio": 2027,
+				"roles": [
+					"Cara Lazaro"
+				]
+			},
+			{
+				"tmdb_id": 1601898,
+				"titulo": "Paris Paramount",
+				"anio": 2027,
+				"roles": [
+					"Reparto"
+				]
+			},
+			{
+				"tmdb_id": 1159831,
+				"titulo": "¡La novia!",
+				"anio": 2026,
+				"roles": [
+					"Myrna Malloy"
+				]
+			},
+			{
+				"tmdb_id": 950028,
+				"titulo": "La invitación",
+				"anio": 2026,
+				"roles": [
+					"Piña"
+				]
+			},
+			{
+				"tmdb_id": 1473784,
+				"titulo": "Búnker",
+				"anio": 2026,
+				"roles": [
+					"Sofia"
+				]
+			},
+			{
+				"tmdb_id": 1422041,
+				"titulo": "La bola negra",
+				"anio": 2026,
+				"roles": [
+					"Nené Romero"
+				]
+			},
+			{
+				"tmdb_id": 1858155,
+				"titulo": "Making LA BOLA NEGRA",
+				"anio": 2026,
+				"roles": [
+					"Herself"
+				]
+			},
+			{
+				"tmdb_id": 1537630,
+				"titulo": "Karl",
+				"anio": 2025,
+				"roles": [
+					"Self"
+				]
+			},
+			{
+				"tmdb_id": 1129123,
+				"titulo": "Auge y Caída de John Galliano",
+				"anio": 2024,
+				"roles": [
+					"Self"
+				]
+			},
+			{
+				"tmdb_id": 1251319,
+				"titulo": "313",
+				"anio": 2024,
+				"roles": [
+					"Reparto"
+				]
+			},
+			{
+				"tmdb_id": 365620,
+				"titulo": "Ferrari",
+				"anio": 2023,
+				"roles": [
+					"Laura Ferrari"
+				]
+			},
+			{
+				"tmdb_id": 987248,
+				"titulo": "Penélope Cruz : les reflets de la passion",
+				"anio": 2022,
+				"roles": [
+					"Self - Actress"
+				]
+			}
+		],
+		"ids_peliculas": [
+			99,
+			219,
+			267,
+			1363,
+			10197,
+			1722,
+			1865,
+			1902,
+			1903,
+			2470,
+			1969,
+			4133,
+			4507,
+			4970,
+			5038,
+			21118,
+			21355,
+			7364,
+			24356,
+			8088,
+			11671,
+			13501,
+			41171,
+			14629,
+			37559,
+			45127,
+			16729,
+			38874,
+			17086,
+			67297,
+			18804,
+			80739,
+			81167,
+			19585,
+			81836,
+			55912,
+			56077,
+			365620,
+			987248,
+			96580,
+			121642,
+			109091,
+			111645,
+			144789,
+			115485,
+			136726,
+			1159831,
+			193350,
+			172926,
+			186621,
+			1174773,
+			237796,
+			1106653,
+			74192,
+			280840,
+			267193,
+			322137,
+			1129123,
+			1251319,
+			329833,
+			42348,
+			37786,
+			705078,
+			1281517,
+			1284069,
+			1284093,
+			64965,
+			401545,
+			401252,
+			79474,
+			378951,
+			425336,
+			392044,
+			460224,
+			201051,
+			461668,
+			522016,
+			519010,
+			451184,
+			458513,
+			640160,
+			668640,
+			697692,
+			714339,
+			713913,
+			766798,
+			770724,
+			1266643,
+			1421035,
+			1421044,
+			278282,
+			950028,
+			1473784,
+			1422041,
+			1537630,
+			1542801,
+			1548293,
+			1601898,
+			532182,
+			1830901,
+			1858155,
+			1879924,
+			502176
+		],
+		"profile_path": "/n5SFgmvJSENQt8poE4qYacUnKOi.jpg",
+		"url": "https://www.themoviedb.org/person/955"
+	},
+	"carlos-gonzalez": {
+		"tmdb_id": 3070857,
+		"confianza": "alta",
+		"nombre": "Carlos González",
+		"biografia": null,
+		"nacimiento": "1997-05-24",
+		"lugar_nacimiento": "Cintruénigo, Navarre, Spain",
+		"departamento": "Acting",
+		"filmografia": [
+			{
+				"tmdb_id": 1422041,
+				"titulo": "La bola negra",
+				"anio": 2026,
+				"roles": [
+					"Alberto"
+				]
+			},
+			{
+				"tmdb_id": 1468688,
+				"titulo": "A una isla de ti",
+				"anio": 2026,
+				"roles": [
+					"Pichi"
+				]
+			},
+			{
+				"tmdb_id": 1858155,
+				"titulo": "Making LA BOLA NEGRA",
+				"anio": 2026,
+				"roles": [
+					"Reparto"
+				]
+			},
+			{
+				"tmdb_id": 1609857,
+				"titulo": "Más de Mariliendre",
+				"anio": 2025,
+				"roles": [
+					"Self"
+				]
+			},
+			{
+				"tmdb_id": 1114855,
+				"titulo": "Muñeca",
+				"anio": 2023,
+				"roles": [
+					"Guion",
+					"Dirección"
+				]
+			}
+		],
+		"ids_peliculas": [
+			1422041,
+			1609857,
+			1468688,
+			1805067,
+			1858155,
+			1114855
+		],
+		"profile_path": "/78Ufexf1EsfFrrexfFkEN5aPkYb.jpg",
+		"url": "https://www.themoviedb.org/person/3070857"
+	},
+	"miguel-bernardeau": {
+		"tmdb_id": 1846370,
+		"confianza": "alta",
+		"nombre": "Miguel Bernardeau",
+		"biografia": "Miguel Bernardeau Duato (12 de diciembre de 1996) es un actor español, principalmente conocido por su papel de Guzmán en la serie de Netflix Élite.",
+		"nacimiento": "1996-12-12",
+		"lugar_nacimiento": "Valencia, Spain",
+		"departamento": "Acting",
+		"filmografia": [
+			{
+				"tmdb_id": 1422041,
+				"titulo": "La bola negra",
+				"anio": 2026,
+				"roles": [
+					"Rafael"
+				]
+			},
+			{
+				"tmdb_id": 1588838,
+				"titulo": "La fiera",
+				"anio": 2026,
+				"roles": [
+					"Armando del Rey"
+				]
+			},
+			{
+				"tmdb_id": 1692585,
+				"titulo": "La Tarara",
+				"anio": 2026,
+				"roles": [
+					"Reparto"
+				]
+			},
+			{
+				"tmdb_id": 1765905,
+				"titulo": "Misión imposible, no... lo siguiente",
+				"anio": 2026,
+				"roles": [
+					"Reparto"
+				]
+			},
+			{
+				"tmdb_id": 1858155,
+				"titulo": "Making LA BOLA NEGRA",
+				"anio": 2026,
+				"roles": [
+					"Reparto"
+				]
+			},
+			{
+				"tmdb_id": 592983,
+				"titulo": "Hechizados",
+				"anio": 2024,
+				"roles": [
+					"Chilo (voice)"
+				]
+			},
+			{
+				"tmdb_id": 1049702,
+				"titulo": "Así se hizo 1899",
+				"anio": 2022,
+				"roles": [
+					"Self"
+				]
+			},
+			{
+				"tmdb_id": 816706,
+				"titulo": "Josefina",
+				"anio": 2021,
+				"roles": [
+					"Sergio López Mirador"
+				]
+			},
+			{
+				"tmdb_id": 529207,
+				"titulo": "Ola de crímenes",
+				"anio": 2018,
+				"roles": [
+					"Julen"
+				]
+			},
+			{
+				"tmdb_id": 435050,
+				"titulo": "Es por tu bien",
+				"anio": 2017,
+				"roles": [
+					"Dani"
+				]
+			}
+		],
+		"ids_peliculas": [
+			1049702,
+			435050,
+			529207,
+			816706,
+			592983,
+			1422041,
+			1566241,
+			1588838,
+			1692585,
+			1765905,
+			1858155
+		],
+		"profile_path": "/7Hs5wRB9RnDniCRY8EXiH491FlC.jpg",
+		"url": "https://www.themoviedb.org/person/1846370"
+	},
+	"yenesi": {
+		"tmdb_id": 4627757,
+		"confianza": "alta",
+		"nombre": "Yenesi",
+		"biografia": null,
+		"nacimiento": null,
+		"lugar_nacimiento": null,
+		"departamento": "Acting",
+		"filmografia": [
+			{
+				"tmdb_id": 1239198,
+				"titulo": "Mi querida señorita",
+				"anio": 2026,
+				"roles": [
+					"Camarera"
+				]
+			},
+			{
+				"tmdb_id": 1422041,
+				"titulo": "La bola negra",
+				"anio": 2026,
+				"roles": [
+					"Goyita"
+				]
+			},
+			{
+				"tmdb_id": 1609857,
+				"titulo": "Más de Mariliendre",
+				"anio": 2025,
+				"roles": [
+					"Self"
+				]
+			}
+		],
+		"ids_peliculas": [
+			1609857,
+			1404695,
+			1239198,
+			1422041,
+			1785289
+		],
+		"profile_path": "/dQd6cPTCqFYnBpITjvjiS92Lywb.jpg",
+		"url": "https://www.themoviedb.org/person/4627757"
+	},
+	"guitarricadelafuente": {
+		"tmdb_id": 3153596,
+		"confianza": "alta",
+		"nombre": "Guitarricadelafuente",
+		"biografia": null,
+		"nacimiento": "1997-08-27",
+		"lugar_nacimiento": "Benicàssim, Spain",
+		"departamento": "Acting",
+		"filmografia": [
+			{
+				"tmdb_id": 1422041,
+				"titulo": "La bola negra",
+				"anio": 2026,
+				"roles": [
+					"Sebastián"
+				]
+			},
+			{
+				"tmdb_id": 1088548,
+				"titulo": "Amarga Navidad",
+				"anio": 2026,
+				"roles": [
+					"Invitado fiesta (Uncredited)"
+				]
+			},
+			{
+				"tmdb_id": 1858155,
+				"titulo": "Making LA BOLA NEGRA",
+				"anio": 2026,
+				"roles": [
+					"Reparto",
+					"Himself"
+				]
+			},
+			{
+				"tmdb_id": 1357542,
+				"titulo": "La Joia: Bad Gyal",
+				"anio": 2024,
+				"roles": [
+					"Self"
+				]
+			},
+			{
+				"tmdb_id": 1066183,
+				"titulo": "Raphael, de tanta gente",
+				"anio": 2022,
+				"roles": [
+					"Self"
+				]
+			}
+		],
+		"ids_peliculas": [
+			1066183,
+			1422041,
+			1088548,
+			1357542,
+			1858155,
+			648580
+		],
+		"profile_path": "/pawgiLDdntzzkbIua8kZVR7Styn.jpg",
+		"url": "https://www.themoviedb.org/person/3153596"
+	},
+	"milo-quifes": {
+		"tmdb_id": 5883927,
+		"confianza": "alta",
+		"nombre": "Milo Quifes",
+		"biografia": null,
+		"nacimiento": "2001-10-14",
+		"lugar_nacimiento": "Huelva, Spain",
+		"departamento": "Acting",
+		"filmografia": [
+			{
+				"tmdb_id": 1422041,
+				"titulo": "La bola negra",
+				"anio": 2026,
+				"roles": [
+					"Carlos"
+				]
+			},
+			{
+				"tmdb_id": 1858155,
+				"titulo": "Making LA BOLA NEGRA",
+				"anio": 2026,
+				"roles": [
+					"Reparto"
+				]
+			}
+		],
+		"ids_peliculas": [
+			1422041,
+			1858155
+		],
+		"profile_path": "/vniYP6wozDkntBQImES2kJrBSOW.jpg",
+		"url": "https://www.themoviedb.org/person/5883927"
+	},
+	"rodrigo-sorogoyen": {
+		"tmdb_id": 96690,
+		"confianza": "alta",
+		"nombre": "Rodrigo Sorogoyen",
+		"biografia": null,
+		"nacimiento": "1981-09-16",
+		"lugar_nacimiento": "Madrid, Spain",
+		"departamento": "Directing",
+		"filmografia": [
+			{
+				"tmdb_id": 1707788,
+				"titulo": "Il était une fois... \"As bestas\"",
+				"anio": 2026,
+				"roles": [
+					"Self - filmmaker"
+				]
+			},
+			{
+				"tmdb_id": 1074074,
+				"titulo": "El ser querido",
+				"anio": 2026,
+				"roles": [
+					"Dirección",
+					"Guion"
+				]
+			},
+			{
+				"tmdb_id": 1214118,
+				"titulo": "Volveréis",
+				"anio": 2024,
+				"roles": [
+					"Director"
+				]
+			},
+			{
+				"tmdb_id": 1359248,
+				"titulo": "Suçuarana",
+				"anio": 2024,
+				"roles": [
+					"Guion"
+				]
+			},
+			{
+				"tmdb_id": 848685,
+				"titulo": "As bestas",
+				"anio": 2022,
+				"roles": [
+					"Dirección",
+					"Guion"
+				]
+			},
+			{
+				"tmdb_id": 1028881,
+				"titulo": "Negación",
+				"anio": 2022,
+				"roles": [
+					"Dirección",
+					"Guion"
+				]
+			},
+			{
+				"tmdb_id": 712865,
+				"titulo": "Una Situación Extraordinaria",
+				"anio": 2020,
+				"roles": [
+					"Carlos",
+					"Guion",
+					"Dirección"
+				]
+			},
+			{
+				"tmdb_id": 594692,
+				"titulo": "Madre",
+				"anio": 2019,
+				"roles": [
+					"Guion",
+					"Dirección"
+				]
+			},
+			{
+				"tmdb_id": 517331,
+				"titulo": "El reino",
+				"anio": 2018,
+				"roles": [
+					"Dirección",
+					"Guion"
+				]
+			},
+			{
+				"tmdb_id": 703797,
+				"titulo": "Disquisiciones de una pareja que lleva más de seis meses y menos de un año",
+				"anio": 2017,
+				"roles": [
+					"Reparto",
+					"Dirección"
+				]
+			},
+			{
+				"tmdb_id": 466874,
+				"titulo": "Madre",
+				"anio": 2017,
+				"roles": [
+					"Guion",
+					"Dirección"
+				]
+			},
+			{
+				"tmdb_id": 394684,
+				"titulo": "Que Dios nos perdone",
+				"anio": 2016,
+				"roles": [
+					"Dirección",
+					"Guion"
+				]
+			}
+		],
+		"ids_peliculas": [
+			703797,
+			712865,
+			1214118,
+			1707788,
+			26969,
+			848685,
+			185738,
+			340707,
+			1028881,
+			394684,
+			1074074,
+			466874,
+			517331,
+			594692,
+			290116,
+			1359248
+		],
+		"profile_path": "/9oxHoT0vzumur7tMynr1FsSjMEs.jpg",
+		"url": "https://www.themoviedb.org/person/96690"
+	},
+	"victoria-luengo": {
+		"tmdb_id": 1208946,
+		"confianza": "alta",
+		"nombre": "Victoria Luengo",
+		"biografia": "María Victoria Luengo Sáez (Palma de Mallorca, 7 de abril de 1990), más conocida como Victoria Luengo o Vicky Luengo, es una actriz española reconocida por su papel protagonista en la serie Antidisturbios (2020), por la que fue nominada a diversos premios, y recibió el Premio Ondas en 2021 a la mejor intérprete femenina en ficción. ​Además, protagonizó Reina Roja (2024), y ganó el Premio Fundación Princesa de Girona de las Artes (2024) por su \"amor por el oficio\".",
+		"nacimiento": "1990-04-07",
+		"lugar_nacimiento": "Palma, Mallorca, Balearic Islands, Spain",
+		"departamento": "Acting",
+		"filmografia": [
+			{
+				"tmdb_id": 1736709,
+				"titulo": "Sants",
+				"anio": 2027,
+				"roles": [
+					"Eulalia"
+				]
+			},
+			{
+				"tmdb_id": 1074074,
+				"titulo": "El ser querido",
+				"anio": 2026,
+				"roles": [
+					"Emilia"
+				]
+			},
+			{
+				"tmdb_id": 1088548,
+				"titulo": "Amarga Navidad",
+				"anio": 2026,
+				"roles": [
+					"Patricia"
+				]
+			},
+			{
+				"tmdb_id": 1088514,
+				"titulo": "La habitación de al lado",
+				"anio": 2024,
+				"roles": [
+					"Fred's Wife"
+				]
+			},
+			{
+				"tmdb_id": 1360733,
+				"titulo": "Verano en diciembre",
+				"anio": 2024,
+				"roles": [
+					"Paloma"
+				]
+			},
+			{
+				"tmdb_id": 1107421,
+				"titulo": "Sisè primera",
+				"anio": 2023,
+				"roles": [
+					"Raquel"
+				]
+			},
+			{
+				"tmdb_id": 1168530,
+				"titulo": "Fiona",
+				"anio": 2023,
+				"roles": [
+					"Fiona"
+				]
+			},
+			{
+				"tmdb_id": 1204148,
+				"titulo": "Semana 12",
+				"anio": 2023,
+				"roles": [
+					"Reparto"
+				]
+			},
+			{
+				"tmdb_id": 835268,
+				"titulo": "Suro",
+				"anio": 2022,
+				"roles": [
+					"Elena"
+				]
+			},
+			{
+				"tmdb_id": 776279,
+				"titulo": "El sustituto",
+				"anio": 2021,
+				"roles": [
+					"Eva"
+				]
+			},
+			{
+				"tmdb_id": 793153,
+				"titulo": "Chavalas",
+				"anio": 2021,
+				"roles": [
+					"Marta"
+				]
+			},
+			{
+				"tmdb_id": 674944,
+				"titulo": "Hogar",
+				"anio": 2020,
+				"roles": [
+					"Natalia"
+				]
+			}
+		],
+		"ids_peliculas": [
+			1107421,
+			1168530,
+			252125,
+			223416,
+			1204148,
+			294154,
+			211258,
+			343722,
+			343144,
+			1088514,
+			437029,
+			494762,
+			450335,
+			478202,
+			674944,
+			701368,
+			776279,
+			793153,
+			645313,
+			835268,
+			1074074,
+			1360733,
+			1387956,
+			1449098,
+			1449106,
+			1454138,
+			1454692,
+			1456987,
+			880524,
+			1088548,
+			1736709,
+			1650117,
+			462074,
+			459166
+		],
+		"profile_path": "/sITOSQWB4nzQJUfrC5Fpx1jY8E5.jpg",
+		"url": "https://www.themoviedb.org/person/1208946"
+	},
+	"javier-bardem": {
+		"tmdb_id": 3810,
+		"confianza": "alta",
+		"nombre": "Javier Bardem",
+		"biografia": "Javier Ángel Encinas Bardem (Las Palmas de Gran Canaria, 1 de marzo de 1969), más conocido como Javier Bardem, es un actor español, hijo de la actriz española Pilar Bardem y proveniente de una familia de grandes actores españoles. En 2007, ganó el Premio Óscar al Mejor Actor de reparto por su papel como el psicópata asesino Anton Chigurh en No Country for Old Men (2007). También ha cosechado elogios de la crítica por papeles en películas tales como Jamón, jamón, Carne trémula, Boca a boca, Los lunes al sol y Mar adentro. Interpretó al antagonista principal Raoul Silva en la película de James Bond de 2012 Skyfall, por la que recibió una nominación tanto al BAFTA como al SAG por Mejor Actor de reparto.\n\nBardem además ha ganado seis Goyas, un Globo de Oro, un BAFTA, el premio del Festival de Cannes al mejor actor y un premio del Sindicato de Actores. Es el primer español en ser nominado a un Óscar (Mejor Actor, 2000, por Antes que anochezca), así como el primer actor español en ganar un Óscar. Recibió su tercera nominación a los premios Óscar y segunda nominación a Mejor Actor, por la película Biutiful.",
+		"nacimiento": "1969-03-01",
+		"lugar_nacimiento": "Las Palmas de Gran Canaria, Gran Canaria, Canary Islands, Spain",
+		"departamento": "Acting",
+		"filmografia": [
+			{
+				"tmdb_id": 1074074,
+				"titulo": "El ser querido",
+				"anio": 2026,
+				"roles": [
+					"Esteban Martínez"
+				]
+			},
+			{
+				"tmdb_id": 1473784,
+				"titulo": "Búnker",
+				"anio": 2026,
+				"roles": [
+					"Miguel"
+				]
+			},
+			{
+				"tmdb_id": 1170608,
+				"titulo": "Dune: Parte tres",
+				"anio": 2026,
+				"roles": [
+					"Stilgar"
+				]
+			},
+			{
+				"tmdb_id": 1642859,
+				"titulo": "Iron Maiden: Burning Ambition",
+				"anio": 2026,
+				"roles": [
+					"Self"
+				]
+			},
+			{
+				"tmdb_id": 911430,
+				"titulo": "F1 la película",
+				"anio": 2025,
+				"roles": [
+					"Ruben Cervantes"
+				]
+			},
+			{
+				"tmdb_id": 592983,
+				"titulo": "Hechizados",
+				"anio": 2024,
+				"roles": [
+					"King Solon (voice)"
+				]
+			},
+			{
+				"tmdb_id": 1218684,
+				"titulo": "Walking Fernando",
+				"anio": 2024,
+				"roles": [
+					"Fernando"
+				]
+			},
+			{
+				"tmdb_id": 693134,
+				"titulo": "Dune: Parte dos",
+				"anio": 2024,
+				"roles": [
+					"Stilgar"
+				]
+			},
+			{
+				"tmdb_id": 447277,
+				"titulo": "La sirenita",
+				"anio": 2023,
+				"roles": [
+					"King Triton"
+				]
+			},
+			{
+				"tmdb_id": 1384842,
+				"titulo": "A Journey to Sundance",
+				"anio": 2023,
+				"roles": [
+					"Self"
+				]
+			},
+			{
+				"tmdb_id": 1101719,
+				"titulo": "Cruce de caminos",
+				"anio": 2022,
+				"roles": [
+					"Self"
+				]
+			},
+			{
+				"tmdb_id": 1005356,
+				"titulo": "Mírame",
+				"anio": 2022,
+				"roles": [
+					"Leo"
+				]
+			}
+		],
+		"ids_peliculas": [
+			267,
+			1913,
+			38874,
+			4507,
+			5038,
+			5001,
+			20689,
+			11515,
+			6639,
+			6977,
+			8222,
+			624802,
+			9845,
+			13375,
+			593688,
+			60281,
+			37724,
+			38167,
+			62364,
+			45958,
+			47707,
+			1101719,
+			81482,
+			53116,
+			54580,
+			53932,
+			126314,
+			101777,
+			102232,
+			102513,
+			109091,
+			111078,
+			911430,
+			114218,
+			115665,
+			166089,
+			171229,
+			592983,
+			990858,
+			266396,
+			517851,
+			21700,
+			1005356,
+			262543,
+			287904,
+			1218684,
+			166426,
+			74192,
+			335410,
+			401545,
+			381283,
+			195658,
+			79474,
+			1538,
+			425336,
+			460224,
+			502176,
+			164456,
+			420510,
+			546556,
+			567714,
+			572410,
+			438631,
+			1283,
+			447277,
+			517088,
+			693134,
+			820722,
+			830784,
+			1074074,
+			944879,
+			1384842,
+			1446268,
+			1473784,
+			1542801,
+			1629910,
+			1170608,
+			1642859,
+			1651797,
+			1686624,
+			1732518,
+			1571530,
+			1763325,
+			1803732,
+			532182,
+			1219620
+		],
+		"profile_path": "/zfRID0jx8DKBluPGU9xtk9sZWUt.jpg",
+		"url": "https://www.themoviedb.org/person/3810"
+	},
+	"raul-arevalo": {
+		"tmdb_id": 34021,
+		"confianza": "alta",
+		"nombre": "Raúl Arévalo",
+		"biografia": "Es actor y director español.\n\nComienza su carrera como actor en la serie Compañeros, donde interpretó el papel de Carlos durante dos temporadas entre 2001 y 2002. Fue una oportunidad que le llegó cuando todavía no había terminado sus estudios de interpretación en la conocida escuela de Cristina Rota.\n\nEl 2 de septiembre de 2016, presentó su ópera prima cómo director Tarde para la Ira, en la Mostra de Venecia de 2016, protagonizada por Antonio de la Torre, ganadora del Premio Goya 2017 a Mejor Película. En este certamen también recoge el Goya a Mejor Director Novel.\n\nAdemás, cuenta con una extensa experiencia teatral, habiendo participado en varios montajes.",
+		"nacimiento": "1979-11-22",
+		"lugar_nacimiento": "Madrid, Madrid, Spain",
+		"departamento": "Acting",
+		"filmografia": [
+			{
+				"tmdb_id": 1074074,
+				"titulo": "El ser querido",
+				"anio": 2026,
+				"roles": [
+					"César"
+				]
+			},
+			{
+				"tmdb_id": 1436219,
+				"titulo": "Pizza Movies",
+				"anio": 2026,
+				"roles": [
+					"Fede"
+				]
+			},
+			{
+				"tmdb_id": 1202627,
+				"titulo": "El cielo de los animales",
+				"anio": 2025,
+				"roles": [
+					"Diego"
+				]
+			},
+			{
+				"tmdb_id": 1275151,
+				"titulo": "Un fantasma en la batalla",
+				"anio": 2025,
+				"roles": [
+					"Arrieta"
+				]
+			},
+			{
+				"tmdb_id": 1358831,
+				"titulo": "Voy a Pasármelo Mejor",
+				"anio": 2025,
+				"roles": [
+					"David Adulto"
+				]
+			},
+			{
+				"tmdb_id": 1088514,
+				"titulo": "La habitación de al lado",
+				"anio": 2024,
+				"roles": [
+					"Spanish Priest (Bernardo)"
+				]
+			},
+			{
+				"tmdb_id": 888311,
+				"titulo": "Voy a pasármelo bien",
+				"anio": 2022,
+				"roles": [
+					"David"
+				]
+			},
+			{
+				"tmdb_id": 1028884,
+				"titulo": "Emergencia",
+				"anio": 2022,
+				"roles": [
+					"Dirección",
+					"Guion"
+				]
+			},
+			{
+				"tmdb_id": 808969,
+				"titulo": "El lodo",
+				"anio": 2021,
+				"roles": [
+					"Ricardo"
+				]
+			},
+			{
+				"tmdb_id": 954385,
+				"titulo": "Me cuesta hablar de mí",
+				"anio": 2021,
+				"roles": [
+					"Self - Narrator (voice)"
+				]
+			},
+			{
+				"tmdb_id": 763152,
+				"titulo": "Donde caben dos",
+				"anio": 2021,
+				"roles": [
+					"Jaime"
+				]
+			},
+			{
+				"tmdb_id": 735129,
+				"titulo": "Black Beach",
+				"anio": 2020,
+				"roles": [
+					"Carlos"
+				]
+			}
+		],
+		"ids_peliculas": [
+			3865,
+			808969,
+			26969,
+			28478,
+			51676,
+			53596,
+			56647,
+			56810,
+			56812,
+			86541,
+			99830,
+			144789,
+			187093,
+			189457,
+			212836,
+			236735,
+			687518,
+			229559,
+			954385,
+			888311,
+			1202627,
+			288586,
+			292631,
+			300596,
+			1237213,
+			331347,
+			261102,
+			340956,
+			351809,
+			34883,
+			1275151,
+			42400,
+			1088514,
+			97319,
+			436830,
+			508018,
+			516355,
+			535692,
+			529207,
+			546556,
+			519010,
+			619090,
+			8880,
+			368451,
+			735129,
+			737411,
+			763152,
+			646286,
+			1358831,
+			1074074,
+			1436219,
+			215848,
+			1837079,
+			1028884,
+			411638,
+			347666
+		],
+		"profile_path": "/npWhiRnqlbqku6mNnk5RTgGvnj2.jpg",
+		"url": "https://www.themoviedb.org/person/34021"
+	},
+	"pedro-almodovar": {
+		"tmdb_id": 309,
+		"confianza": "alta",
+		"nombre": "Pedro Almodóvar",
+		"biografia": "Director de cine español. El éxito de sus películas en todo el mundo le han consagrado, a partir de la década de 1980, como uno de los cineastas más sólidos del panorama cinematográfico español. Pedro Almodóvar nació en Calzada de Calatrava (Ciudad Real) el 25 de septiembre de 1949. A los diecisiete años se trasladó a Madrid, y trabajó varios años como empleado de la Compañía Telefónica. Destacado representante del movimiento conocido como la movida madrileña, después de varios cortometrajes realizó su primera película, Pepi, Luci, Bom y otras chicas del montón (1980). En ¿Qué he hecho yo para merecer esto? (1984), su cuarta película, realizó un retrato memorable de una maltratada, pero indomable, ama de casa, magistralmente interpretada por Carmen Maura, que también protagonizaría sus dos siguientes producciones, La ley del deseo (1986) y Mujeres al borde de un ataque de nervios (1987). Esta última, en la que abandona su mundo habitual de personajes marginales, es una frenética comedia en la que refleja muy bien el mundo y los personajes de la España de los años ochenta en pleno boom económico y social, la nueva España surgida tras la muerte del general Francisco Franco. Además de ser uno de los mayores éxitos de público de la historia del cine español, Mujeres al borde de un ataque de nervios fue nominada al Oscar en 1988 a la mejor película extranjera. Átame (1989) y Tacones lejanos (1991), protagonizadas por Victoria Abril, supusieron una nueva vuelta de tuerca en el mundo de Almodóvar. Kika (1993), historia de una coqueta maquilladora, interpretada por Verónica Forqué, tuvo una dispar acogida, por la carga misógina que según algunos contenía. Las películas de Almodóvar, que tienen normalmente como protagonistas a personajes femeninos en crisis, aunque de fuerte carácter, han sabido captar los avatares de la sociedad española de los años ochenta y noventa, en la que se ha pasado de una euforia que parecía no tener límites en los ochenta, a una crisis de valores y a una gran desorientación en los noventa, como refleja en su última realización hasta ahora, La flor de mi secreto (1995), protagonizada por la actriz Marisa Paredes, en la que narra la historia de una escritora de novelas rosas, que a pesar de gozar de un gran éxito profesional, su vida personal es un desastre. Pedro Almodóvar también ha publicado varios libros entre los que destacan Fuego en las entrañas (1982) y Patty Diphusa y otros textos (1991) y su obra ha sido ya objeto de varios estudios, como El cine de Pedro Almodóvar (1989) de Nuria Vidal.",
+		"nacimiento": "1949-09-25",
+		"lugar_nacimiento": "Calzada de Calatrava, Ciudad Real, Castilla-La Mancha, Spain",
+		"departamento": "Directing",
+		"filmografia": [
+			{
+				"tmdb_id": 1088548,
+				"titulo": "Amarga Navidad",
+				"anio": 2026,
+				"roles": [
+					"Dirección",
+					"Guion"
+				]
+			},
+			{
+				"tmdb_id": 1384492,
+				"titulo": "Un hombre libre",
+				"anio": 2025,
+				"roles": [
+					"Self"
+				]
+			},
+			{
+				"tmdb_id": 1373594,
+				"titulo": "Almodóvar en La habitación de al lado",
+				"anio": 2024,
+				"roles": [
+					"Self"
+				]
+			},
+			{
+				"tmdb_id": 1088514,
+				"titulo": "La habitación de al lado",
+				"anio": 2024,
+				"roles": [
+					"Dirección",
+					"Guion"
+				]
+			},
+			{
+				"tmdb_id": 1112999,
+				"titulo": "Icónica Chamorro",
+				"anio": 2023,
+				"roles": [
+					"Reparto"
+				]
+			},
+			{
+				"tmdb_id": 1132737,
+				"titulo": "Todo sobre Almodóvar",
+				"anio": 2023,
+				"roles": [
+					"Self"
+				]
+			},
+			{
+				"tmdb_id": 1172734,
+				"titulo": "El viaje de Julieta",
+				"anio": 2023,
+				"roles": [
+					"Self"
+				]
+			},
+			{
+				"tmdb_id": 963765,
+				"titulo": "Extraña forma de vida",
+				"anio": 2023,
+				"roles": [
+					"Dirección",
+					"Guion"
+				]
+			},
+			{
+				"tmdb_id": 1284069,
+				"titulo": "Making Parallel Mothers",
+				"anio": 2022,
+				"roles": [
+					"Self"
+				]
+			},
+			{
+				"tmdb_id": 1065395,
+				"titulo": "Noi siamo cinema",
+				"anio": 2021,
+				"roles": [
+					"Self (archive footage)"
+				]
+			},
+			{
+				"tmdb_id": 766798,
+				"titulo": "Madres paralelas",
+				"anio": 2021,
+				"roles": [
+					"Guion",
+					"Dirección"
+				]
+			},
+			{
+				"tmdb_id": 1281468,
+				"titulo": "The Human Voice Q&A With Pedro Almodovar And Tilda Swinton, Hosted By Mark Kermode",
+				"anio": 2020,
+				"roles": [
+					"Self"
+				]
+			}
+		],
+		"ids_peliculas": [
+			8220,
+			1112999,
+			1115904,
+			80580,
+			1132737,
+			102401,
+			1161907,
+			16800,
+			1172734,
+			989693,
+			166202,
+			8221,
+			1065395,
+			393042,
+			1275443,
+			1282160,
+			1281206,
+			10174,
+			1281468,
+			1281517,
+			1281891,
+			1284065,
+			1284093,
+			1284069,
+			441188,
+			461568,
+			243460,
+			558345,
+			8047,
+			24022,
+			640160,
+			659238,
+			697692,
+			750394,
+			4499,
+			4494,
+			296286,
+			788138,
+			4043,
+			816369,
+			8219,
+			1373594,
+			1384492,
+			660146,
+			393076,
+			140,
+			148,
+			64,
+			99,
+			20,
+			219,
+			267,
+			2469,
+			4203,
+			4307,
+			8088,
+			8223,
+			8222,
+			63311,
+			48697,
+			963765,
+			96580,
+			108451,
+			144789,
+			57489,
+			766798,
+			265195,
+			25466,
+			8898,
+			332872,
+			352161,
+			259038,
+			1088514,
+			1088548,
+			492912,
+			671578,
+			519010,
+			1153146,
+			1153149,
+			1153153,
+			1153157,
+			1153160,
+			1153162,
+			1153169,
+			1153174,
+			1153175,
+			507505,
+			326382,
+			44413,
+			500850,
+			645693,
+			671577,
+			712756,
+			734008,
+			1151272,
+			1541675,
+			1690798,
+			1422041
+		],
+		"profile_path": "/dKlaXJk3NLcsC1CKMx6xmyW5BZD.jpg",
+		"url": "https://www.themoviedb.org/person/309"
+	},
+	"barbara-lennie": {
+		"tmdb_id": 724188,
+		"confianza": "alta",
+		"nombre": "Bárbara Lennie",
+		"biografia": null,
+		"nacimiento": "1984-04-20",
+		"lugar_nacimiento": "  Madrid, Spain",
+		"departamento": "Acting",
+		"filmografia": [
+			{
+				"tmdb_id": 1088548,
+				"titulo": "Amarga Navidad",
+				"anio": 2026,
+				"roles": [
+					"Elsa Rosado"
+				]
+			},
+			{
+				"tmdb_id": 1692585,
+				"titulo": "La Tarara",
+				"anio": 2026,
+				"roles": [
+					"Reparto"
+				]
+			},
+			{
+				"tmdb_id": 1370123,
+				"titulo": "Aída y vuelta",
+				"anio": 2026,
+				"roles": [
+					"Bárbara Lennie"
+				]
+			},
+			{
+				"tmdb_id": 1464374,
+				"titulo": "Los Tigres",
+				"anio": 2025,
+				"roles": [
+					"Estrella"
+				]
+			},
+			{
+				"tmdb_id": 1360733,
+				"titulo": "Verano en diciembre",
+				"anio": 2024,
+				"roles": [
+					"Carmen"
+				]
+			},
+			{
+				"tmdb_id": 1360500,
+				"titulo": "La causa del accidente que provocó el incendio",
+				"anio": 2024,
+				"roles": [
+					"Bárbara"
+				]
+			},
+			{
+				"tmdb_id": 1002711,
+				"titulo": "Las chicas están bien",
+				"anio": 2023,
+				"roles": [
+					"Bárbara"
+				]
+			},
+			{
+				"tmdb_id": 890980,
+				"titulo": "Los renglones torcidos de Dios",
+				"anio": 2022,
+				"roles": [
+					"Alice"
+				]
+			},
+			{
+				"tmdb_id": 886755,
+				"titulo": "El suplente",
+				"anio": 2022,
+				"roles": [
+					"Mariela"
+				]
+			},
+			{
+				"tmdb_id": 936386,
+				"titulo": "El agua",
+				"anio": 2022,
+				"roles": [
+					"Isabella"
+				]
+			},
+			{
+				"tmdb_id": 809529,
+				"titulo": "Hermanas",
+				"anio": 2020,
+				"roles": [
+					"Reparto"
+				]
+			},
+			{
+				"tmdb_id": 442811,
+				"titulo": "La enfermedad del domingo",
+				"anio": 2018,
+				"roles": [
+					"Chiara"
+				]
+			}
+		],
+		"ids_peliculas": [
+			890980,
+			27605,
+			886755,
+			63311,
+			102218,
+			98574,
+			89734,
+			120194,
+			108707,
+			115508,
+			130043,
+			936386,
+			253281,
+			1002711,
+			282983,
+			247182,
+			288586,
+			274536,
+			351097,
+			411088,
+			415396,
+			422439,
+			436830,
+			444404,
+			442811,
+			449020,
+			401545,
+			517331,
+			169418,
+			659066,
+			809529,
+			1360733,
+			1360500,
+			1464374,
+			1088548,
+			1577328,
+			1692585,
+			1370123,
+			1820377,
+			178601
+		],
+		"profile_path": "/pEiyonuiZbpkpfdGf5inWQ8Tr1h.jpg",
+		"url": "https://www.themoviedb.org/person/724188"
+	},
+	"aitana-sanchez-gijon": {
+		"tmdb_id": 37946,
+		"confianza": "alta",
+		"nombre": "Aitana Sánchez-Gijón",
+		"biografia": null,
+		"nacimiento": "1968-11-05",
+		"lugar_nacimiento": "Rome, Lazio, Italy",
+		"departamento": "Acting",
+		"filmografia": [
+			{
+				"tmdb_id": 1088548,
+				"titulo": "Amarga Navidad",
+				"anio": 2026,
+				"roles": [
+					"Mónica"
+				]
+			},
+			{
+				"tmdb_id": 1391483,
+				"titulo": "Tierra Baja",
+				"anio": 2025,
+				"roles": [
+					"Carmen Membrado"
+				]
+			},
+			{
+				"tmdb_id": 1177858,
+				"titulo": "La primera mirada: historia de una escuela de cine",
+				"anio": 2024,
+				"roles": [
+					"Self - Narrator (voice)"
+				]
+			},
+			{
+				"tmdb_id": 828936,
+				"titulo": "Que nadie duerma",
+				"anio": 2023,
+				"roles": [
+					"Roberta"
+				]
+			},
+			{
+				"tmdb_id": 1105376,
+				"titulo": "Malvivir",
+				"anio": 2023,
+				"roles": [
+					"Elena Paz"
+				]
+			},
+			{
+				"tmdb_id": 1164658,
+				"titulo": "Mi otro Jon",
+				"anio": 2023,
+				"roles": [
+					"Reparto"
+				]
+			},
+			{
+				"tmdb_id": 1171403,
+				"titulo": "La memoria del cine: una película sobre Fernando Méndez-Leite",
+				"anio": 2023,
+				"roles": [
+					"Self - Actress"
+				]
+			},
+			{
+				"tmdb_id": 946703,
+				"titulo": "Bajo Su Control",
+				"anio": 2022,
+				"roles": [
+					"Beatriz"
+				]
+			},
+			{
+				"tmdb_id": 957163,
+				"titulo": "Espinas",
+				"anio": 2021,
+				"roles": [
+					"Carmen"
+				]
+			},
+			{
+				"tmdb_id": 766798,
+				"titulo": "Madres paralelas",
+				"anio": 2021,
+				"roles": [
+					"Teresa"
+				]
+			},
+			{
+				"tmdb_id": 684471,
+				"titulo": "La cinta de Álex",
+				"anio": 2020,
+				"roles": [
+					"Vera"
+				]
+			},
+			{
+				"tmdb_id": 680706,
+				"titulo": "Velvet Colección: Grand Finale",
+				"anio": 2020,
+				"roles": [
+					"Blanca Soto Fernández"
+				]
+			}
+		],
+		"ids_peliculas": [
+			828936,
+			4553,
+			21447,
+			9560,
+			12677,
+			1105376,
+			62364,
+			39698,
+			920341,
+			80277,
+			80739,
+			50924,
+			53955,
+			1141123,
+			59979,
+			948207,
+			957163,
+			115715,
+			115749,
+			115872,
+			160457,
+			167777,
+			1164658,
+			215373,
+			1177858,
+			256916,
+			259040,
+			257886,
+			317972,
+			1171403,
+			946703,
+			261102,
+			149459,
+			73525,
+			364862,
+			365022,
+			370570,
+			25300,
+			369459,
+			820065,
+			417751,
+			423175,
+			437294,
+			460014,
+			461668,
+			263371,
+			498937,
+			107786,
+			546556,
+			534228,
+			120457,
+			581358,
+			581801,
+			584421,
+			80047,
+			584769,
+			585037,
+			594010,
+			274374,
+			611813,
+			74192,
+			684471,
+			680706,
+			15617,
+			761514,
+			788433,
+			766798,
+			1391483,
+			1088548,
+			293867,
+			532182,
+			1224668
+		],
+		"profile_path": "/4gm7EJzvJQbN2RPW1ZOcEzF1jDn.jpg",
+		"url": "https://www.themoviedb.org/person/37946"
+	},
+	"javier-ruiz-caldera": {
+		"tmdb_id": 114464,
+		"confianza": "alta",
+		"nombre": "Javier Ruiz Caldera",
+		"biografia": null,
+		"nacimiento": null,
+		"lugar_nacimiento": null,
+		"departamento": "Directing",
+		"filmografia": [
+			{
+				"tmdb_id": 1422441,
+				"titulo": "Cinco minutos más",
+				"anio": 2027,
+				"roles": [
+					"Dirección"
+				]
+			},
+			{
+				"tmdb_id": 1306284,
+				"titulo": "Wolfgang (Extraordinario)",
+				"anio": 2025,
+				"roles": [
+					"Dirección"
+				]
+			},
+			{
+				"tmdb_id": 1017138,
+				"titulo": "[REC]: terror sin pausa",
+				"anio": 2022,
+				"roles": [
+					"Self - Filmmaker"
+				]
+			},
+			{
+				"tmdb_id": 945897,
+				"titulo": "Un hombre de acción",
+				"anio": 2022,
+				"roles": [
+					"Dirección"
+				]
+			},
+			{
+				"tmdb_id": 613093,
+				"titulo": "Malnazidos",
+				"anio": 2020,
+				"roles": [
+					"Dirección"
+				]
+			},
+			{
+				"tmdb_id": 457915,
+				"titulo": "Superlópez",
+				"anio": 2018,
+				"roles": [
+					"Dirección"
+				]
+			},
+			{
+				"tmdb_id": 284514,
+				"titulo": "Anacleto: Agente secreto",
+				"anio": 2015,
+				"roles": [
+					"Dirección",
+					"Guion"
+				]
+			},
+			{
+				"tmdb_id": 201765,
+				"titulo": "Tres bodas de más",
+				"anio": 2013,
+				"roles": [
+					"Dirección"
+				]
+			},
+			{
+				"tmdb_id": 86541,
+				"titulo": "Promoción fantasma",
+				"anio": 2012,
+				"roles": [
+					"Dirección"
+				]
+			},
+			{
+				"tmdb_id": 35640,
+				"titulo": "Spanish Movie",
+				"anio": 2009,
+				"roles": [
+					"Dirección"
+				]
+			},
+			{
+				"tmdb_id": 1139174,
+				"titulo": "Treitum",
+				"anio": 2001,
+				"roles": [
+					"Dirección",
+					"Guion"
+				]
+			}
+		],
+		"ids_peliculas": [
+			1017138,
+			945897,
+			35640,
+			157253,
+			86541,
+			201765,
+			284514,
+			12474,
+			457915,
+			1306284,
+			1139174,
+			12677,
+			613093,
+			349069,
+			1422441,
+			1255674,
+			1436219
+		],
+		"profile_path": "/4dSM5R8vCsVffM9ZysKiMPznMza.jpg",
+		"url": "https://www.themoviedb.org/person/114464"
+	},
+	"javier-camara": {
+		"tmdb_id": 1610,
+		"confianza": "alta",
+		"nombre": "Javier Cámara",
+		"biografia": "Javier Cámara es un actor español.  Debutó al inicio de los noventa en el teatro y poco más tarde se pasó a la ficción televisiva. Se hizo popular por su papel en las tres primeras temporadas de '7 vidas' de Telecinco. Con su participación en 'Lucía y el sexo' y el trabajo que hizo junto a Almodóvar en 'Hable con ella' se consagró como uno de los actores más importantes del panorama español a inicios de 2000.  Desde 'Hablé con ellas' ha vuelto a trabajar en dos ocasiones más con Almodóvar. También ha hecho varias series y películas para televisión, lo que le ha llevado a estar nominado a un Goya en siete ocasiones, de las que se ha llevado el galardón dos.  A partir de 2016 empieza a trabajar en superproducciones para plataformas de streaming como Netflix y HBO. Participa en 'El joven Papa' de Paolo Sorrentino y en la tercera temporada de 'Narcos'. En Agosto de 2017, Javier Cámara fue padre en Estados Unidos de mellizos mediante gestación subrogada, de los que no se conoce el nombre. Es el único aspecto de su vida privada del que ha hablado.",
+		"nacimiento": "1967-01-19",
+		"lugar_nacimiento": "La Rioja, Spain",
+		"departamento": "Acting",
+		"filmografia": [
+			{
+				"tmdb_id": 1422441,
+				"titulo": "Cinco minutos más",
+				"anio": 2027,
+				"roles": [
+					"Carlos"
+				]
+			},
+			{
+				"tmdb_id": 1276704,
+				"titulo": "53 domingos",
+				"anio": 2026,
+				"roles": [
+					"Julián"
+				]
+			},
+			{
+				"tmdb_id": 1217584,
+				"titulo": "Torrente presidente",
+				"anio": 2026,
+				"roles": [
+					"Rafi"
+				]
+			},
+			{
+				"tmdb_id": 1765905,
+				"titulo": "Misión imposible, no... lo siguiente",
+				"anio": 2026,
+				"roles": [
+					"Reparto"
+				]
+			},
+			{
+				"tmdb_id": 801860,
+				"titulo": "Historias para no contar",
+				"anio": 2022,
+				"roles": [
+					"David (segment \"Me has hecho muy feliz estos meses\")"
+				]
+			},
+			{
+				"tmdb_id": 660943,
+				"titulo": "El olvido que seremos",
+				"anio": 2020,
+				"roles": [
+					"Héctor Abad Gómez"
+				]
+			},
+			{
+				"tmdb_id": 701840,
+				"titulo": "Madrid, int.",
+				"anio": 2020,
+				"roles": [
+					"Reparto"
+				]
+			},
+			{
+				"tmdb_id": 717675,
+				"titulo": "Sentimental",
+				"anio": 2020,
+				"roles": [
+					"Julio"
+				]
+			},
+			{
+				"tmdb_id": 542931,
+				"titulo": "Perdiendo el este",
+				"anio": 2019,
+				"roles": [
+					"Próspero"
+				]
+			},
+			{
+				"tmdb_id": 529207,
+				"titulo": "Ola de crímenes",
+				"anio": 2018,
+				"roles": [
+					"Father"
+				]
+			},
+			{
+				"tmdb_id": 435050,
+				"titulo": "Es por tu bien",
+				"anio": 2017,
+				"roles": [
+					"Chus"
+				]
+			},
+			{
+				"tmdb_id": 457917,
+				"titulo": "Fe de etarras",
+				"anio": 2017,
+				"roles": [
+					"Martín"
+				]
+			}
+		],
+		"ids_peliculas": [
+			64,
+			140,
+			148,
+			1283,
+			1284,
+			1364,
+			2266,
+			26488,
+			13495,
+			34916,
+			15953,
+			45332,
+			71429,
+			56810,
+			102703,
+			99387,
+			120313,
+			122753,
+			144789,
+			115603,
+			115618,
+			163718,
+			139808,
+			970280,
+			209415,
+			229559,
+			264729,
+			341744,
+			801860,
+			1276704,
+			422195,
+			435050,
+			401252,
+			453543,
+			457917,
+			529207,
+			542931,
+			366749,
+			458513,
+			660943,
+			701840,
+			717675,
+			1421035,
+			1421044,
+			278282,
+			592082,
+			102513,
+			172926,
+			1422441,
+			1217584,
+			1765905
+		],
+		"profile_path": "/pG2uOSwthuTXn8LAV2MTZbyOre9.jpg",
+		"url": "https://www.themoviedb.org/person/1610"
+	},
+	"sonia-almarcha": {
+		"tmdb_id": 929712,
+		"confianza": "alta",
+		"nombre": "Sonia Almarcha",
+		"biografia": null,
+		"nacimiento": "1972-01-01",
+		"lugar_nacimiento": "Pinoso, Spain",
+		"departamento": "Acting",
+		"filmografia": [
+			{
+				"tmdb_id": 1319977,
+				"titulo": "A la cara",
+				"anio": 2026,
+				"roles": [
+					"Lina"
+				]
+			},
+			{
+				"tmdb_id": 1446301,
+				"titulo": "Yo no moriré de amor",
+				"anio": 2026,
+				"roles": [
+					"Julia"
+				]
+			},
+			{
+				"tmdb_id": 1736705,
+				"titulo": "El mal padre",
+				"anio": 2026,
+				"roles": [
+					"Eloísa"
+				]
+			},
+			{
+				"tmdb_id": 1320917,
+				"titulo": "Subsuelo",
+				"anio": 2025,
+				"roles": [
+					"Mabel"
+				]
+			},
+			{
+				"tmdb_id": 1034391,
+				"titulo": "La mitad de Ana",
+				"anio": 2025,
+				"roles": [
+					"Blanca"
+				]
+			},
+			{
+				"tmdb_id": 1482137,
+				"titulo": "Bariazioak",
+				"anio": 2025,
+				"roles": [
+					"Reparto"
+				]
+			},
+			{
+				"tmdb_id": 1565368,
+				"titulo": "Una vocal",
+				"anio": 2025,
+				"roles": [
+					"Amparo"
+				]
+			},
+			{
+				"tmdb_id": 1373445,
+				"titulo": "V/H/S/Halloween",
+				"anio": 2025,
+				"roles": [
+					"Jueza (segment \"Ut Supra Sic Infra\")"
+				]
+			},
+			{
+				"tmdb_id": 1351046,
+				"titulo": "El talento",
+				"anio": 2025,
+				"roles": [
+					"Pilar. Madre Elsa"
+				]
+			},
+			{
+				"tmdb_id": 1530349,
+				"titulo": "Fragmentos",
+				"anio": 2025,
+				"roles": [
+					"Reparto"
+				]
+			},
+			{
+				"tmdb_id": 1180173,
+				"titulo": "The Restoration",
+				"anio": 2024,
+				"roles": [
+					"Agustina"
+				]
+			},
+			{
+				"tmdb_id": 1299372,
+				"titulo": "El llanto",
+				"anio": 2024,
+				"roles": [
+					"Mercedes"
+				]
+			}
+		],
+		"ids_peliculas": [
+			891954,
+			890977,
+			39489,
+			56440,
+			102889,
+			115649,
+			167425,
+			1180173,
+			229237,
+			257811,
+			1203348,
+			173419,
+			960875,
+			1291866,
+			387536,
+			1299372,
+			1319977,
+			1320917,
+			441701,
+			517331,
+			623634,
+			441614,
+			688262,
+			740537,
+			758992,
+			766588,
+			780720,
+			820722,
+			833043,
+			542930,
+			1195100,
+			1034391,
+			1446301,
+			1482137,
+			1479678,
+			1565368,
+			1373445,
+			1351046,
+			1530349,
+			1736705,
+			1819724,
+			1858138,
+			26969
+		],
+		"profile_path": "/3dCeLMVuexRKeCIzjwv3c0JCpm6.jpg",
+		"url": "https://www.themoviedb.org/person/929712"
+	},
+	"julia-mascort": {
+		"tmdb_id": 3774690,
+		"confianza": "alta",
+		"nombre": "Júlia Mascort",
+		"biografia": null,
+		"nacimiento": null,
+		"lugar_nacimiento": null,
+		"departamento": "Acting",
+		"filmografia": [
+			{
+				"tmdb_id": 1446301,
+				"titulo": "Yo no moriré de amor",
+				"anio": 2026,
+				"roles": [
+					"Claudia"
+				]
+			},
+			{
+				"tmdb_id": 1390641,
+				"titulo": "Las chicas",
+				"anio": 2025,
+				"roles": [
+					"Reparto"
+				]
+			},
+			{
+				"tmdb_id": 1045454,
+				"titulo": "La herida luminosa",
+				"anio": 2022,
+				"roles": [
+					"Reparto"
+				]
+			}
+		],
+		"ids_peliculas": [
+			1045454,
+			1446301,
+			1390641,
+			1389750
+		],
+		"profile_path": "/w7kQ09BrUn5odzkgFWTKReT6jFQ.jpg",
+		"url": "https://www.themoviedb.org/person/3774690"
+	},
+	"guillermo-benet": {
+		"tmdb_id": 1360055,
+		"confianza": "alta",
+		"nombre": "Guillermo Benet",
+		"biografia": "Nacido en Madrid en 1984 se diplomó en 2011 en la especialidad de guion en la Escuela de Cine y Audiovisual de la Comunidad de Madrid (ECAM) con el cortometraje ‘Shoot for the Moon’, de Casandra Macías.  Gracias al cortometraje ganó el premio al mejor guion en el Festival Internacional de San Petersburgo. En 2013 fundó la productora Vermut junto a Rafa Alberola. Además, ha escrito y dirigido los cortometrajes ‘Kisses’ y ‘Les vimos reír y creímos que era de felicidad’.",
+		"nacimiento": null,
+		"lugar_nacimiento": "Madrid, Madrid, Spain",
+		"departamento": "Acting",
+		"filmografia": [
+			{
+				"tmdb_id": 1446301,
+				"titulo": "Yo no moriré de amor",
+				"anio": 2026,
+				"roles": [
+					"Gabriel"
+				]
+			},
+			{
+				"tmdb_id": 970698,
+				"titulo": "Está amaneciendo",
+				"anio": 2021,
+				"roles": [
+					"Guion",
+					"Dirección"
+				]
+			},
+			{
+				"tmdb_id": 762489,
+				"titulo": "Los inocentes",
+				"anio": 2021,
+				"roles": [
+					"Dirección"
+				]
+			},
+			{
+				"tmdb_id": 538097,
+				"titulo": "Violeta + Guillermo",
+				"anio": 2018,
+				"roles": [
+					"Reparto"
+				]
+			},
+			{
+				"tmdb_id": 290249,
+				"titulo": "Shoot for the Moon",
+				"anio": 2011,
+				"roles": [
+					"Reparto",
+					"Guion"
+				]
+			}
+		],
+		"ids_peliculas": [
+			290249,
+			538097,
+			1446301,
+			970698,
+			762489,
+			1831306
+		],
+		"profile_path": "/mFRIXTkry8G0mlPwrYs8jh1d0sS.jpg",
+		"url": "https://www.themoviedb.org/person/1360055"
+	},
+	"marta-matute": {
+		"tmdb_id": 4382823,
+		"confianza": "alta",
+		"nombre": "Marta Matute",
+		"biografia": null,
+		"nacimiento": null,
+		"lugar_nacimiento": null,
+		"departamento": "Writing",
+		"filmografia": [
+			{
+				"tmdb_id": 1446301,
+				"titulo": "Yo no moriré de amor",
+				"anio": 2026,
+				"roles": [
+					"Guion",
+					"Dirección"
+				]
+			},
+			{
+				"tmdb_id": 1585383,
+				"titulo": "Upon Her Lips: Open Secrets",
+				"anio": 2025,
+				"roles": [
+					"Dirección"
+				]
+			},
+			{
+				"tmdb_id": 1303975,
+				"titulo": "Xiao Wei",
+				"anio": 2024,
+				"roles": [
+					"Azafata \"fea\"",
+					"Guion"
+				]
+			},
+			{
+				"tmdb_id": 1206573,
+				"titulo": "Una amiga",
+				"anio": 2023,
+				"roles": [
+					"Dirección",
+					"Guion"
+				]
+			},
+			{
+				"tmdb_id": 1812800,
+				"titulo": "Zong",
+				"anio": 2016,
+				"roles": [
+					"La chica"
+				]
+			}
+		],
+		"ids_peliculas": [
+			1303975,
+			1812800,
+			1206573,
+			1446301,
+			1585383
+		],
+		"profile_path": "/atg7savvKZBThOdsyTM52dj6Vuu.jpg",
+		"url": "https://www.themoviedb.org/person/4382823"
+	},
+	"alvaro-cervantes": {
+		"tmdb_id": 224874,
+		"confianza": "alta",
+		"nombre": "Álvaro Cervantes",
+		"biografia": null,
+		"nacimiento": "1989-09-12",
+		"lugar_nacimiento": "Barcelona, Barcelona, Catalunya, Spain",
+		"departamento": "Acting",
+		"filmografia": [
+			{
+				"tmdb_id": 1442211,
+				"titulo": "Balandrau, viento salvaje",
+				"anio": 2026,
+				"roles": [
+					"Josep Maria Vilà"
+				]
+			},
+			{
+				"tmdb_id": 1571955,
+				"titulo": "Colisión",
+				"anio": 2026,
+				"roles": [
+					"Raúl"
+				]
+			},
+			{
+				"tmdb_id": 1720126,
+				"titulo": "La llegenda del Canyut",
+				"anio": 2026,
+				"roles": [
+					"Self"
+				]
+			},
+			{
+				"tmdb_id": 1270082,
+				"titulo": "Ramón y Ramón",
+				"anio": 2025,
+				"roles": [
+					"Mateo"
+				]
+			},
+			{
+				"tmdb_id": 1303613,
+				"titulo": "Sorda",
+				"anio": 2025,
+				"roles": [
+					"Héctor"
+				]
+			},
+			{
+				"tmdb_id": 855440,
+				"titulo": "Polar",
+				"anio": 2025,
+				"roles": [
+					"Piel e Príncipe"
+				]
+			},
+			{
+				"tmdb_id": 1436823,
+				"titulo": "Lo que te falta",
+				"anio": 2025,
+				"roles": [
+					"Raúl"
+				]
+			},
+			{
+				"tmdb_id": 1437662,
+				"titulo": "Esmorza amb mi",
+				"anio": 2025,
+				"roles": [
+					"Omar"
+				]
+			},
+			{
+				"tmdb_id": 1360706,
+				"titulo": "Run Away",
+				"anio": 2024,
+				"roles": [
+					"Bruno"
+				]
+			},
+			{
+				"tmdb_id": 818648,
+				"titulo": "Eres tú",
+				"anio": 2023,
+				"roles": [
+					"Javier"
+				]
+			},
+			{
+				"tmdb_id": 1045168,
+				"titulo": "Maret",
+				"anio": 2023,
+				"roles": [
+					"Arnau"
+				]
+			},
+			{
+				"tmdb_id": 1185388,
+				"titulo": "El rey de la semana",
+				"anio": 2023,
+				"roles": [
+					"Tomás"
+				]
+			}
+		],
+		"ids_peliculas": [
+			818648,
+			61979,
+			916225,
+			56742,
+			104634,
+			109689,
+			173506,
+			1045168,
+			1185388,
+			913988,
+			1270082,
+			388984,
+			365964,
+			1303613,
+			403357,
+			180156,
+			502350,
+			50456,
+			555657,
+			588009,
+			613093,
+			673174,
+			613099,
+			728293,
+			763152,
+			778730,
+			835012,
+			855440,
+			1360706,
+			1436823,
+			1437662,
+			1442211,
+			1571955,
+			1614680,
+			1720126,
+			1224668
+		],
+		"profile_path": "/6RAiI4SXIMxLRM1RejLJzMPK7wa.jpg",
+		"url": "https://www.themoviedb.org/person/224874"
+	},
+	"david-verdaguer": {
+		"tmdb_id": 1149067,
+		"confianza": "alta",
+		"nombre": "David Verdaguer",
+		"biografia": "David Verdaguer es un actor y cómico español. Ganador de dos Premios Goya, por Verano 1993 (2017) y Saben aquell (2023). Ha desarrollado casi toda su carrera profesional en su Cataluña natal, especialmente en televisión y teatro.",
+		"nacimiento": "1983-09-28",
+		"lugar_nacimiento": "Barcelona, Catalonia, Spain",
+		"departamento": "Acting",
+		"filmografia": [
+			{
+				"tmdb_id": 1476532,
+				"titulo": "The End of It",
+				"anio": 2026,
+				"roles": [
+					"Reparto"
+				]
+			},
+			{
+				"tmdb_id": 1650335,
+				"titulo": "Martirio",
+				"anio": 2026,
+				"roles": [
+					"Narrador (voice)"
+				]
+			},
+			{
+				"tmdb_id": 1550356,
+				"titulo": "El director",
+				"anio": 2026,
+				"roles": [
+					"David Jiménez"
+				]
+			},
+			{
+				"tmdb_id": 676648,
+				"titulo": "Chica y lobo",
+				"anio": 2026,
+				"roles": [
+					"Adrián (Voice)"
+				]
+			},
+			{
+				"tmdb_id": 1409925,
+				"titulo": "Muy lejos",
+				"anio": 2025,
+				"roles": [
+					"Manel"
+				]
+			},
+			{
+				"tmdb_id": 1551194,
+				"titulo": "Siempre es invierno",
+				"anio": 2025,
+				"roles": [
+					"Miguel"
+				]
+			},
+			{
+				"tmdb_id": 1174481,
+				"titulo": "El 47",
+				"anio": 2024,
+				"roles": [
+					"Serra"
+				]
+			},
+			{
+				"tmdb_id": 1244869,
+				"titulo": "La casa",
+				"anio": 2024,
+				"roles": [
+					"Jose"
+				]
+			},
+			{
+				"tmdb_id": 1415547,
+				"titulo": "Jaume Cabré. La música de les paraules",
+				"anio": 2024,
+				"roles": [
+					"Self"
+				]
+			},
+			{
+				"tmdb_id": 1138248,
+				"titulo": "Saben aquell",
+				"anio": 2023,
+				"roles": [
+					"Eugenio"
+				]
+			},
+			{
+				"tmdb_id": 987758,
+				"titulo": "Reyes contra Santa",
+				"anio": 2022,
+				"roles": [
+					"Gaspar",
+					"Voz del Krampus"
+				]
+			},
+			{
+				"tmdb_id": 587970,
+				"titulo": "Salir del ropero",
+				"anio": 2020,
+				"roles": [
+					"Jorge"
+				]
+			}
+		],
+		"ids_peliculas": [
+			1138248,
+			126185,
+			1174481,
+			253251,
+			987758,
+			331354,
+			1244869,
+			230708,
+			402693,
+			403499,
+			438634,
+			444288,
+			513785,
+			574370,
+			575440,
+			580625,
+			587970,
+			651391,
+			674944,
+			359154,
+			461675,
+			1409925,
+			1415547,
+			1476532,
+			1551194,
+			1650335,
+			1550356,
+			676648,
+			1872944
+		],
+		"profile_path": "/6TreWuZXVK9qYoHC0qLSbnHA1e0.jpg",
+		"url": "https://www.themoviedb.org/person/1149067"
+	},
+	"alberto-san-juan": {
+		"tmdb_id": 27462,
+		"confianza": "alta",
+		"nombre": "Alberto San Juan",
+		"biografia": null,
+		"nacimiento": "1968-11-01",
+		"lugar_nacimiento": "  Madrid, Spain",
+		"departamento": "Acting",
+		"filmografia": [
+			{
+				"tmdb_id": 1609604,
+				"titulo": "La luz",
+				"anio": 2026,
+				"roles": [
+					"Manuel"
+				]
+			},
+			{
+				"tmdb_id": 1630155,
+				"titulo": "Antes",
+				"anio": 2026,
+				"roles": [
+					"Reparto"
+				]
+			},
+			{
+				"tmdb_id": 1550356,
+				"titulo": "El director",
+				"anio": 2026,
+				"roles": [
+					"Cardenal"
+				]
+			},
+			{
+				"tmdb_id": 1704191,
+				"titulo": "La voz quebrada",
+				"anio": 2026,
+				"roles": [
+					"Juan Antonio Vallejo-Najera (voz)"
+				]
+			},
+			{
+				"tmdb_id": 1309272,
+				"titulo": "Todos los lados de la cama",
+				"anio": 2025,
+				"roles": [
+					"Rafa"
+				]
+			},
+			{
+				"tmdb_id": 1433680,
+				"titulo": "La cena",
+				"anio": 2025,
+				"roles": [
+					"Genaro"
+				]
+			},
+			{
+				"tmdb_id": 1437483,
+				"titulo": "Parenostre",
+				"anio": 2025,
+				"roles": [
+					"Rei"
+				]
+			},
+			{
+				"tmdb_id": 1218193,
+				"titulo": "Casa en llamas",
+				"anio": 2024,
+				"roles": [
+					"Carlos"
+				]
+			},
+			{
+				"tmdb_id": 1074054,
+				"titulo": "Matusalén",
+				"anio": 2024,
+				"roles": [
+					"Kase O"
+				]
+			},
+			{
+				"tmdb_id": 1437636,
+				"titulo": "El camí d'Ítaca",
+				"anio": 2023,
+				"roles": [
+					"Self (archive footage)"
+				]
+			},
+			{
+				"tmdb_id": 901944,
+				"titulo": "El test",
+				"anio": 2022,
+				"roles": [
+					"Toni"
+				]
+			},
+			{
+				"tmdb_id": 1055326,
+				"titulo": "Jorge: una travesía de Coque Malla",
+				"anio": 2022,
+				"roles": [
+					"Alberto San Juan"
+				]
+			}
+		],
+		"ids_peliculas": [
+			2722,
+			21700,
+			40947,
+			63110,
+			63611,
+			901944,
+			54148,
+			83275,
+			75709,
+			85761,
+			95744,
+			77495,
+			95980,
+			96220,
+			88810,
+			89764,
+			948207,
+			127178,
+			139808,
+			164572,
+			185736,
+			206033,
+			212836,
+			257703,
+			257937,
+			1209105,
+			291199,
+			300596,
+			1218193,
+			343144,
+			1055326,
+			1074054,
+			400135,
+			1309272,
+			422439,
+			53116,
+			560082,
+			569234,
+			120506,
+			617019,
+			102680,
+			614183,
+			116616,
+			587986,
+			717675,
+			368451,
+			778730,
+			791333,
+			1376206,
+			1433680,
+			1437483,
+			1437636,
+			102513,
+			1609604,
+			1630155,
+			1751961,
+			1550356,
+			1790007,
+			1704191,
+			701840
+		],
+		"profile_path": "/aHRMtaTfwm9KBcKwBcbJu9Sm8G2.jpg",
+		"url": "https://www.themoviedb.org/person/27462"
+	},
+	"adelfa-calvo": {
+		"tmdb_id": 1331728,
+		"confianza": "alta",
+		"nombre": "Adelfa Calvo",
+		"biografia": "Nacida en Málaga en 1962, es hija de la popular cantante de copla andaluza y flamenco Adelfa Soto, y nieta a su vez de La Niña de la Puebla, alcanza una cierta popularidad en 2004 gracias a la serie Cuéntame como pasó, donde interpretó a la madre de Fuencisla. En 2008 interpreta a la madre de Nicola en Hospital Central.\n\nDespués de dos películas en 2010 y 2011, salta a la fama con el papel de la humilde pero carismática sirvienta Rosario en la telenovela El secreto de Puente Viejo.",
+		"nacimiento": "1962-04-05",
+		"lugar_nacimiento": "Málaga, Spain",
+		"departamento": "Acting",
+		"filmografia": [
+			{
+				"tmdb_id": 1522071,
+				"titulo": "Ruega por nosotras",
+				"anio": 2026,
+				"roles": [
+					"Hermana Socorro"
+				]
+			},
+			{
+				"tmdb_id": 1548008,
+				"titulo": "Casi todo bien",
+				"anio": 2026,
+				"roles": [
+					"Andrea"
+				]
+			},
+			{
+				"tmdb_id": 1638267,
+				"titulo": "Acuérdate de mí",
+				"anio": 2026,
+				"roles": [
+					"Adelfa Calvo"
+				]
+			},
+			{
+				"tmdb_id": 1396368,
+				"titulo": "Un hijo",
+				"anio": 2026,
+				"roles": [
+					"Señora Tranvía"
+				]
+			},
+			{
+				"tmdb_id": 1254221,
+				"titulo": "Aullar",
+				"anio": 2025,
+				"roles": [
+					"Reparto"
+				]
+			},
+			{
+				"tmdb_id": 1652908,
+				"titulo": "Gypsy en el Soho. El sueño de Antonio Banderas",
+				"anio": 2025,
+				"roles": [
+					"Self (voice)"
+				]
+			},
+			{
+				"tmdb_id": 1143295,
+				"titulo": "Norbert(a)",
+				"anio": 2024,
+				"roles": [
+					"Pepa"
+				]
+			},
+			{
+				"tmdb_id": 1275209,
+				"titulo": "¿Es el enemigo? La película de Gila",
+				"anio": 2024,
+				"roles": [
+					"Abuela"
+				]
+			},
+			{
+				"tmdb_id": 1157447,
+				"titulo": "Lava",
+				"anio": 2023,
+				"roles": [
+					"Abuela"
+				]
+			},
+			{
+				"tmdb_id": 874513,
+				"titulo": "La Singla",
+				"anio": 2023,
+				"roles": [
+					"Reparto"
+				]
+			},
+			{
+				"tmdb_id": 890980,
+				"titulo": "Los renglones torcidos de Dios",
+				"anio": 2022,
+				"roles": [
+					"Doctor Bernardos"
+				]
+			},
+			{
+				"tmdb_id": 714339,
+				"titulo": "En los márgenes",
+				"anio": 2022,
+				"roles": [
+					"Teodora"
+				]
+			}
+		],
+		"ids_peliculas": [
+			890980,
+			1143295,
+			1157447,
+			45958,
+			714339,
+			236735,
+			1275209,
+			874513,
+			437036,
+			326198,
+			79745,
+			533989,
+			613098,
+			615013,
+			588656,
+			809366,
+			793158,
+			766798,
+			1254221,
+			1522071,
+			1548008,
+			1638267,
+			1652908,
+			1396368,
+			1737126
+		],
+		"profile_path": "/uC6ZquT9cTTgZfJ1SLMTYZXrU1u.jpg",
+		"url": "https://www.themoviedb.org/person/1331728"
+	},
+	"manuela-calle": {
+		"tmdb_id": 5594317,
+		"confianza": "alta",
+		"nombre": "Manuela Calle",
+		"biografia": null,
+		"nacimiento": "2007-02-23",
+		"lugar_nacimiento": null,
+		"departamento": "Acting",
+		"filmografia": [
+			{
+				"tmdb_id": 1522071,
+				"titulo": "Ruega por nosotras",
+				"anio": 2026,
+				"roles": [
+					"Sole"
+				]
+			}
+		],
+		"ids_peliculas": [
+			1522071
+		],
+		"profile_path": "/vevzhH6YvwBaZrCbbMhCSD3cQb7.jpg",
+		"url": "https://www.themoviedb.org/person/5594317"
+	},
+	"isabel-coixet": {
+		"tmdb_id": 90,
+		"confianza": "alta",
+		"nombre": "Isabel Coixet",
+		"biografia": null,
+		"nacimiento": "1960-04-09",
+		"lugar_nacimiento": "Sant Adrià de Besòs, Barcelona, Spain",
+		"departamento": "Directing",
+		"filmografia": [
+			{
+				"tmdb_id": 1463643,
+				"titulo": "Dios Lo Ve",
+				"anio": 2026,
+				"roles": [
+					"Self"
+				]
+			},
+			{
+				"tmdb_id": 1634018,
+				"titulo": "La vida es Verdi",
+				"anio": 2026,
+				"roles": [
+					"Reparto"
+				]
+			},
+			{
+				"tmdb_id": 1370123,
+				"titulo": "Aída y vuelta",
+				"anio": 2026,
+				"roles": [
+					"Isabel Coixet (voice)"
+				]
+			},
+			{
+				"tmdb_id": 1738944,
+				"titulo": "En recuerdo a John Berger",
+				"anio": 2026,
+				"roles": [
+					"Self",
+					"Dirección"
+				]
+			},
+			{
+				"tmdb_id": 1755922,
+				"titulo": "El coraje del matiz (Todas las vidas de Isabel Coixet)",
+				"anio": 2026,
+				"roles": [
+					"Self"
+				]
+			},
+			{
+				"tmdb_id": 1440417,
+				"titulo": "L’Énigme Velázquez",
+				"anio": 2025,
+				"roles": [
+					"Self"
+				]
+			},
+			{
+				"tmdb_id": 1433339,
+				"titulo": "Tres adioses",
+				"anio": 2025,
+				"roles": [
+					"Dirección",
+					"Guion"
+				]
+			},
+			{
+				"tmdb_id": 928118,
+				"titulo": "La contadora de películas",
+				"anio": 2023,
+				"roles": [
+					"Guion"
+				]
+			},
+			{
+				"tmdb_id": 1087571,
+				"titulo": "Un amor",
+				"anio": 2023,
+				"roles": [
+					"Dirección",
+					"Guion"
+				]
+			},
+			{
+				"tmdb_id": 1043632,
+				"titulo": "¿Qué (diablos) es España?",
+				"anio": 2022,
+				"roles": [
+					"Reparto"
+				]
+			},
+			{
+				"tmdb_id": 1007644,
+				"titulo": "El techo amarillo",
+				"anio": 2022,
+				"roles": [
+					"Dirección",
+					"Guion"
+				]
+			},
+			{
+				"tmdb_id": 853476,
+				"titulo": "Luis García Berlanga: pasado, presente y futuro del cine español",
+				"anio": 2021,
+				"roles": [
+					"Self - Filmmaker"
+				]
+			}
+		],
+		"ids_peliculas": [
+			877769,
+			1169380,
+			259200,
+			1043632,
+			369700,
+			397407,
+			418601,
+			546556,
+			402286,
+			88810,
+			646286,
+			853476,
+			220709,
+			1440417,
+			1463643,
+			1634018,
+			1370123,
+			1738944,
+			1755922,
+			20,
+			148,
+			10817,
+			2266,
+			11671,
+			46458,
+			73131,
+			79302,
+			103704,
+			110909,
+			1169392,
+			1169378,
+			1169377,
+			1169388,
+			416838,
+			636055,
+			163718,
+			454449,
+			441583,
+			366912,
+			617948,
+			737858,
+			1169411,
+			1169412,
+			1007644,
+			447876,
+			392793,
+			928118,
+			727592,
+			535356,
+			645693,
+			444539,
+			284286,
+			320004,
+			172454,
+			252529,
+			322137,
+			893267,
+			36115,
+			317972,
+			318378,
+			1087571,
+			1094617,
+			1291385,
+			352718,
+			581777,
+			501439,
+			1433339
+		],
+		"profile_path": "/s2Hspn17nOf6LIuVrULvV3OOiX0.jpg",
+		"url": "https://www.themoviedb.org/person/90"
+	},
+	"aina-clotet": {
+		"tmdb_id": 938080,
+		"confianza": "alta",
+		"nombre": "Aina Clotet",
+		"biografia": "Es una actriz catalana (Barcelona, 23 de septiembre de 1982) hermana del también actor Marc Clotet e hija del doctor Bonaventura Clotet.\n\nHa trabajado tanto en teatro, cine y televisión; básicamente en la cadena autonómica catalana. También ha sido guionista en la TV movie 'Positivos' y directora en el corto 'MO-DI-FÍ-CA-TE'.\n\nAdemás, está graduada en Comunicación audiovisual por la Universidad Pompeu Fabra de Barcelona.",
+		"nacimiento": "1982-09-23",
+		"lugar_nacimiento": "Barcelona, Catalonia, Spain",
+		"departamento": "Acting",
+		"filmografia": [
+			{
+				"tmdb_id": 1474225,
+				"titulo": "Viva",
+				"anio": 2026,
+				"roles": [
+					"Nora",
+					"Dirección",
+					"Guion"
+				]
+			},
+			{
+				"tmdb_id": 1506689,
+				"titulo": "Don Quijote Barcelonassa",
+				"anio": 2026,
+				"roles": [
+					"Reparto"
+				]
+			},
+			{
+				"tmdb_id": 1246668,
+				"titulo": "Un lugar común",
+				"anio": 2024,
+				"roles": [
+					"Carmela"
+				]
+			},
+			{
+				"tmdb_id": 1022725,
+				"titulo": "Los encantados",
+				"anio": 2023,
+				"roles": [
+					"Ingrid"
+				]
+			},
+			{
+				"tmdb_id": 822027,
+				"titulo": "L'estrany",
+				"anio": 2020,
+				"roles": [
+					"Mare"
+				]
+			},
+			{
+				"tmdb_id": 729614,
+				"titulo": "A Parte de Dentro",
+				"anio": 2020,
+				"roles": [
+					"Reparto"
+				]
+			},
+			{
+				"tmdb_id": 580625,
+				"titulo": "7 razones para huir",
+				"anio": 2019,
+				"roles": [
+					"Progress: The Woman"
+				]
+			},
+			{
+				"tmdb_id": 589963,
+				"titulo": "La hija de alguien",
+				"anio": 2019,
+				"roles": [
+					"Eli"
+				]
+			},
+			{
+				"tmdb_id": 613090,
+				"titulo": "Vivir dos veces",
+				"anio": 2019,
+				"roles": [
+					"Waitress"
+				]
+			},
+			{
+				"tmdb_id": 529216,
+				"titulo": "Durante la tormenta",
+				"anio": 2018,
+				"roles": [
+					"Úrsula"
+				]
+			},
+			{
+				"tmdb_id": 620360,
+				"titulo": "Después también",
+				"anio": 2018,
+				"roles": [
+					"Guion"
+				]
+			},
+			{
+				"tmdb_id": 408503,
+				"titulo": "Tiger",
+				"anio": 2016,
+				"roles": [
+					"Reparto",
+					"Guion",
+					"Dirección"
+				]
+			}
+		],
+		"ids_peliculas": [
+			39835,
+			822027,
+			89899,
+			110207,
+			144954,
+			240162,
+			286250,
+			1022725,
+			110198,
+			115749,
+			105423,
+			248541,
+			338322,
+			343144,
+			1246668,
+			408503,
+			478305,
+			529216,
+			580625,
+			589963,
+			356604,
+			613090,
+			80434,
+			729614,
+			150445,
+			1474225,
+			1506689,
+			620360,
+			1565963,
+			1729225
+		],
+		"profile_path": "/dY4AL2RRaXuGXUQeHAZeoNbwhob.jpg",
+		"url": "https://www.themoviedb.org/person/938080"
+	},
+	"marc-soler": {
+		"tmdb_id": 3582598,
+		"confianza": "alta",
+		"nombre": "Marc Soler Rull",
+		"biografia": null,
+		"nacimiento": "1998-08-19",
+		"lugar_nacimiento": null,
+		"departamento": "Acting",
+		"filmografia": [
+			{
+				"tmdb_id": 1422441,
+				"titulo": "Cinco minutos más",
+				"anio": 2027,
+				"roles": [
+					"Ferran"
+				]
+			},
+			{
+				"tmdb_id": 1474225,
+				"titulo": "Viva",
+				"anio": 2026,
+				"roles": [
+					"Max"
+				]
+			},
+			{
+				"tmdb_id": 1567195,
+				"titulo": "A fuego",
+				"anio": 2026,
+				"roles": [
+					"Reparto"
+				]
+			},
+			{
+				"tmdb_id": 1274706,
+				"titulo": "La desconocida",
+				"anio": 2026,
+				"roles": [
+					"Nil"
+				]
+			},
+			{
+				"tmdb_id": 1008005,
+				"titulo": "La niña de la comunión",
+				"anio": 2023,
+				"roles": [
+					"Pedro"
+				]
+			},
+			{
+				"tmdb_id": 986068,
+				"titulo": "El Principio",
+				"anio": 2022,
+				"roles": [
+					"Biel"
+				]
+			},
+			{
+				"tmdb_id": 1403017,
+				"titulo": "Maremar",
+				"anio": 2020,
+				"roles": [
+					"Thaliard/Lisímac/Noble/Pescador/Cortesà/Criat/Refugiat"
+				]
+			}
+		],
+		"ids_peliculas": [
+			986068,
+			1008005,
+			1403017,
+			1474225,
+			1422441,
+			1567195,
+			1274706
+		],
+		"profile_path": "/kv9baW6jEUT8GIz6MxthCderlqt.jpg",
+		"url": "https://www.themoviedb.org/person/3582598"
+	},
+	"juan-diego-botto": {
+		"tmdb_id": 36632,
+		"confianza": "alta",
+		"nombre": "Juan Diego Botto",
+		"biografia": null,
+		"nacimiento": "1975-08-29",
+		"lugar_nacimiento": "Buenos Aires, Argentina",
+		"departamento": "Acting",
+		"filmografia": [
+			{
+				"tmdb_id": 1266643,
+				"titulo": "Sed de sangre",
+				"anio": 2027,
+				"roles": [
+					"Reparto"
+				]
+			},
+			{
+				"tmdb_id": 1435734,
+				"titulo": "Altas capacidades",
+				"anio": 2026,
+				"roles": [
+					"Domingo"
+				]
+			},
+			{
+				"tmdb_id": 1297953,
+				"titulo": "Mi amiga Eva",
+				"anio": 2025,
+				"roles": [
+					"Víctor"
+				]
+			},
+			{
+				"tmdb_id": 1187315,
+				"titulo": "Los aitas",
+				"anio": 2025,
+				"roles": [
+					"Juanma"
+				]
+			},
+			{
+				"tmdb_id": 1451288,
+				"titulo": "Tras el verano",
+				"anio": 2025,
+				"roles": [
+					"Raúl"
+				]
+			},
+			{
+				"tmdb_id": 1088514,
+				"titulo": "La habitación de al lado",
+				"anio": 2024,
+				"roles": [
+					"Photographer"
+				]
+			},
+			{
+				"tmdb_id": 939899,
+				"titulo": "No mires a los ojos",
+				"anio": 2022,
+				"roles": [
+					"Sergio O'Kane"
+				]
+			},
+			{
+				"tmdb_id": 714339,
+				"titulo": "En los márgenes",
+				"anio": 2022,
+				"roles": [
+					"Manuel",
+					"Guion",
+					"Dirección"
+				]
+			},
+			{
+				"tmdb_id": 436969,
+				"titulo": "El Escuadrón Suicida",
+				"anio": 2021,
+				"roles": [
+					"Presidente General Silvio Luna"
+				]
+			},
+			{
+				"tmdb_id": 737411,
+				"titulo": "Los europeos",
+				"anio": 2020,
+				"roles": [
+					"Antonio"
+				]
+			},
+			{
+				"tmdb_id": 647246,
+				"titulo": "Rocambola",
+				"anio": 2019,
+				"roles": [
+					"Saeta"
+				]
+			},
+			{
+				"tmdb_id": 587669,
+				"titulo": "Una noche con Juan Diego Botto",
+				"anio": 2018,
+				"roles": [
+					"Reparto"
+				]
+			}
+		],
+		"ids_peliculas": [
+			4351,
+			5442,
+			20689,
+			881710,
+			29272,
+			43432,
+			43429,
+			38238,
+			436969,
+			80118,
+			71795,
+			75709,
+			85434,
+			59877,
+			79474,
+			102905,
+			98600,
+			120194,
+			99925,
+			128767,
+			114047,
+			115504,
+			115508,
+			144948,
+			115618,
+			136726,
+			167087,
+			176669,
+			220620,
+			939899,
+			253014,
+			8889,
+			263971,
+			106446,
+			291199,
+			1492,
+			714339,
+			331347,
+			331452,
+			33819,
+			65793,
+			1297953,
+			395700,
+			1187315,
+			234155,
+			1088514,
+			8556,
+			448712,
+			471792,
+			452385,
+			149149,
+			471719,
+			587669,
+			647246,
+			737411,
+			751627,
+			158112,
+			797845,
+			1435734,
+			1451288,
+			1266643,
+			1535331,
+			1542801,
+			317972,
+			1830901
+		],
+		"profile_path": "/6iu1uNMl511ZmEn0y828ZeLiuox.jpg",
+		"url": "https://www.themoviedb.org/person/36632"
+	},
+	"alba-saez": {
+		"tmdb_id": 3484138,
+		"confianza": "alta",
+		"nombre": "Alba Sáez",
+		"biografia": null,
+		"nacimiento": null,
+		"lugar_nacimiento": null,
+		"departamento": "Acting",
+		"filmografia": [
+			{
+				"tmdb_id": 1477049,
+				"titulo": "Corredora",
+				"anio": 2026,
+				"roles": [
+					"Cris"
+				]
+			},
+			{
+				"tmdb_id": 1371094,
+				"titulo": "Desmontando un elefante",
+				"anio": 2025,
+				"roles": [
+					"Ainhoa"
+				]
+			},
+			{
+				"tmdb_id": 1113618,
+				"titulo": "Nocturnas",
+				"anio": 2024,
+				"roles": [
+					"Luna"
+				]
+			},
+			{
+				"tmdb_id": 955676,
+				"titulo": "I Always Cry For You Like Pink Honey Rain",
+				"anio": 2022,
+				"roles": [
+					"Reparto"
+				]
+			}
+		],
+		"ids_peliculas": [
+			1113618,
+			955676,
+			1477049,
+			1371094,
+			1545573
+		],
+		"profile_path": "/3xkWzGZoYDDapJ9WnSaEslCJvlc.jpg",
+		"url": "https://www.themoviedb.org/person/3484138"
+	},
+	"laura-garcia-alonso": {
+		"tmdb_id": 3864418,
+		"confianza": "alta",
+		"nombre": "Laura García Alonso",
+		"biografia": null,
+		"nacimiento": null,
+		"lugar_nacimiento": null,
+		"departamento": "Directing",
+		"filmografia": [
+			{
+				"tmdb_id": 1477049,
+				"titulo": "Corredora",
+				"anio": 2026,
+				"roles": [
+					"Dirección",
+					"Guion"
+				]
+			},
+			{
+				"tmdb_id": 1056270,
+				"titulo": "Tormenta de verano",
+				"anio": 2022,
+				"roles": [
+					"Guion",
+					"Dirección"
+				]
+			},
+			{
+				"tmdb_id": 1071712,
+				"titulo": "Alex",
+				"anio": 2014,
+				"roles": [
+					"Guion",
+					"Dirección"
+				]
+			}
+		],
+		"ids_peliculas": [
+			1056270,
+			1071712,
+			144789,
+			1477049
+		],
+		"profile_path": "/f4SbnNOolalwfy9UX316pOV1YD7.jpg",
+		"url": "https://www.themoviedb.org/person/3864418"
+	},
+	"eduard-fernandez": {
+		"tmdb_id": 87015,
+		"confianza": "alta",
+		"nombre": "Eduard Fernández",
+		"biografia": "Eduard Fernández es un actor español nacido el 25 de agosto de 1964 en Barcelona, Cataluña. Inició su trayectoria en el teatro y formó parte durante varios años de la compañía Els Joglars antes de consolidarse en el cine y la televisión. Entre sus trabajos más destacados se encuentran Fausto 5.0, En la ciudad, Biutiful, La piel que habito, Un día perfecto, El hombre de las mil caras, Mientras dure la guerra y la serie 30 monedas. A lo largo de su carrera ha recibido varios Premios Goya por interpretaciones protagonistas y de reparto.",
+		"nacimiento": "1964-08-25",
+		"lugar_nacimiento": "Barcelona, Spain",
+		"departamento": "Acting",
+		"filmografia": [
+			{
+				"tmdb_id": 1623160,
+				"titulo": "En nombre de otro",
+				"anio": 2026,
+				"roles": [
+					"Ezequiel Quiroga Garcia"
+				]
+			},
+			{
+				"tmdb_id": 1736705,
+				"titulo": "El mal padre",
+				"anio": 2026,
+				"roles": [
+					"Santiago Balmes"
+				]
+			},
+			{
+				"tmdb_id": 1572958,
+				"titulo": "No estás loca",
+				"anio": 2025,
+				"roles": [
+					"Voice"
+				]
+			},
+			{
+				"tmdb_id": 1174481,
+				"titulo": "El 47",
+				"anio": 2024,
+				"roles": [
+					"Manolo Vital"
+				]
+			},
+			{
+				"tmdb_id": 1195100,
+				"titulo": "Marco: la verdad inventada",
+				"anio": 2024,
+				"roles": [
+					"Enric Marco"
+				]
+			},
+			{
+				"tmdb_id": 1403398,
+				"titulo": "El 24",
+				"anio": 2024,
+				"roles": [
+					"Self"
+				]
+			},
+			{
+				"tmdb_id": 1482436,
+				"titulo": "El otro",
+				"anio": 2024,
+				"roles": [
+					"Reparto",
+					"Dirección",
+					"Guion"
+				]
+			},
+			{
+				"tmdb_id": 890980,
+				"titulo": "Los renglones torcidos de Dios",
+				"anio": 2022,
+				"roles": [
+					"Samuel Alvar"
+				]
+			},
+			{
+				"tmdb_id": 824349,
+				"titulo": "Mediterráneo",
+				"anio": 2021,
+				"roles": [
+					"Oscar Camps"
+				]
+			},
+			{
+				"tmdb_id": 542921,
+				"titulo": "Mientras dure la guerra",
+				"anio": 2019,
+				"roles": [
+					"Millán-Astray"
+				]
+			},
+			{
+				"tmdb_id": 620639,
+				"titulo": "La hija de un ladrón",
+				"anio": 2019,
+				"roles": [
+					"Manuel"
+				]
+			},
+			{
+				"tmdb_id": 401545,
+				"titulo": "Todos lo saben",
+				"anio": 2018,
+				"roles": [
+					"Fernando"
+				]
+			}
+		],
+		"ids_peliculas": [
+			21043,
+			890980,
+			25922,
+			13495,
+			62191,
+			63311,
+			45958,
+			71786,
+			71110,
+			83345,
+			53946,
+			73811,
+			97318,
+			97319,
+			102513,
+			98586,
+			98574,
+			126185,
+			115480,
+			115508,
+			115603,
+			115723,
+			473691,
+			139808,
+			164533,
+			189332,
+			1174481,
+			226542,
+			247182,
+			257703,
+			1195100,
+			267815,
+			283459,
+			53983,
+			288586,
+			327383,
+			57521,
+			350848,
+			361777,
+			1071694,
+			89297,
+			367613,
+			392793,
+			403357,
+			115524,
+			435126,
+			460997,
+			401545,
+			467361,
+			542921,
+			212836,
+			453543,
+			377506,
+			371789,
+			8880,
+			620639,
+			341744,
+			259710,
+			824349,
+			944879,
+			1403398,
+			1379523,
+			1101485,
+			1482436,
+			1572958,
+			1623160,
+			164518,
+			1736705,
+			1774727,
+			1800954,
+			1858138
+		],
+		"profile_path": "/1oBOegVHnzjNAU3PFsulfYApEb8.jpg",
+		"url": "https://www.themoviedb.org/person/87015"
+	},
+	"meritxell-calvo": {
+		"tmdb_id": 1573069,
+		"confianza": "alta",
+		"nombre": "Meritxell Calvo",
+		"biografia": null,
+		"nacimiento": "1986-08-27",
+		"lugar_nacimiento": "Barcelona, Catalonia, Spain",
+		"departamento": "Acting",
+		"filmografia": [
+			{
+				"tmdb_id": 1736705,
+				"titulo": "El mal padre",
+				"anio": 2026,
+				"roles": [
+					"Clara"
+				]
+			},
+			{
+				"tmdb_id": 1548186,
+				"titulo": "La Rosa",
+				"anio": 2024,
+				"roles": [
+					"ella"
+				]
+			}
+		],
+		"ids_peliculas": [
+			1548186,
+			1736705
+		],
+		"profile_path": "/y05TVrcbLSwiQSNsp3hyTeWN2AA.jpg",
+		"url": "https://www.themoviedb.org/person/1573069"
+	},
+	"marina-salas": {
+		"tmdb_id": 234619,
+		"confianza": "alta",
+		"nombre": "Marina Salas",
+		"biografia": null,
+		"nacimiento": "1988-10-17",
+		"lugar_nacimiento": "Cornellà de Llobregat, Catalonia, Spain",
+		"departamento": "Acting",
+		"filmografia": [
+			{
+				"tmdb_id": 1465685,
+				"titulo": "Caminando con el diablo",
+				"anio": 2026,
+				"roles": [
+					"Alicia"
+				]
+			},
+			{
+				"tmdb_id": 1477049,
+				"titulo": "Corredora",
+				"anio": 2026,
+				"roles": [
+					"Natalia"
+				]
+			},
+			{
+				"tmdb_id": 1547311,
+				"titulo": "Esta soledad",
+				"anio": 2026,
+				"roles": [
+					"Lorea"
+				]
+			},
+			{
+				"tmdb_id": 1307516,
+				"titulo": "También esto pasará",
+				"anio": 2025,
+				"roles": [
+					"Blanca"
+				]
+			},
+			{
+				"tmdb_id": 1364176,
+				"titulo": "Miocardio",
+				"anio": 2025,
+				"roles": [
+					"Ana"
+				]
+			},
+			{
+				"tmdb_id": 1437662,
+				"titulo": "Esmorza amb mi",
+				"anio": 2025,
+				"roles": [
+					"Carlota"
+				]
+			},
+			{
+				"tmdb_id": 1565385,
+				"titulo": "El color gris",
+				"anio": 2025,
+				"roles": [
+					"Sara"
+				]
+			},
+			{
+				"tmdb_id": 1096059,
+				"titulo": "Madreselva",
+				"anio": 2023,
+				"roles": [
+					"Celia"
+				]
+			},
+			{
+				"tmdb_id": 1138248,
+				"titulo": "Saben aquell",
+				"anio": 2023,
+				"roles": [
+					"Mari Carmen"
+				]
+			},
+			{
+				"tmdb_id": 1258458,
+				"titulo": "Lucía",
+				"anio": 2023,
+				"roles": [
+					"Reparto"
+				]
+			},
+			{
+				"tmdb_id": 1450675,
+				"titulo": "Has estado, hace tiempo",
+				"anio": 2022,
+				"roles": [
+					"Reparto"
+				]
+			},
+			{
+				"tmdb_id": 826733,
+				"titulo": "El cover",
+				"anio": 2021,
+				"roles": [
+					"Sandra"
+				]
+			}
+		],
+		"ids_peliculas": [
+			1096059,
+			913649,
+			913651,
+			61979,
+			1138248,
+			98586,
+			98967,
+			223416,
+			109689,
+			258751,
+			335293,
+			48573,
+			365397,
+			1307516,
+			403237,
+			536042,
+			463053,
+			788143,
+			802919,
+			826733,
+			1364176,
+			1437662,
+			1450675,
+			1465685,
+			1258458,
+			1477049,
+			1547311,
+			1565385
+		],
+		"profile_path": "/z8gCkzgavPFd5pW2gsuKvSV5yKk.jpg",
+		"url": "https://www.themoviedb.org/person/234619"
+	},
+	"javier-giner": {
+		"tmdb_id": 1298406,
+		"confianza": "alta",
+		"nombre": "Javier Giner",
+		"biografia": null,
+		"nacimiento": null,
+		"lugar_nacimiento": null,
+		"departamento": "Directing",
+		"filmografia": [
+			{
+				"tmdb_id": 1547311,
+				"titulo": "Esta soledad",
+				"anio": 2026,
+				"roles": [
+					"Guion",
+					"Dirección"
+				]
+			},
+			{
+				"tmdb_id": 277387,
+				"titulo": "Sólo química",
+				"anio": 2015,
+				"roles": [
+					"Amigo Erick"
+				]
+			},
+			{
+				"tmdb_id": 613949,
+				"titulo": "Julia de Castro de la Puríssima: Anatomía de una criminal",
+				"anio": 2015,
+				"roles": [
+					"Reparto",
+					"Dirección"
+				]
+			},
+			{
+				"tmdb_id": 257894,
+				"titulo": "El amor me queda grande",
+				"anio": 2014,
+				"roles": [
+					"Dirección",
+					"Guion"
+				]
+			},
+			{
+				"tmdb_id": 351936,
+				"titulo": "Flores Nocturnas",
+				"anio": 2012,
+				"roles": [
+					"Dirección"
+				]
+			},
+			{
+				"tmdb_id": 8088,
+				"titulo": "Los abrazos rotos",
+				"anio": 2009,
+				"roles": [
+					"Camello"
+				]
+			}
+		],
+		"ids_peliculas": [
+			8088,
+			277387,
+			613949,
+			257894,
+			351936,
+			1547311
+		],
+		"profile_path": null,
+		"url": "https://www.themoviedb.org/person/1298406"
+	},
+	"silver-chicon": {
+		"tmdb_id": 5973864,
+		"confianza": "alta",
+		"nombre": "Silver Chicón",
+		"biografia": null,
+		"nacimiento": null,
+		"lugar_nacimiento": null,
+		"departamento": "Acting",
+		"filmografia": [
+			{
+				"tmdb_id": 1514847,
+				"titulo": "Iván & Hadoum",
+				"anio": 2026,
+				"roles": [
+					"Iván"
+				]
+			}
+		],
+		"ids_peliculas": [
+			1514847
+		],
+		"profile_path": "/lucrgMFzPcoyln2wAiGTCrT3sUd.jpg",
+		"url": "https://www.themoviedb.org/person/5973864"
+	},
+	"ian-de-la-rosa": {
+		"tmdb_id": 2628882,
+		"confianza": "alta",
+		"nombre": "Ian de la Rosa",
+		"biografia": null,
+		"nacimiento": null,
+		"lugar_nacimiento": "Granada, Spain",
+		"departamento": "Writing",
+		"filmografia": [
+			{
+				"tmdb_id": 1400272,
+				"titulo": "Las líneas discontinuas",
+				"anio": 2026,
+				"roles": [
+					"Guion"
+				]
+			},
+			{
+				"tmdb_id": 1514847,
+				"titulo": "Iván & Hadoum",
+				"anio": 2026,
+				"roles": [
+					"Guion",
+					"Dirección"
+				]
+			},
+			{
+				"tmdb_id": 834905,
+				"titulo": "Farrucas",
+				"anio": 2021,
+				"roles": [
+					"Dirección",
+					"Guion"
+				]
+			},
+			{
+				"tmdb_id": 701368,
+				"titulo": "I'm Being Me",
+				"anio": 2020,
+				"roles": [
+					"Dirección",
+					"Guion"
+				]
+			},
+			{
+				"tmdb_id": 366902,
+				"titulo": "Victor XX",
+				"anio": 2015,
+				"roles": [
+					"Guion",
+					"Dirección"
+				]
+			}
+		],
+		"ids_peliculas": [
+			834905,
+			366902,
+			701368,
+			1400272,
+			1514847,
+			1245563
+		],
+		"profile_path": null,
+		"url": "https://www.themoviedb.org/person/2628882"
+	},
+	"carmen-maura": {
+		"tmdb_id": 2744,
+		"confianza": "alta",
+		"nombre": "Carmen Maura",
+		"biografia": null,
+		"nacimiento": "1945-09-15",
+		"lugar_nacimiento": "Madrid, Spain",
+		"departamento": "Acting",
+		"filmografia": [
+			{
+				"tmdb_id": 1765905,
+				"titulo": "Misión imposible, no... lo siguiente",
+				"anio": 2026,
+				"roles": [
+					"Reparto"
+				]
+			},
+			{
+				"tmdb_id": 1255674,
+				"titulo": "Vieja loca",
+				"anio": 2025,
+				"roles": [
+					"Alicia"
+				]
+			},
+			{
+				"tmdb_id": 1399462,
+				"titulo": "Calle Málaga",
+				"anio": 2025,
+				"roles": [
+					"María Ángeles Muñoz"
+				]
+			},
+			{
+				"tmdb_id": 1244875,
+				"titulo": "Como el mar",
+				"anio": 2024,
+				"roles": [
+					"Mecha"
+				]
+			},
+			{
+				"tmdb_id": 1164658,
+				"titulo": "Mi otro Jon",
+				"anio": 2023,
+				"roles": [
+					"Merche"
+				]
+			},
+			{
+				"tmdb_id": 1171403,
+				"titulo": "La memoria del cine: una película sobre Fernando Méndez-Leite",
+				"anio": 2023,
+				"roles": [
+					"Self - Actress"
+				]
+			},
+			{
+				"tmdb_id": 960170,
+				"titulo": "Rainbow",
+				"anio": 2022,
+				"roles": [
+					"Coco Cabrera"
+				]
+			},
+			{
+				"tmdb_id": 514801,
+				"titulo": "Veneza",
+				"anio": 2021,
+				"roles": [
+					"Gringa"
+				]
+			},
+			{
+				"tmdb_id": 619106,
+				"titulo": "Chasing Wonders",
+				"anio": 2021,
+				"roles": [
+					"Maribel"
+				]
+			},
+			{
+				"tmdb_id": 681104,
+				"titulo": "La corte de Ana",
+				"anio": 2020,
+				"roles": [
+					"Herself - Actress"
+				]
+			},
+			{
+				"tmdb_id": 1376161,
+				"titulo": "Hormigueddon",
+				"anio": 2020,
+				"roles": [
+					"Carmen Maura"
+				]
+			},
+			{
+				"tmdb_id": 512019,
+				"titulo": "Gente que viene y bah",
+				"anio": 2019,
+				"roles": [
+					"Ángela"
+				]
+			}
+		],
+		"ids_peliculas": [
+			219,
+			4043,
+			4203,
+			2991,
+			4499,
+			30125,
+			30422,
+			882483,
+			7483,
+			11477,
+			31822,
+			8047,
+			8368,
+			8220,
+			8221,
+			891922,
+			35025,
+			41806,
+			43612,
+			37748,
+			62089,
+			73473,
+			74680,
+			57243,
+			85297,
+			79217,
+			79346,
+			100329,
+			102492,
+			102489,
+			89289,
+			103147,
+			98590,
+			1144369,
+			121524,
+			105418,
+			692178,
+			126098,
+			636024,
+			143250,
+			115793,
+			960170,
+			158112,
+			159121,
+			163422,
+			164018,
+			556582,
+			164999,
+			166975,
+			1164658,
+			967812,
+			186716,
+			189290,
+			189363,
+			198441,
+			198513,
+			179538,
+			253632,
+			225691,
+			228600,
+			249765,
+			249877,
+			259435,
+			261107,
+			11928,
+			271122,
+			71350,
+			272402,
+			269642,
+			1171403,
+			281119,
+			166202,
+			303671,
+			303791,
+			322453,
+			319143,
+			406204,
+			1244875,
+			104498,
+			340632,
+			346491,
+			343110,
+			345259,
+			343686,
+			347581,
+			345789,
+			1255674,
+			349064,
+			189403,
+			360937,
+			391881,
+			335410,
+			158782,
+			413655,
+			415353,
+			415543,
+			297201,
+			347653,
+			185697,
+			299837,
+			430536,
+			434631,
+			460022,
+			461568,
+			484150,
+			492912,
+			426584,
+			512019,
+			517314,
+			514801,
+			486519,
+			546556,
+			558345,
+			458513,
+			619106,
+			613296,
+			203974,
+			663059,
+			681104,
+			325685,
+			697848,
+			635258,
+			571268,
+			535025,
+			218681,
+			788386,
+			108451,
+			137871,
+			1379211,
+			1421035,
+			1421044,
+			278282,
+			1376161,
+			1399462,
+			1489082,
+			1489476,
+			1671192,
+			1499326,
+			1765905,
+			1839273
+		],
+		"profile_path": "/sXvr7BvxscBkYpGTcYjpqbzkUSH.jpg",
+		"url": "https://www.themoviedb.org/person/2744"
+	}
+}

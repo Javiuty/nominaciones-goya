@@ -1,0 +1,88 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import PosterCard from '../../components/PosterCard.astro';
+import { films, filmTypes, nominationsLabel, shortCategory } from '../../lib/goya';
+
+const filters = [
+	{ id: 'todas', label: 'Todas', count: films.length },
+	...filmTypes.map((type) => ({ ...type, count: films.filter((film) => film.tipo === type.id).length })),
+].filter((filter) => filter.count > 0);
+---
+
+<Layout title="Todas las películas" description={`Los ${films.length} títulos nominados a los Premios Goya 2027, con póster y ficha.`}>
+	<section class="mx-auto max-w-7xl px-5 pt-10 sm:px-8 sm:pt-16">
+		<p class="eyebrow">Cartelera completa</p>
+		<h1 class="mt-4 font-display text-5xl font-black leading-[0.95] tracking-tight text-balance sm:text-7xl">
+			Todas las películas
+		</h1>
+		<p class="mt-5 max-w-2xl text-base leading-relaxed text-muted">
+			Largometrajes, documentales, animación y cortos: los {films.length} títulos con alguna candidatura, ordenados por
+			número de nominaciones.
+		</p>
+		<hr class="rule-gold mt-8" />
+
+		<div id="film-filters" role="group" aria-label="Filtrar por tipo" class="mt-8 flex flex-wrap gap-2">
+			{
+				filters.map((filter) => (
+					<button
+						type="button"
+						data-filter={filter.id}
+						aria-pressed={filter.id === 'todas' ? 'true' : 'false'}
+						class="rounded-full border border-line px-4 py-1.5 text-sm text-cream/80 transition-colors hover:border-gold/60 hover:text-cream aria-pressed:border-gold aria-pressed:bg-gold aria-pressed:font-semibold aria-pressed:text-ink"
+					>
+						{filter.label} <span class="ml-1 text-xs tabular-nums opacity-70">{filter.count}</span>
+					</button>
+				))
+			}
+		</div>
+		<p id="film-count" role="status" class="sr-only">Mostrando {films.length} títulos</p>
+
+		<ul id="film-grid" class="mt-10 grid grid-cols-2 gap-x-5 gap-y-10 sm:grid-cols-3 sm:gap-x-7 lg:grid-cols-4 xl:grid-cols-5">
+			{
+				films.map((film, index) => (
+					<li data-type={film.tipo}>
+						<PosterCard
+							film={film}
+							heading="h2"
+							priority={index === 0 ? 'high' : index < 5 ? 'eager' : undefined}
+							meta={
+								film.nominaciones === 1
+									? shortCategory(film.categorias[0].categoria)
+									: nominationsLabel(film.nominaciones)
+							}
+						/>
+					</li>
+				))
+			}
+		</ul>
+	</section>
+</Layout>
+
+<script>
+	const buttons = document.querySelectorAll<HTMLButtonElement>('#film-filters button');
+	const items = document.querySelectorAll<HTMLLIElement>('#film-grid > li');
+	const count = document.querySelector<HTMLParagraphElement>('#film-count')!;
+
+	function apply(filter: string, updateUrl = true) {
+		let visible = 0;
+		for (const item of items) {
+			const show = filter === 'todas' || item.dataset.type === filter;
+			item.hidden = !show;
+			if (show) visible++;
+		}
+		for (const button of buttons) button.setAttribute('aria-pressed', String(button.dataset.filter === filter));
+		count.textContent = `Mostrando ${visible} títulos`;
+		if (updateUrl) history.replaceState(null, '', filter === 'todas' ? location.pathname : `#${filter}`);
+	}
+
+	for (const button of buttons) button.addEventListener('click', () => apply(button.dataset.filter!));
+
+	// Permite enlazar un filtro concreto: /peliculas/#corto
+	function applyFromHash() {
+		const wanted = location.hash.slice(1);
+		if ([...buttons].some((button) => button.dataset.filter === wanted)) apply(wanted, false);
+		else if (!wanted) apply('todas', false);
+	}
+	applyFromHash();
+	addEventListener('hashchange', applyFromHash);
+</script>

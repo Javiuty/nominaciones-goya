@@ -1,0 +1,46 @@
+---
+import Layout from '../layouts/Layout.astro';
+import PosterCard from '../components/PosterCard.astro';
+import { films } from '../lib/goya';
+---
+
+<Layout title="Página no encontrada" description="Esta página no existe.">
+	<section class="mx-auto max-w-7xl px-5 pt-16 sm:px-8 sm:pt-28">
+		<p class="eyebrow">Error 404 · Fuera de cuadro</p>
+		<h1 class="mt-6 max-w-4xl font-display text-[clamp(3rem,9vw,7rem)] font-black leading-[0.92] tracking-tight text-balance">
+			¡Corten! Esta escena <em class="font-bold text-carpet-bright">no está</em> en el montaje
+		</h1>
+		<p class="mt-8 max-w-xl text-lg leading-relaxed text-cream/75">
+			La página que buscas no existe o ha cambiado de sitio. Puedes volver a la portada, repasar la cartelera completa
+			o usar el buscador de la cabecera (tecla <kbd class="rounded border border-line px-1.5 text-sm">/</kbd>).
+		</p>
+		<p class="mt-10 flex flex-wrap gap-x-8 gap-y-4">
+			{
+				[
+					{ href: '/', label: 'Volver a la portada' },
+					{ href: '/peliculas/', label: 'Todas las películas' },
+					{ href: '/personas/', label: 'Personas nominadas' },
+				].map((link) => (
+					<a
+						href={link.href}
+						class="inline-flex items-center gap-2 border-b border-gold pb-1 text-sm font-medium text-gold-soft transition-colors hover:border-cream hover:text-cream"
+					>
+						{link.label} <span aria-hidden="true">→</span>
+					</a>
+				))
+			}
+		</p>
+
+		<hr class="rule-gold mt-16" />
+		<h2 class="mt-10 font-display text-2xl font-semibold italic">Mientras tanto, las más nominadas</h2>
+		<ul class="mt-8 grid grid-cols-2 gap-x-5 gap-y-10 sm:grid-cols-3 sm:gap-x-7 lg:grid-cols-5">
+			{
+				films.slice(0, 5).map((film) => (
+					<li>
+						<PosterCard film={film} />
+					</li>
+				))
+			}
+		</ul>
+	</section>
+</Layout>

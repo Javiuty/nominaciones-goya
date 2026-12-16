@@ -1,0 +1,154 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Portrait from '../../components/Portrait.astro';
+import PosterCard from '../../components/PosterCard.astro';
+import { categorySlug, filmByTmdbId, formatDate, nominationsLabel, people, shortCategory, type Person } from '../../lib/goya';
+
+export function getStaticPaths() {
+	return people.map((person) => ({ params: { slug: person.slug }, props: { person } }));
+}
+
+interface Props {
+	person: Person;
+}
+
+const { person } = Astro.props;
+const info = person.tmdb;
+
+const departments: Record<string, string> = { Acting: 'Interpretación', Directing: 'Dirección', Writing: 'Guion' };
+const facts = info
+	? [
+			info.departamento && (departments[info.departamento] ?? info.departamento),
+			info.nacimiento && `Nació el ${formatDate(info.nacimiento)}`,
+			info.lugar_nacimiento,
+		].filter(Boolean)
+	: [];
+
+// Una tarjeta por película, con todas las categorías en las que opta por ella
+const byFilm = new Map<string, { film: Person['nominaciones'][number]['film']; categorias: string[]; ganador: boolean }>();
+for (const { film, categoria, ganador } of person.nominaciones) {
+	const entry = byFilm.get(film.slug) ?? { film, categorias: [], ganador: false };
+	entry.categorias.push(categoria);
+	entry.ganador ||= ganador;
+	byFilm.set(film.slug, entry);
+}
+---
+
+<Layout
+	title={person.nombre}
+	description={`${person.nombre}: ${nominationsLabel(person.nominaciones.length)} a los Premios Goya 2027.`}
+>
+	<article class="mx-auto max-w-7xl px-5 pt-10 sm:px-8 sm:pt-16">
+		<a href="/personas/" class="text-xs font-medium uppercase tracking-[0.18em] text-muted transition-colors hover:text-cream">
+			<span aria-hidden="true">←</span> Todas las personas
+		</a>
+
+		<div class="mt-10 grid gap-10 md:grid-cols-[minmax(0,18rem)_1fr] md:gap-16 lg:grid-cols-[minmax(0,22rem)_1fr] lg:gap-24">
+			<div class="mx-auto w-full max-w-[16rem] md:sticky md:top-24 md:max-w-none md:self-start">
+				<Portrait person={person} transition width={352} sizes="(min-width: 768px) 352px, 256px" priority />
+			</div>
+
+			<div class="min-w-0">
+				<p class="eyebrow">{nominationsLabel(person.nominaciones.length)}</p>
+				<h1 class="mt-4 font-display text-5xl font-black leading-[0.95] tracking-tight text-balance sm:text-7xl">
+					{person.nombre}
+				</h1>
+				{facts.length > 0 && (
+					<p class="mt-6 text-xs uppercase leading-relaxed tracking-[0.16em] text-muted">{facts.join(' · ')}</p>
+				)}
+
+				<h2 class="mt-12 font-display text-2xl font-semibold italic">Candidaturas</h2>
+				<ol class="mt-5 border-t border-line">
+					{
+						person.nominaciones.map(({ categoria, film, ganador }) => (
+							<li class:list={['flex items-baseline justify-between gap-4 border-b border-line py-4', ganador && 'bg-gold/10 px-3']}>
+								<span>
+									<a
+										href={`/categorias/${categorySlug(categoria)}/`}
+										class="block font-display text-xl leading-snug transition-colors hover:text-gold-soft"
+									>
+										{shortCategory(categoria)}
+									</a>
+									<span class="mt-0.5 block text-sm text-cream/70">
+										por{' '}
+										<a href={`/peliculas/${film.slug}/`} class="italic underline decoration-line underline-offset-4 transition-colors hover:text-gold-soft hover:decoration-gold">
+											{film.pelicula}
+										</a>
+									</span>
+								</span>
+								{ganador && <span class="text-[0.625rem] font-bold uppercase tracking-[0.2em] text-gold">★ Goya</span>}
+							</li>
+						))
+					}
+				</ol>
+
+				<ul class="mt-10 grid max-w-md grid-cols-2 gap-x-5 gap-y-8 sm:gap-x-7">
+					{
+						[...byFilm.values()].map(({ film, categorias, ganador }) => (
+							<li>
+								<PosterCard film={film} meta={categorias.map(shortCategory).join(' · ')} badge={ganador ? 'Goya' : ''} />
+							</li>
+						))
+					}
+				</ul>
+
+				{
+					info?.biografia && (
+						<>
+							<h2 class="mt-14 font-display text-2xl font-semibold italic">Biografía</h2>
+							<div class="mt-5 max-w-2xl space-y-4 text-base leading-relaxed text-cream/85">
+								{info.biografia
+									.split(/\n{2,}/)
+									.slice(0, 4)
+									.map((paragraph) => (
+										<p>{paragraph}</p>
+									))}
+								{info.biografia_origen && <p class="text-xs text-muted">{info.biografia_origen}.</p>}
+							</div>
+						</>
+					)
+				}
+
+				{
+					info && info.filmografia.length > 0 && (
+						<>
+							<h2 class="mt-14 font-display text-2xl font-semibold italic">Filmografía reciente</h2>
+							<ul class="mt-5 border-t border-line">
+								{info.filmografia.map((credit) => {
+									const film = filmByTmdbId.get(credit.tmdb_id);
+									return (
+										<li class="grid grid-cols-[3.5rem_1fr] items-baseline gap-x-3 border-b border-line py-3">
+											<span class="font-display text-sm italic tabular-nums text-gold/80">{credit.anio}</span>
+											<span>
+												{film ? (
+													<a href={`/peliculas/${film.slug}/`} class="font-display text-lg leading-snug text-cream underline decoration-gold/60 underline-offset-4 transition-colors hover:text-gold-soft">
+														{film.pelicula}
+													</a>
+												) : (
+													<span class="font-display text-lg leading-snug text-cream/90">{credit.titulo}</span>
+												)}
+												<span class="block text-sm text-muted">{credit.roles.join(', ')}</span>
+											</span>
+										</li>
+									);
+								})}
+							</ul>
+						</>
+					)
+				}
+
+				{
+					info && (
+						<a
+							href={info.url}
+							rel="noopener"
+							class="mt-10 inline-flex items-center gap-2 border-b border-gold pb-1 text-sm font-medium text-gold-soft transition-colors hover:border-cream hover:text-cream"
+						>
+							Ver la ficha en TMDB <span aria-hidden="true">↗</span>
+						</a>
+					)
+				}
+			</div>
+		</div>
+	</article>
+</Layout>

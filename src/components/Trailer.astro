@@ -1,0 +1,50 @@
+---
+import Backdrop from './Backdrop.astro';
+import type { Film } from '../lib/goya';
+
+interface Props {
+	film: Film;
+}
+
+const { film } = Astro.props;
+const trailer = film.tmdb?.trailer;
+---
+
+{
+	trailer && (
+		<div class="trailer relative isolate aspect-video overflow-hidden rounded-sm border border-line bg-stage">
+			<Backdrop slug={film.slug} fade="var(--color-stage)" class="inset-0 -z-10" />
+			<button
+				type="button"
+				class="group absolute inset-0 flex flex-col items-center justify-center gap-4"
+				data-youtube={trailer.youtube}
+				data-title={`Tráiler de ${film.pelicula}`}
+			>
+				<span class="grid size-16 place-items-center rounded-full border border-gold/70 bg-ink/60 text-gold-soft backdrop-blur-sm transition-all group-hover:scale-110 group-hover:bg-carpet group-hover:text-cream">
+					<svg viewBox="0 0 24 24" class="ml-1 size-6" fill="currentColor" aria-hidden="true">
+						<path d="M8 5v14l11-7z" />
+					</svg>
+				</span>
+				<span class="text-xs font-medium uppercase tracking-[0.2em] text-cream">
+					Ver el tráiler{trailer.idioma !== 'es' && ' (versión original)'}
+				</span>
+			</button>
+		</div>
+	)
+}
+
+<script>
+	// El reproductor de YouTube solo se carga cuando se pulsa el botón
+	for (const button of document.querySelectorAll<HTMLButtonElement>('.trailer button[data-youtube]')) {
+		button.addEventListener('click', () => {
+			const iframe = document.createElement('iframe');
+			iframe.src = `https://www.youtube-nocookie.com/embed/${button.dataset.youtube}?autoplay=1&rel=0`;
+			iframe.title = button.dataset.title ?? 'Tráiler';
+			iframe.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+			iframe.allowFullscreen = true;
+			iframe.className = 'absolute inset-0 size-full';
+			button.replaceWith(iframe);
+			iframe.focus();
+		});
+	}
+</script>

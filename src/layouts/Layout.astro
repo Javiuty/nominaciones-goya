@@ -1,0 +1,108 @@
+---
+import { Font } from 'astro:assets';
+import '../styles/global.css';
+import Search from '../components/Search.astro';
+import { edition } from '../lib/goya';
+
+interface Props {
+	title?: string;
+	description?: string;
+	/** Imagen de vista previa al compartir (ruta dentro de public/, 1200×630). */
+	image?: string;
+}
+
+const {
+	title,
+	description = `Todas las nominaciones a los ${edition.nombre}: ${edition.totalNominaciones} candidaturas, ${edition.totalCategorias} categorías y ${edition.totalTitulos} títulos.`,
+	image = '/og.jpg',
+} = Astro.props;
+// Las redes exigen URL absolutas: se construyen con `site` (SITE_URL en .env)
+const origin = Astro.site ?? Astro.url;
+const canonical = new URL(Astro.url.pathname, origin).href;
+const imageUrl = new URL(image, origin).href;
+const pageTitle = title ? `${title} · ${edition.nombre}` : `Nominaciones ${edition.nombre}`;
+---
+
+<!doctype html>
+<html lang="es">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<link rel="icon" href="/favicon.ico" sizes="48x48" />
+		<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+		<meta name="generator" content={Astro.generator} />
+		<meta name="description" content={description} />
+		<link rel="canonical" href={canonical} />
+		<meta property="og:type" content="website" />
+		<meta property="og:site_name" content={`Nominaciones ${edition.nombre}`} />
+		<meta property="og:locale" content="es_ES" />
+		<meta property="og:title" content={pageTitle} />
+		<meta property="og:description" content={description} />
+		<meta property="og:url" content={canonical} />
+		<meta property="og:image" content={imageUrl} />
+		<meta property="og:image:width" content="1200" />
+		<meta property="og:image:height" content="630" />
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="theme-color" content="#0b0908" />
+		<title>{pageTitle}</title>
+		<Font cssVariable="--font-playfair" preload />
+		<Font cssVariable="--font-inter" />
+	</head>
+	<body class="min-h-screen bg-ink text-cream">
+		<a
+			href="#contenido"
+			class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:bg-gold focus:px-4 focus:py-2 focus:text-ink"
+		>
+			Saltar al contenido
+		</a>
+
+		<header class="sticky top-0 z-40 border-b border-line/70 bg-ink/80 backdrop-blur-md">
+			<div class="mx-auto flex h-14 max-w-7xl items-center justify-between px-5 sm:px-8">
+				<a href="/" class="group flex items-baseline gap-2">
+					<span class="font-display text-xl font-bold italic tracking-tight text-cream">Goya</span>
+					<span class="hidden text-xs font-semibold tracking-[0.3em] text-gold transition-colors group-hover:text-gold-soft sm:inline">
+						2027
+					</span>
+				</a>
+				<div class="flex items-center gap-3 sm:gap-6">
+					<nav aria-label="Principal" class="flex gap-3 text-[0.625rem] font-medium uppercase tracking-[0.06em] text-muted sm:gap-6 sm:text-xs sm:tracking-[0.18em]">
+						<a href="/peliculas/" class="transition-colors hover:text-cream">Películas</a>
+						<a href="/#categorias" class="hidden transition-colors hover:text-cream sm:inline">Categorías</a>
+						<a href="/personas/" class="transition-colors hover:text-cream">Personas</a>
+						<a href="/quiniela/" class="font-semibold text-gold transition-colors hover:text-gold-soft">Quiniela</a>
+					</nav>
+					<Search />
+				</div>
+			</div>
+		</header>
+
+		<main id="contenido">
+			<slot />
+		</main>
+
+		<footer class="mt-24 border-t border-line">
+			<div
+				class="mx-auto flex max-w-7xl flex-col gap-2 px-5 py-10 text-xs text-muted sm:flex-row sm:items-center sm:justify-between sm:px-8"
+			>
+				<p>
+					<span class="font-display text-sm italic text-cream">{edition.nombre}</span>
+					{
+						edition.gala && (
+							<>
+								<span class="mx-2 text-line">/</span>
+								Gala: <time datetime={edition.gala.iso}>{edition.gala.fecha}</time>
+							</>
+						)
+					}
+				</p>
+				<p class="sm:max-w-md sm:text-right">
+					<a href="/quiniela/bases/" class="underline hover:text-cream">Bases y privacidad de la quiniela</a>.
+					Nominaciones: {edition.fuente}. Imágenes y fichas: este sitio usa la API de{' '}
+					<a href="https://www.themoviedb.org/" rel="noopener" class="underline hover:text-cream">TMDB</a>, pero no está
+					avalado ni certificado por TMDB. Disponibilidad en plataformas: JustWatch.
+				</p>
+			</div>
+		</footer>
+	</body>
+</html>

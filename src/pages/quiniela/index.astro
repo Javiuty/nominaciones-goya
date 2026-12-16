@@ -1,0 +1,690 @@
+---
+import Layout from "../../layouts/Layout.astro";
+import Portrait from "../../components/Portrait.astro";
+import Poster from "../../components/Poster.astro";
+import { edition, quiniela, shortCategory } from "../../lib/goya";
+
+const total = quiniela.categorias.length;
+const { min, max, pregunta } = quiniela.desempate;
+
+// Claves públicas de Supabase (ver .env.example). Sin ellas el formulario avisa de que no puede enviar.
+const endpoint = import.meta.env.PUBLIC_SUPABASE_URL
+  ? `${String(import.meta.env.PUBLIC_SUPABASE_URL).replace(/\/+$/, "")}/rest/v1/quiniela`
+  : "";
+const apiKey = import.meta.env.PUBLIC_SUPABASE_KEY ?? "";
+
+// Datos que necesita el navegador para mostrar el resumen y, tras la gala, los aciertos
+const clientData = {
+  maxPremios: quiniela.maxPremios,
+  categorias: quiniela.categorias.map((category) => ({
+    slug: category.slug,
+    nombre: shortCategory(category.nombre),
+    ganador: category.entradas.find((entry) => entry.ganador)?.id ?? null,
+    opciones: Object.fromEntries(
+      category.entradas.map((entry) => [
+        entry.id,
+        entry.nominado
+          ? `${entry.nominado} (${entry.film.pelicula})`
+          : entry.film.pelicula,
+      ]),
+    ),
+  })),
+};
+
+const inputClass =
+  "mt-2 w-full rounded-sm border border-line bg-stage px-4 py-3 text-base text-cream placeholder:text-muted/70 focus:border-gold focus:outline-none focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold aria-[invalid=true]:border-carpet-bright";
+---
+
+<Layout
+  title="Quiniela"
+  image="/og-quiniela.jpg"
+  description={`Acierta los ganadores de los ${edition.nombre} y llévate ${quiniela.premio}. Participa gratis hasta el ${quiniela.cierre}.`}
+>
+  <section class="quiniela-hero relative isolate overflow-hidden border-b border-line">
+    <div class="mx-auto max-w-4xl px-5 pb-14 pt-14 sm:px-8 sm:pb-20 sm:pt-24">
+      <p class="eyebrow">Quiniela · {edition.nombre}</p>
+      <h1 class="mt-5 font-display text-[clamp(2.75rem,8vw,6rem)] font-black leading-[0.94] tracking-tight text-balance">
+        ¿Quién se lleva <em class="font-bold text-carpet-bright">el Goya</em>?
+      </h1>
+      <p class="mt-7 max-w-2xl text-lg leading-relaxed text-cream/80">
+        Elige a tus ganadores en {total} categorías. Quien más acierte se lleva{" "}
+        <strong class="font-semibold text-gold-soft">{quiniela.premio}</strong>{" "}
+        (sala con sofás, para dos personas). Es gratis y se rellena en un par de
+        minutos.
+      </p>
+      <ul class="mt-8 flex flex-wrap gap-x-8 gap-y-2 text-sm text-cream/75">
+        <li>
+          <span class="text-gold">①</span> Marca un favorito por categoría
+        </li>
+        <li>
+          <span class="text-gold">②</span> Deja tu nombre y tu email
+        </li>
+        <li>
+          <span class="text-gold">③</span> Envíala antes del{" "}
+          <time datetime={quiniela.cierreISO}>{quiniela.cierre}</time>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <div class="mx-auto max-w-4xl px-5 sm:px-8">
+    <!-- Estado: plazo cerrado (lo activa el guion) -->
+    <section
+      id="q-closed"
+      hidden
+      class="mt-14 rounded-sm border border-line bg-stage p-8 sm:p-10"
+    >
+      <p class="eyebrow">Plazo cerrado</p>
+      <h2 class="mt-3 font-display text-4xl font-bold">
+        La quiniela ya no admite participaciones
+      </h2>
+      <p class="mt-4 max-w-xl text-base leading-relaxed text-cream/80">
+        El plazo terminó el {quiniela.cierre}. Puedes seguir consultando las{" "}
+        <a
+          href="/#categorias"
+          class="underline underline-offset-4 hover:text-gold-soft"
+        >
+          categorías
+        </a>{" "}
+        y el palmarés.
+      </p>
+    </section>
+
+    <!-- Estado: quiniela enviada (lo rellena el guion) -->
+    <section id="q-done" hidden tabindex="-1" class="mt-14 focus:outline-none">
+      <div class="rounded-sm border border-gold/50 bg-gold/10 p-8 sm:p-10">
+        <p class="eyebrow">Participación registrada</p>
+        <h2 class="mt-3 font-display text-4xl font-bold sm:text-5xl">
+          ¡Quiniela enviada<span id="q-done-name"></span>!
+        </h2>
+        <p
+          id="q-done-text"
+          class="mt-4 max-w-xl text-base leading-relaxed text-cream/85"
+        >
+          Ya estás dentro. Tras la gala publicaremos el palmarés y avisaremos
+          por email a quien gane. Vuelve a esta página para ver cuántas has
+          acertado.
+        </p>
+        <p
+          id="q-score"
+          hidden
+          class="mt-6 font-display text-3xl font-bold text-gold-soft"
+        ></p>
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a
+            id="q-share-whatsapp"
+            target="_blank"
+            rel="noopener"
+            class="rounded-full bg-gold px-5 py-2.5 text-sm font-semibold text-ink transition-colors hover:bg-gold-soft"
+          >
+            Retar por WhatsApp
+          </a>
+          <a
+            id="q-share-linkedin"
+            target="_blank"
+            rel="noopener"
+            class="rounded-full border border-gold/60 px-5 py-2.5 text-sm font-semibold text-gold-soft transition-colors hover:border-cream hover:text-cream"
+          >
+            Compartir en LinkedIn
+          </a>
+        </div>
+      </div>
+      <h3 class="mt-12 font-display text-2xl font-semibold italic">
+        Tus pronósticos
+      </h3>
+      <dl id="q-summary" class="mt-5 border-t border-line"></dl>
+    </section>
+
+    <form
+      id="q-form"
+      novalidate
+      class="pb-28"
+      data-endpoint={endpoint}
+      data-key={apiKey}
+      data-cierre={quiniela.cierreISO}
+      data-total={total}
+    >
+      <div
+        id="q-errors"
+        role="alert"
+        tabindex="-1"
+        hidden
+        class="mt-10 rounded-sm border border-carpet-bright/70 bg-carpet/15 p-5 text-sm text-cream focus:outline-none"
+      ></div>
+
+      {quiniela.categorias.map((category, index) => (
+        <fieldset
+          class="mt-14 scroll-mt-24"
+          data-category={category.slug}
+          id={`q-${category.slug}`}
+        >
+          <legend class="w-full border-b border-line pb-3">
+            <span class="font-display text-sm italic text-gold/80">
+              {String(index + 1).padStart(2, "0")} /{" "}
+              {String(total).padStart(2, "0")}
+            </span>
+            <span class="mt-1 block font-display text-3xl font-bold leading-tight sm:text-4xl">
+              {category.nombre}
+            </span>
+          </legend>
+          <div class="mt-5 grid gap-3 sm:grid-cols-2">
+            {category.entradas.map((entry) => {
+              const person =
+                entry.personas.length === 1 ? entry.personas[0] : undefined;
+              return (
+                <label class="option group relative flex cursor-pointer items-center gap-4 rounded-sm border border-line bg-ink p-3 pr-12 transition-colors hover:border-gold/50 has-[:checked]:border-gold has-[:checked]:bg-gold/10 has-[:focus-visible]:outline-2 has-[:focus-visible]:outline-offset-2 has-[:focus-visible]:outline-gold">
+                  <input
+                    type="radio"
+                    name={category.slug}
+                    value={entry.id}
+                    class="peer sr-only"
+                  />
+                  <span class="block w-14 shrink-0" aria-hidden="true">
+                    {person ? (
+                      <Portrait person={person} width={56} sizes="56px" />
+                    ) : (
+                      <Poster film={entry.film} width={56} sizes="56px" />
+                    )}
+                  </span>
+                  <span class="min-w-0">
+                    <span class="block font-display text-lg font-semibold leading-snug">
+                      {entry.nominado ?? entry.film.pelicula}
+                    </span>
+                    {entry.nominado && (
+                      <span class="block text-sm italic text-muted">
+                        {entry.film.pelicula}
+                      </span>
+                    )}
+                  </span>
+                  <span
+                    class="absolute right-4 top-1/2 grid size-6 -translate-y-1/2 place-items-center rounded-full border border-line text-transparent transition-colors peer-checked:border-gold peer-checked:bg-gold peer-checked:text-ink"
+                    aria-hidden="true"
+                  >
+                    <svg
+                      viewBox="0 0 24 24"
+                      class="size-3.5"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="3.5"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <path d="m5 12.5 4.5 4.5L19 7.5" />
+                    </svg>
+                  </span>
+                </label>
+              );
+            })}
+          </div>
+        </fieldset>
+      ))}
+
+      <div class="mt-16 border-t border-gold/30 pt-10">
+        <h2 class="font-display text-3xl font-bold sm:text-4xl">
+          Desempate y tus datos
+        </h2>
+
+        <div class="mt-8" id="q-desempate-field">
+          <label for="q-desempate" class="block font-medium text-cream">
+            {pregunta}
+          </label>
+          <p id="q-desempate-help" class="mt-1 text-sm text-muted">
+            Solo cuenta si hay empate a aciertos: gana quien más se acerque. Un
+            número del {min} al {max}.
+          </p>
+          <input
+            id="q-desempate"
+            name="desempate"
+            type="number"
+            inputmode="numeric"
+            min={min}
+            max={max}
+            step="1"
+            aria-describedby="q-desempate-help"
+            class:list={[inputClass, "max-w-[8rem] tabular-nums"]}
+          />
+        </div>
+
+        <div class="mt-8 grid gap-6 sm:grid-cols-2">
+          <div>
+            <label for="q-nombre" class="block font-medium text-cream">
+              Nombre
+            </label>
+            <input
+              id="q-nombre"
+              name="nombre"
+              type="text"
+              autocomplete="given-name"
+              maxlength="80"
+              class={inputClass}
+            />
+          </div>
+          <div>
+            <label for="q-email" class="block font-medium text-cream">
+              Email
+            </label>
+            <input
+              id="q-email"
+              name="email"
+              type="email"
+              autocomplete="email"
+              maxlength="160"
+              aria-describedby="q-email-help"
+              class={inputClass}
+            />
+            <p id="q-email-help" class="mt-1.5 text-sm text-muted">
+              Solo para avisarte si ganas. Una participación por email.
+            </p>
+          </div>
+        </div>
+
+        <!-- Trampa para bots: las personas no ven ni rellenan este campo -->
+        <div class="absolute -left-[9999px]" aria-hidden="true">
+          <label>
+            No rellenes este campo{" "}
+            <input type="text" name="web" tabindex="-1" autocomplete="off" />
+          </label>
+        </div>
+
+        <label class="mt-8 flex cursor-pointer items-start gap-3 text-sm leading-relaxed text-cream/85">
+          <input
+            id="q-bases"
+            name="bases"
+            type="checkbox"
+            class="mt-1 size-4 shrink-0 accent-[var(--color-gold)]"
+          />
+          <span>
+            Soy mayor de edad y acepto las{' '}
+            <a
+              href="/quiniela/bases/"
+              target="_blank"
+              class="underline underline-offset-4 hover:text-gold-soft"
+            >
+              bases de la quiniela y la información de privacidad
+            </a>
+            .
+          </span>
+        </label>
+      </div>
+
+      <!-- Barra de envío siempre visible -->
+      <div class="fixed inset-x-0 bottom-0 z-30 border-t border-line bg-ink/95 backdrop-blur-md">
+        <div class="mx-auto flex max-w-4xl items-center justify-between gap-4 px-5 py-3 sm:px-8">
+          <p class="text-sm text-cream/80">
+            <span
+              id="q-progress"
+              class="font-display text-2xl font-bold tabular-nums text-gold-soft"
+            >
+              0
+            </span>
+            <span> de {total} categorías</span>
+          </p>
+          <button
+            type="submit"
+            id="q-submit"
+            class="rounded-full bg-carpet px-6 py-3 text-sm font-semibold text-cream transition-colors hover:bg-carpet-bright disabled:cursor-wait disabled:opacity-60"
+          >
+            Enviar mi quiniela
+          </button>
+        </div>
+      </div>
+    </form>
+  </div>
+
+  <script
+    type="application/json"
+    id="q-data"
+    set:html={JSON.stringify(clientData)}
+  />
+</Layout>
+
+<script>
+  interface ClientData {
+    maxPremios: number | null;
+    categorias: {
+      slug: string;
+      nombre: string;
+      ganador: string | null;
+      opciones: Record<string, string>;
+    }[];
+  }
+  interface Entry {
+    nombre: string;
+    pronosticos: Record<string, string>;
+    desempate: number;
+  }
+
+  const DRAFT_KEY = "goya2027:quiniela:borrador";
+  const SENT_KEY = "goya2027:quiniela:enviada";
+
+  const form = document.querySelector<HTMLFormElement>("#q-form")!;
+  const data: ClientData = JSON.parse(
+    document.querySelector("#q-data")!.textContent!,
+  );
+  const errors = document.querySelector<HTMLElement>("#q-errors")!;
+  const progress = document.querySelector<HTMLElement>("#q-progress")!;
+  const submit = document.querySelector<HTMLButtonElement>("#q-submit")!;
+  const field = <T extends HTMLElement = HTMLInputElement>(selector: string) =>
+    form.querySelector<T>(selector)!;
+
+  const store = {
+    get<T>(key: string): T | null {
+      try {
+        return JSON.parse(localStorage.getItem(key) ?? "null");
+      } catch {
+        return null;
+      }
+    },
+    set(key: string, value: unknown) {
+      try {
+        localStorage.setItem(key, JSON.stringify(value));
+      } catch {
+        // Sin almacenamiento (modo privado): la quiniela se envía igual, pero no se recordará
+      }
+    },
+  };
+
+  function picks(): Record<string, string> {
+    const out: Record<string, string> = {};
+    for (const { slug } of data.categorias) {
+      const checked = form.querySelector<HTMLInputElement>(
+        `input[name="${slug}"]:checked`,
+      );
+      if (checked) out[slug] = checked.value;
+    }
+    return out;
+  }
+
+  function updateProgress() {
+    progress.textContent = String(Object.keys(picks()).length);
+  }
+
+  /* ----- Estado «enviada»: resumen, aciertos y enlaces para compartir ----- */
+
+  function showDone(entry: Entry, focus = false) {
+    form.hidden = true;
+    const done = document.querySelector<HTMLElement>("#q-done")!;
+    done.hidden = false;
+    document.querySelector("#q-done-name")!.textContent = entry.nombre
+      ? `, ${entry.nombre.split(/\s+/)[0]}`
+      : "";
+
+    const summary = document.querySelector<HTMLElement>("#q-summary")!;
+    summary.replaceChildren();
+    let hits = 0;
+    let decided = 0;
+    for (const category of data.categorias) {
+      const choice = entry.pronosticos[category.slug];
+      const row = document.createElement("div");
+      row.className =
+        "grid gap-x-4 border-b border-line py-3 sm:grid-cols-[14rem_1fr]";
+      const dt = document.createElement("dt");
+      dt.className = "text-xs uppercase tracking-[0.16em] text-muted sm:pt-1";
+      dt.textContent = category.nombre;
+      const dd = document.createElement("dd");
+      dd.className = "font-display text-lg leading-snug";
+      dd.textContent = category.opciones[choice] ?? "—";
+      if (category.ganador) {
+        decided++;
+        const hit = category.ganador === choice;
+        if (hit) hits++;
+        const mark = document.createElement("span");
+        mark.className = hit
+          ? "ml-2 font-sans text-xs font-bold uppercase tracking-[0.16em] text-gold"
+          : "ml-2 font-sans text-xs uppercase tracking-[0.16em] text-muted";
+        mark.textContent = hit
+          ? "★ Acierto"
+          : `Ganó: ${category.opciones[category.ganador]}`;
+        dd.append(mark);
+      }
+      row.append(dt, dd);
+      summary.append(row);
+    }
+
+    if (decided > 0) {
+      const score = document.querySelector<HTMLElement>("#q-score")!;
+      score.hidden = false;
+      score.textContent = `Llevas ${hits} ${hits === 1 ? "acierto" : "aciertos"} de ${decided} ${decided === 1 ? "premio entregado" : "premios entregados"}`;
+      document.querySelector("#q-done-text")!.textContent =
+        "Estos son tus aciertos con los premios ya entregados. Avisaremos por email a quien gane la quiniela.";
+    }
+
+    const url = `${location.origin}/quiniela/`;
+    const text = `He hecho mi quiniela de los Goya 2027. ¿Aciertas más que yo? ${url}`;
+    document.querySelector<HTMLAnchorElement>("#q-share-whatsapp")!.href =
+      `https://wa.me/?text=${encodeURIComponent(text)}`;
+    document.querySelector<HTMLAnchorElement>("#q-share-linkedin")!.href =
+      `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(url)}`;
+
+    if (focus) {
+      done.focus();
+      done.scrollIntoView({ block: "start" });
+    }
+  }
+
+  /* ----- Validación y envío ----- */
+
+  function showErrors(
+    messages: { text: string; target?: string }[],
+    heading?: string,
+  ) {
+    errors.replaceChildren();
+    const title = document.createElement("p");
+    title.className = "font-semibold";
+    title.textContent =
+      heading ??
+      (messages.length === 1
+        ? "Falta una cosa:"
+        : `Faltan ${messages.length} cosas:`);
+    const list = document.createElement("ul");
+    list.className = "mt-2 list-disc space-y-1 pl-5";
+    for (const message of messages) {
+      const li = document.createElement("li");
+      if (message.target) {
+        const link = document.createElement("a");
+        link.href = message.target;
+        link.className = "underline underline-offset-4";
+        link.textContent = message.text;
+        li.append(link);
+      } else li.textContent = message.text;
+      list.append(li);
+    }
+    errors.append(title, list);
+    errors.hidden = false;
+    errors.focus();
+    errors.scrollIntoView({ block: "center" });
+  }
+
+  function validate() {
+    const messages: { text: string; target?: string }[] = [];
+    const chosen = picks();
+    for (const category of data.categorias) {
+      if (!chosen[category.slug])
+        messages.push({
+          text: `Elige ganador en «${category.nombre}»`,
+          target: `#q-${category.slug}`,
+        });
+    }
+    const tie = field("#q-desempate");
+    const tieValue = Number(tie.value);
+    const tieOk =
+      tie.value !== "" &&
+      Number.isInteger(tieValue) &&
+      tieValue >= Number(tie.min) &&
+      tieValue <= Number(tie.max);
+    tie.setAttribute("aria-invalid", String(!tieOk));
+    if (!tieOk)
+      messages.push({
+        text: `Responde a la pregunta de desempate con un número del ${tie.min} al ${tie.max}`,
+        target: "#q-desempate",
+      });
+
+    const name = field("#q-nombre");
+    const nameOk = name.value.trim().length >= 2;
+    name.setAttribute("aria-invalid", String(!nameOk));
+    if (!nameOk)
+      messages.push({ text: "Escribe tu nombre", target: "#q-nombre" });
+
+    const email = field("#q-email");
+    const emailOk = /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email.value.trim());
+    email.setAttribute("aria-invalid", String(!emailOk));
+    if (!emailOk)
+      messages.push({ text: "Escribe un email válido", target: "#q-email" });
+
+    if (!field("#q-bases").checked)
+      messages.push({
+        text: "Acepta las bases para participar",
+        target: "#q-bases",
+      });
+
+    return {
+      messages,
+      chosen,
+      tieValue,
+      nombre: name.value.trim(),
+      email: email.value.trim().toLowerCase(),
+    };
+  }
+
+  form.addEventListener("submit", async (event) => {
+    event.preventDefault();
+    errors.hidden = true;
+    const { messages, chosen, tieValue, nombre, email } = validate();
+    if (messages.length) return showErrors(messages);
+    const failed = "No se ha podido enviar:";
+    if (field('input[name="web"]').value) return; // bot
+
+    if (Date.now() >= Date.parse(form.dataset.cierre!))
+      return showErrors(
+        [{ text: "El plazo de la quiniela ya ha terminado." }],
+        failed,
+      );
+    const { endpoint, key = "" } = form.dataset;
+    if (!endpoint || !key)
+      return showErrors(
+        [
+          {
+            text: "El envío de la quiniela todavía no está configurado. Vuelve a intentarlo más tarde.",
+          },
+        ],
+        failed,
+      );
+
+    submit.disabled = true;
+    submit.textContent = "Enviando…";
+    try {
+      const response = await fetch(endpoint, {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          apikey: key,
+          // Las claves antiguas (JWT) van también como Bearer; las nuevas «publishable», no
+          ...(key.startsWith("eyJ") && { Authorization: `Bearer ${key}` }),
+          Prefer: "return=minimal",
+        },
+        body: JSON.stringify({
+          nombre,
+          email,
+          pronosticos: chosen,
+          desempate: tieValue,
+          acepta_bases: true,
+        }),
+      });
+      if (response.status === 409) {
+        return showErrors(
+          [
+            {
+              text: "Ya hay una quiniela registrada con ese email. Solo se admite una participación por persona.",
+              target: "#q-email",
+            },
+          ],
+          failed,
+        );
+      }
+      if (response.status === 401 || response.status === 403) {
+        return showErrors(
+          [
+            {
+              text: "No se ha podido registrar: el plazo ha terminado o el servicio no acepta envíos ahora mismo.",
+            },
+          ],
+          failed,
+        );
+      }
+      if (!response.ok) throw new Error(String(response.status));
+
+      const entry: Entry = { nombre, pronosticos: chosen, desempate: tieValue };
+      store.set(SENT_KEY, entry);
+      try {
+        localStorage.removeItem(DRAFT_KEY);
+      } catch {}
+      showDone(entry, true);
+    } catch {
+      showErrors(
+        [
+          {
+            text: "No se ha podido enviar la quiniela. Comprueba tu conexión e inténtalo de nuevo; tus respuestas siguen aquí.",
+          },
+        ],
+        failed,
+      );
+    } finally {
+      submit.disabled = false;
+      submit.textContent = "Enviar mi quiniela";
+    }
+  });
+
+  /* ----- Borrador: lo marcado se conserva si se cierra la pestaña ----- */
+
+  form.addEventListener("change", () => {
+    updateProgress();
+    store.set(DRAFT_KEY, {
+      pronosticos: picks(),
+      desempate: field("#q-desempate").value,
+      nombre: field("#q-nombre").value,
+    });
+  });
+
+  const sent = store.get<Entry>(SENT_KEY);
+  if (sent) {
+    showDone(sent);
+  } else if (Date.now() >= Date.parse(form.dataset.cierre!)) {
+    form.hidden = true;
+    document.querySelector<HTMLElement>("#q-closed")!.hidden = false;
+  } else {
+    const draft = store.get<{
+      pronosticos?: Record<string, string>;
+      desempate?: string;
+      nombre?: string;
+    }>(DRAFT_KEY);
+    for (const [slug, value] of Object.entries(draft?.pronosticos ?? {})) {
+      const input = [
+        ...form.querySelectorAll<HTMLInputElement>(`input[name="${slug}"]`),
+      ].find((option) => option.value === value);
+      if (input) input.checked = true;
+    }
+    if (draft?.desempate) field("#q-desempate").value = draft.desempate;
+    if (draft?.nombre) field("#q-nombre").value = draft.nombre;
+    updateProgress();
+  }
+</script>
+
+<style>
+  .quiniela-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background:
+      radial-gradient(
+        70% 90% at 85% 0%,
+        rgb(179 18 43 / 0.38) 0%,
+        transparent 70%
+      ),
+      radial-gradient(
+        50% 70% at 10% 100%,
+        rgb(216 179 106 / 0.1) 0%,
+        transparent 70%
+      );
+  }
+</style>

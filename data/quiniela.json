@@ -1,0 +1,26 @@
+{
+	"premio": "dos entradas de cine premium",
+	"premio_detalle": "dos entradas para una sesión en una sala de cine premium con sofás, para dos personas",
+	"cierre": "2027-02-05T23:59:00+01:00",
+	"categorias": [
+		"Mejor película",
+		"Mejor dirección",
+		"Mejor dirección novel",
+		"Mejor actriz protagonista",
+		"Mejor actor protagonista",
+		"Mejor actriz de reparto",
+		"Mejor actor de reparto",
+		"Mejor guion original",
+		"Mejor guion adaptado",
+		"Mejor película de animación"
+	],
+	"desempate": {
+		"pregunta": "¿Cuántos Goyas ganará la película más premiada de la noche?",
+		"min": 1,
+		"max": 20
+	},
+	"organizador": {
+		"nombre": "Javier Escuadra",
+		"email": "javiiescuadra@gmail.com"
+	}
+}

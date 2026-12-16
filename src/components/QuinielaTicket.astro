@@ -1,0 +1,273 @@
+---
+import { Image } from 'astro:assets';
+import premio from '../assets/quiniela/premio-entradas-premium.jpeg';
+import { quiniela } from '../lib/goya';
+
+interface Props {
+	class?: string;
+}
+
+const { class: className } = Astro.props;
+const deadline = new Intl.DateTimeFormat('es-ES', { day: 'numeric', month: 'long', timeZone: 'Europe/Madrid' }).format(
+	new Date(quiniela.cierreISO),
+);
+---
+
+<!-- Aviso del concurso con forma de entrada de cine: resguardo con la foto + cuerpo con el texto,
+     separados por una línea de corte con sus dos muescas. -->
+<a href="/quiniela/" class:list={['ticket', className]}>
+	<span class="ticket__float">
+		<span class="ticket__stub">
+			<Image
+				src={premio}
+				alt=""
+				widths={[160, 320, 480, 640]}
+				sizes="(min-width: 1024px) 320px, 112px"
+				quality={75}
+				loading="eager"
+				fetchpriority="high"
+				class="ticket__image"
+			/>
+		</span>
+		<span class="ticket__body">
+			<span class="ticket__eyebrow">Concurso · Quiniela</span>
+			<span class="ticket__title">Gana <em>{quiniela.premio}</em></span>
+			<span class="ticket__meta">Acierta los Goya · Hasta el {deadline}</span>
+			<span class="ticket__cta">Participar <span class="ticket__arrow" aria-hidden="true">→</span></span>
+		</span>
+	</span>
+</a>
+
+<style>
+	.ticket {
+		--notch: 11px;
+		--paper: #17110f;
+		display: block;
+		width: 100%;
+		max-width: 26rem;
+		/* Entrada en escena al cargar */
+		animation: ticket-in 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+	}
+
+	/* La sombra y el halo van aquí porque las muescas se recortan con máscaras */
+	.ticket__float {
+		display: flex;
+		filter: drop-shadow(0 0 0.6px var(--color-gold)) drop-shadow(0 14px 22px rgb(0 0 0 / 0.65));
+		animation:
+			ticket-float 5s ease-in-out 0.9s infinite,
+			ticket-glow 3.2s ease-in-out 0.9s infinite;
+		transition: transform 0.35s ease-out;
+	}
+
+	.ticket__stub,
+	.ticket__body {
+		position: relative;
+		display: block;
+		background: var(--paper);
+		mask-composite: intersect;
+	}
+
+	/* Móvil: entrada apaisada, con el corte en vertical */
+	.ticket__stub {
+		flex: 0 0 7rem;
+		overflow: hidden;
+		border-radius: 6px 0 0 6px;
+		mask-image:
+			radial-gradient(circle var(--notch) at 100% 0, transparent 97%, #000),
+			radial-gradient(circle var(--notch) at 100% 100%, transparent 97%, #000);
+	}
+
+	.ticket__body {
+		flex: 1;
+		min-width: 0;
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+		gap: 0.3rem;
+		padding: 0.9rem 1rem 0.9rem 1.15rem;
+		border-radius: 0 6px 6px 0;
+		border-left: 2px dashed color-mix(in srgb, var(--color-gold) 55%, transparent);
+		background: linear-gradient(135deg, #221816, var(--paper) 60%);
+		mask-image:
+			radial-gradient(circle var(--notch) at 0 0, transparent 97%, #000),
+			radial-gradient(circle var(--notch) at 0 100%, transparent 97%, #000);
+	}
+
+	.ticket__image {
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+		object-position: 68% center;
+		transition: transform 0.7s ease-out;
+	}
+
+	/* Destello que cruza la foto cada pocos segundos */
+	.ticket__stub::after {
+		content: '';
+		position: absolute;
+		inset: -20% auto -20% 0;
+		width: 45%;
+		background: linear-gradient(100deg, transparent, rgb(255 236 190 / 0.38), transparent);
+		transform: translateX(-160%) skewX(-12deg);
+		animation: ticket-shine 4.5s ease-in-out 1.4s infinite;
+		pointer-events: none;
+	}
+
+	.ticket__eyebrow {
+		font-size: 0.625rem;
+		font-weight: 600;
+		letter-spacing: 0.26em;
+		text-transform: uppercase;
+		color: var(--color-gold);
+	}
+
+	.ticket__title {
+		font-family: var(--font-display);
+		font-size: 1.2rem;
+		font-weight: 700;
+		line-height: 1.12;
+		color: var(--color-cream);
+		text-wrap: balance;
+	}
+
+	.ticket__title em {
+		color: var(--color-carpet-bright);
+	}
+
+	.ticket__meta {
+		font-size: 0.75rem;
+		color: color-mix(in srgb, var(--color-cream) 72%, transparent);
+	}
+
+	.ticket__cta {
+		margin-top: 0.2rem;
+		font-size: 0.8125rem;
+		font-weight: 600;
+		color: var(--color-gold-soft);
+	}
+
+	.ticket__arrow {
+		display: inline-block;
+		animation: ticket-arrow 1.4s ease-in-out infinite;
+	}
+
+	/* Al pasar el ratón o enfocar: se endereza, crece un poco y se detiene el vaivén */
+	.ticket:hover .ticket__float,
+	.ticket:focus-visible .ticket__float {
+		animation-play-state: paused;
+		transform: rotate(0deg) scale(1.04);
+	}
+
+	.ticket:hover .ticket__image {
+		transform: scale(1.06);
+	}
+
+	/* Escritorio: entrada vertical, más pequeña y ligeramente girada */
+	@media (min-width: 1024px) {
+		.ticket {
+			max-width: 20rem;
+		}
+
+		.ticket__float {
+			flex-direction: column;
+			rotate: 2.5deg;
+		}
+
+		.ticket__stub {
+			flex: none;
+			aspect-ratio: 16 / 10;
+			border-radius: 8px 8px 0 0;
+			mask-image:
+				radial-gradient(circle var(--notch) at 0 100%, transparent 97%, #000),
+				radial-gradient(circle var(--notch) at 100% 100%, transparent 97%, #000);
+		}
+
+		.ticket__body {
+			gap: 0.45rem;
+			padding: 1.25rem 1.5rem 1.4rem;
+			border-left: 0;
+			border-top: 2px dashed color-mix(in srgb, var(--color-gold) 55%, transparent);
+			border-radius: 0 0 8px 8px;
+			mask-image:
+				radial-gradient(circle var(--notch) at 0 0, transparent 97%, #000),
+				radial-gradient(circle var(--notch) at 100% 0, transparent 97%, #000);
+		}
+
+		.ticket__image {
+			object-position: center top;
+		}
+
+		.ticket__title {
+			font-size: 1.6rem;
+		}
+
+		.ticket__meta {
+			font-size: 0.8125rem;
+		}
+
+		.ticket__cta {
+			align-self: flex-start;
+			margin-top: 0.5rem;
+			padding: 0.55rem 1.15rem;
+			border-radius: 999px;
+			background: var(--color-carpet);
+			color: var(--color-cream);
+			transition: background-color 0.2s;
+		}
+
+		.ticket:hover .ticket__cta {
+			background: var(--color-carpet-bright);
+		}
+	}
+
+	@keyframes ticket-in {
+		from {
+			opacity: 0;
+			transform: translateY(18px) scale(0.96);
+		}
+	}
+
+	@keyframes ticket-float {
+		50% {
+			transform: translateY(-7px);
+		}
+	}
+
+	@keyframes ticket-glow {
+		50% {
+			filter: drop-shadow(0 0 0.6px var(--color-gold-soft)) drop-shadow(0 0 14px rgb(224 51 75 / 0.55))
+				drop-shadow(0 16px 24px rgb(0 0 0 / 0.6));
+		}
+	}
+
+	@keyframes ticket-shine {
+		0%,
+		55% {
+			transform: translateX(-160%) skewX(-12deg);
+		}
+		85%,
+		100% {
+			transform: translateX(340%) skewX(-12deg);
+		}
+	}
+
+	@keyframes ticket-arrow {
+		50% {
+			transform: translateX(4px);
+		}
+	}
+
+	/* Quien pide menos movimiento ve la entrada quieta */
+	@media (prefers-reduced-motion: reduce) {
+		.ticket,
+		.ticket__float,
+		.ticket__stub::after,
+		.ticket__arrow {
+			animation: none;
+		}
+
+		.ticket__stub::after {
+			display: none;
+		}
+	}
+</style>

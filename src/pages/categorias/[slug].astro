@@ -1,0 +1,103 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import PosterCard from '../../components/PosterCard.astro';
+import { categories, nominationsLabel, shortCategory, type Category } from '../../lib/goya';
+
+export function getStaticPaths() {
+	return categories.map((category, index) => ({
+		params: { slug: category.slug },
+		props: { category, prev: categories[index - 1], next: categories[index + 1] },
+	}));
+}
+
+interface Props {
+	category: Category;
+	prev?: Category;
+	next?: Category;
+}
+
+const { category, prev, next } = Astro.props;
+
+// Una misma película puede aparecer dos veces (p. ej. dos intérpretes):
+// solo la primera tarjeta participa en la transición compartida.
+const seen = new Set<string>();
+const entries = category.entradas.map((entry) => {
+	const first = !seen.has(entry.film.slug);
+	seen.add(entry.film.slug);
+	return { ...entry, first };
+});
+const winner = entries.find((entry) => entry.ganador);
+---
+
+<Layout
+	title={category.nombre}
+	description={`Nominados a ${category.nombre} en los Premios Goya 2027.`}
+>
+	<section class="mx-auto max-w-7xl px-5 pt-10 sm:px-8 sm:pt-16">
+		<a href="/#categorias" class="text-xs font-medium uppercase tracking-[0.18em] text-muted transition-colors hover:text-cream">
+			<span aria-hidden="true">←</span> Todas las categorías
+		</a>
+
+		<p class="eyebrow mt-12">Categoría · {entries.length} finalistas</p>
+		<h1 class="mt-4 max-w-4xl font-display text-5xl font-black leading-[0.95] tracking-tight text-balance sm:text-7xl">
+			{category.nombre}
+		</h1>
+		{
+			winner && (
+				<p class="mt-6 text-lg text-cream/80">
+					<span class="mr-2 text-gold">★</span>
+					El Goya es para <strong class="font-semibold text-cream">{winner.nominado ?? winner.film.pelicula}</strong>
+					{winner.nominado && (
+						<>
+							, por <em>{winner.film.pelicula}</em>
+						</>
+					)}
+					.
+				</p>
+			)
+		}
+		<hr class="rule-gold mt-10" />
+
+		<ul class="mt-12 grid grid-cols-2 gap-x-5 gap-y-10 sm:grid-cols-3 sm:gap-x-7 lg:grid-cols-5">
+			{
+				entries.map(({ film, nominado, personas, ganador, first }, index) => (
+					<li>
+						<PosterCard
+							film={film}
+							personas={personas}
+							kicker={nominado}
+							meta={film.pais ?? `${nominationsLabel(film.nominaciones)} en total`}
+							badge={ganador ? 'Goya' : ''}
+							transition={first}
+							heading="h2"
+							priority={index === 0 ? 'high' : index < 5 ? 'eager' : undefined}
+						/>
+					</li>
+				))
+			}
+		</ul>
+	</section>
+
+	<nav aria-label="Otras categorías" class="mx-auto mt-24 grid max-w-7xl grid-cols-2 gap-px px-5 sm:px-8">
+		<div class="border-t border-line pt-5">
+			{
+				prev && (
+					<a href={`/categorias/${prev.slug}/`} class="group block">
+						<span class="text-xs uppercase tracking-[0.18em] text-muted">← Anterior</span>
+						<span class="mt-1 block font-display text-xl transition-colors group-hover:text-gold-soft">{shortCategory(prev.nombre)}</span>
+					</a>
+				)
+			}
+		</div>
+		<div class="border-t border-line pt-5 text-right">
+			{
+				next && (
+					<a href={`/categorias/${next.slug}/`} class="group block">
+						<span class="text-xs uppercase tracking-[0.18em] text-muted">Siguiente →</span>
+						<span class="mt-1 block font-display text-xl transition-colors group-hover:text-gold-soft">{shortCategory(next.nombre)}</span>
+					</a>
+				)
+			}
+		</div>
+	</nav>
+</Layout>

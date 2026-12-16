@@ -1,0 +1,32 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import PersonCard from '../../components/PersonCard.astro';
+import { people } from '../../lib/goya';
+
+const sorted = [...people].sort(
+	(a, b) => b.nominaciones.length - a.nominaciones.length || a.nombre.localeCompare(b.nombre, 'es'),
+);
+---
+
+<Layout title="Personas nominadas" description={`Las ${people.length} personas nominadas a título individual en los Premios Goya 2027.`}>
+	<section class="mx-auto max-w-7xl px-5 pt-10 sm:px-8 sm:pt-16">
+		<p class="eyebrow">Nombres propios</p>
+		<h1 class="mt-4 font-display text-5xl font-black leading-[0.95] tracking-tight text-balance sm:text-7xl">
+			Personas nominadas
+		</h1>
+		<p class="mt-5 max-w-2xl text-base leading-relaxed text-muted">
+			Las {people.length} personas con candidatura a título individual en interpretación y dirección.
+		</p>
+		<hr class="rule-gold mt-8" />
+
+		<ul class="mt-12 grid grid-cols-2 gap-x-5 gap-y-10 sm:grid-cols-3 sm:gap-x-7 lg:grid-cols-4 xl:grid-cols-6">
+			{
+				sorted.map((person, index) => (
+					<li>
+						<PersonCard person={person} heading="h2" priority={index === 0 ? 'high' : index < 6 ? 'eager' : undefined} />
+					</li>
+				))
+			}
+		</ul>
+	</section>
+</Layout>

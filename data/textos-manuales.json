@@ -1,0 +1,67 @@
+{
+	"_nota": "Sinopsis y biografías que TMDB no tiene en español. Tienen prioridad sobre data/tmdb.json y data/tmdb-personas.json. «origen» se muestra bajo el texto.",
+	"peliculas": {
+		"el-pezon-de-elena": {
+			"sinopsis": "Elena recibe por teléfono la peor noticia de su vida. Huye a su casa de la playa, donde, en soledad, se irá apagando hasta que un hecho fortuito y en apariencia insignificante le devuelve las ganas de vivir.",
+			"origen": "Traducción propia del texto en inglés de TMDB"
+		},
+		"jasmine-y-jambo": {
+			"sinopsis": "Una precuela de la serie que cuenta cómo se conocieron Jasmine y Jambo y por qué se hicieron tan amigos. Un viaje emotivo y musical para salvar la música.",
+			"origen": "Traducción propia del texto en inglés de TMDB"
+		},
+		"winnipeg-el-barco-de-la-esperanza": {
+			"sinopsis": "Víctor, un padre viudo, y su hija pequeña, Júlia, abandonan España tras la caída de Barcelona en manos de los franquistas en enero de 1939. En Francia les esperan los campos de concentración y todo tipo de penurias. Pero se abre una oportunidad para huir: embarcarse en el Winnipeg, un carguero que Pablo Neruda y los cuáqueros de París han fletado para llevarlos sanos y salvos a un nuevo destino: Valparaíso, en Chile, donde es posible empezar una nueva vida.",
+			"origen": "Traducción propia del texto en catalán de TMDB"
+		}
+	},
+	"personas": {
+		"carlos-gonzalez": {
+			"biografia": "Carlos González Fernández (24 de mayo de 1997) es intérprete español. Estudió interpretación en el Estudio Corazza para la Actuación, la misma escuela por la que pasó Javier Bardem. Había trabajado en obras de teatro y espectáculos, pero no debutó en el cine hasta La bola negra (2026), donde interpreta a Alberto.",
+			"origen": "Traducción propia del texto en inglés de TMDB"
+		},
+		"guitarricadelafuente": {
+			"biografia": "Álvaro Lafuente Calvo (27 de agosto de 1997), conocido artística y profesionalmente como Guitarricadelafuente, es un cantante, compositor, guitarrista y actor español. En 2019 se dio a conocer por su música tras colaborar con Natalia Lacunza, concursante de Operación Triunfo, en su sencillo de debut, «Nana triste», que alcanzó el número cuatro en la lista española de sencillos. Debutó como actor en 2026 como protagonista de La bola negra, dirigida por Javier Calvo y Javier Ambrossi y premiada en el Festival de Cannes.",
+			"origen": "Traducción propia del texto en inglés de TMDB"
+		},
+		"milo-quifes": {
+			"biografia": "Milo Quifes (14 de octubre de 2001) es un actor y escritor español. En 2024 publicó Ultravioleta, su primera novela, una ficción romántica sobre dos hombres. Es conocido sobre todo por su papel de Carlos en La bola negra (2026). Antes de la película no tenía formación interpretativa ni experiencia profesional ante la cámara: se presentó al casting abierto creyendo que solo optaba a un papel de figurante.",
+			"origen": "Traducción propia del texto en inglés de TMDB"
+		},
+		"rodrigo-sorogoyen": {
+			"biografia": "Rodrigo Sorogoyen del Amo (16 de septiembre de 1981) es un director de cine y guionista español. Ganó el Goya a la mejor dirección y el Goya al mejor guion original por El reino. Antes había estado nominado al Goya a la mejor dirección novel por Stockholm, y al Goya a la mejor dirección y al mejor guion original por Que Dios nos perdone. Por el cortometraje Madre ganó el Goya al mejor cortometraje de ficción y fue nominado al Óscar al mejor cortometraje de ficción. Suele trabajar en tándem con Isabel Peña.\n\nNacido en Madrid, es nieto del cineasta Antonio del Amo. Se licenció en Historia por la Universidad Complutense de Madrid e ingresó en la ECAM en 2004.",
+			"origen": "Traducción propia del texto en inglés de TMDB (Wikipedia, CC BY-SA)"
+		},
+		"barbara-lennie": {
+			"biografia": "Bárbara Lennie (20 de abril de 1984) es una actriz española, hija de padres argentinos. Se licenció en Interpretación en la Real Escuela Superior de Arte Dramático de Madrid. Debutó con solo quince años en la película Más pena que Gloria (2001) y ganó el Goya a la mejor actriz en 2015 por Magical Girl.",
+			"origen": "Traducción propia del texto en inglés de TMDB"
+		},
+		"aitana-sanchez-gijon": {
+			"biografia": "Aitana Sánchez-Gijón (Roma, 5 de noviembre de 1968) es una actriz de cine hispanoitaliana.\n\nConocida sobre todo por sus papeles dramáticos en España, en Estados Unidos se la recuerda por interpretar a Victoria Aragón, la hija embarazada y abandonada de un viticultor mexicano-estadounidense a la que ayuda el viajante Paul Sutton (Keanu Reeves) en Un paseo por las nubes (1995). Desde entonces se ha labrado una reputación internacional con películas como Boca a boca (1996), de Manuel Gómez Pereira; La camarera del Titanic (1997), de Bigas Luna; Sus ojos se cerraron (1998), de Jaime Chávarri; No tengo miedo (2003), la adaptación de Gabriele Salvatores de la novela de Niccolò Ammaniti, y El maquinista (2004), de Brad Anderson.",
+			"origen": "Traducción propia del texto en inglés de TMDB (Wikipedia, CC BY-SA)"
+		},
+		"julia-mascort": {
+			"biografia": "Júlia Mascort es una actriz de Barcelona.",
+			"origen": "Traducción propia del texto en inglés de TMDB"
+		},
+		"alvaro-cervantes": {
+			"biografia": "Álvaro Cervantes Sorribas (Barcelona, 12 de septiembre de 1989) es un actor catalán de cine y televisión. Es hermano de la también actriz Ángela Cervantes.",
+			"origen": "Traducción propia del texto en catalán de TMDB"
+		},
+		"alberto-san-juan": {
+			"biografia": "Alberto San Juan Guijarro (Madrid, 1 de noviembre de 1968) es un actor español de cine, teatro y televisión. En 2007 ganó el Goya al mejor actor.",
+			"origen": "Traducción propia del texto en catalán de TMDB"
+		},
+		"isabel-coixet": {
+			"biografia": "Isabel Coixet Castillo (Sant Adrià de Besòs, 9 de abril de 1960) es una cineasta española. Es una de las directoras más prolíficas de la España contemporánea: ha dirigido doce largometrajes desde el inicio de su carrera en 1988, además de documentales, cortometrajes y anuncios publicitarios. Los temas recurrentes de su cine —las emociones, los sentimientos y el conflicto existencial—, unidos a un estilo visual propio, la han consolidado como una autora polifacética que dirige, escribe, produce, rueda y actúa.",
+			"origen": "Traducción propia del texto en inglés de TMDB (versión abreviada)"
+		},
+		"juan-diego-botto": {
+			"biografia": "Juan Diego Botto Rota (29 de agosto de 1975) es un actor hispanoargentino de cine, teatro y televisión.\n\nNacido en Argentina, se trasladó a España con su madre, la actriz y profesora de interpretación Cristina Rota, en 1978. Tras sus primeras apariciones en el cine como actor infantil, su papel revelación llegó en 1995 con Historias del Kronen. Desde entonces ha protagonizado películas como Martín (Hache) (1997), Plenilunio (2000), Silencio roto (2001), Obaba (2005), Vete de mí (2006) e Ismael (2013). También ha trabajado como director teatral y dramaturgo, y debutó como director de cine con el drama social En los márgenes (2022).",
+			"origen": "Traducción propia del texto en inglés de TMDB (Wikipedia, CC BY-SA)"
+		},
+		"carmen-maura": {
+			"biografia": "María del Carmen García Maura (Madrid, 15 de septiembre de 1945), conocida como Carmen Maura, es una actriz española de cine. En una carrera que abarca seis décadas, es conocida sobre todo por sus colaboraciones con el director Pedro Almodóvar.",
+			"origen": "Traducción propia de los textos en catalán e inglés de TMDB"
+		}
+	}
+}

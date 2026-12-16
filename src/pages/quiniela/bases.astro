@@ -1,0 +1,176 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { edition, quiniela } from '../../lib/goya';
+
+const { nombre, email } = quiniela.organizador;
+const total = quiniela.categorias.length;
+const categorias = new Intl.ListFormat('es', { type: 'conjunction' }).format(quiniela.categorias.map((c) => c.nombre));
+const pending = 'rounded-sm bg-carpet px-1.5 py-0.5 font-semibold text-cream';
+---
+
+<Layout title="Bases de la quiniela" description={`Bases e información de privacidad de la quiniela de los ${edition.nombre}.`}>
+	<article class="mx-auto max-w-3xl px-5 pt-10 sm:px-8 sm:pt-16">
+		<a href="/quiniela/" class="text-xs font-medium uppercase tracking-[0.18em] text-muted transition-colors hover:text-cream">
+			<span aria-hidden="true">←</span> Volver a la quiniela
+		</a>
+		<p class="eyebrow mt-12">Quiniela · {edition.nombre}</p>
+		<h1 class="mt-4 font-display text-5xl font-black leading-[0.95] tracking-tight sm:text-6xl">Bases y privacidad</h1>
+		<hr class="rule-gold mt-8" />
+
+		<div class="bases mt-10 space-y-10 text-base leading-relaxed text-cream/85">
+			<section>
+				<h2>1. Organizador</h2>
+				<p>
+					Organiza esta quiniela {nombre ? <strong>{nombre}</strong> : <span class={pending}>[NOMBRE DEL ORGANIZADOR]</span>},
+					a título particular. Contacto: {email ? <a href={`mailto:${email}`}>{email}</a> : <span class={pending}>[EMAIL DE CONTACTO]</span>}.
+				</p>
+				<p>
+					La quiniela no está patrocinada, avalada ni administrada por la Academia de las Artes y las Ciencias
+					Cinematográficas de España, RTVE, LinkedIn ni WhatsApp, ni tiene vinculación alguna con ellos.
+				</p>
+			</section>
+
+			<section>
+				<h2>2. Quién puede participar</h2>
+				<p>
+					Cualquier persona mayor de 18 años residente en España. La participación es gratuita y no exige compra
+					alguna. Se admite una sola participación por persona y por dirección de email; las participaciones
+					duplicadas o con datos falsos quedarán anuladas.
+				</p>
+			</section>
+
+			<section>
+				<h2>3. Cómo se participa</h2>
+				<p>
+					Hay que elegir un ganador en cada una de estas {total} categorías de los {edition.nombre}: {categorias}.
+					Además hay que responder a la pregunta de desempate, indicar nombre y email y aceptar estas bases.
+				</p>
+				<p>
+					El plazo termina el <strong><time datetime={quiniela.cierreISO}>{quiniela.cierre}</time></strong> (hora
+					peninsular española). Una vez enviada, la quiniela no se puede modificar.
+				</p>
+			</section>
+
+			<section>
+				<h2>4. Puntuación y desempate</h2>
+				<p>
+					Cada categoría acertada vale un punto, según el palmarés oficial anunciado en la gala{edition.gala && <> del {edition.gala.fecha}</>}.
+					Gana quien sume más puntos. En caso de empate se aplican, por este orden:
+				</p>
+				<ol>
+					<li>
+						La respuesta más cercana a la pregunta «{quiniela.desempate.pregunta}», tomando como respuesta correcta el
+						número de premios de la película con más Goyas de la edición.
+					</li>
+					<li>La participación enviada antes.</li>
+				</ol>
+				<p>No hay sorteo: el resultado depende únicamente de los pronósticos y de la fecha de envío.</p>
+			</section>
+
+			<section>
+				<h2>5. Premio</h2>
+				<p>
+					Hay un único premio: <strong>{quiniela.premioDetalle}</strong>. No se puede canjear por dinero ni ceder a otra
+					persona sin acuerdo del organizador. Si por causas ajenas al organizador no fuera posible entregarlo, se
+					sustituirá por otro de valor equivalente.
+				</p>
+				<p>
+					El organizador escribirá a la persona ganadora al email facilitado en los siete días siguientes a la gala. Si
+					no responde en un plazo de diez días naturales, el premio pasará a la siguiente persona clasificada.
+				</p>
+			</section>
+
+			<section>
+				<h2>6. Incidencias</h2>
+				<p>
+					Si la gala se aplazara, el plazo y la resolución se adaptarán a la nueva fecha. Si se cancelara o alguna
+					categoría quedara desierta o sin entregar, esa categoría no puntuará. El organizador resolverá cualquier
+					situación no prevista en estas bases y podrá excluir las participaciones fraudulentas o automatizadas.
+				</p>
+			</section>
+
+			<section id="privacidad" class="scroll-mt-24">
+				<h2>7. Información de privacidad</h2>
+				<dl>
+					<dt>Responsable</dt>
+					<dd>{nombre ?? <span class={pending}>[NOMBRE DEL ORGANIZADOR]</span>} ({email ?? <span class={pending}>[EMAIL DE CONTACTO]</span>}).</dd>
+					<dt>Datos que se recogen</dt>
+					<dd>Nombre, email, pronósticos, respuesta de desempate y fecha de envío. Nada más.</dd>
+					<dt>Para qué</dt>
+					<dd>
+						Gestionar la quiniela: comprobar que hay una participación por persona, calcular el resultado y contactar
+						con quien gane. No se usarán para publicidad ni se cederán a terceros.
+					</dd>
+					<dt>Base legal</dt>
+					<dd>Tu consentimiento, que das al aceptar estas bases y que puedes retirar en cualquier momento.</dd>
+					<dt>Dónde se guardan</dt>
+					<dd>
+						En una base de datos de Supabase, que actúa como proveedor de alojamiento por cuenta del responsable. Tus
+						pronósticos se guardan además en tu propio navegador para mostrarte tus aciertos.
+					</dd>
+					<dt>Cuánto tiempo</dt>
+					<dd>Hasta 30 días después de entregar el premio; después se borran.</dd>
+					<dt>Tus derechos</dt>
+					<dd>
+						Puedes pedir acceso, rectificación o supresión de tus datos, o retirar tu participación, escribiendo al
+						email de contacto. También puedes reclamar ante la Agencia Española de Protección de Datos (aepd.es).
+					</dd>
+					<dt>Publicación del resultado</dt>
+					<dd>Solo se hará público el nombre de quien gane.</dd>
+				</dl>
+			</section>
+
+			<section>
+				<h2>8. Aceptación</h2>
+				<p>Participar supone aceptar estas bases en su totalidad.</p>
+			</section>
+		</div>
+	</article>
+</Layout>
+
+<style>
+	.bases h2 {
+		font-family: var(--font-display);
+		font-size: 1.5rem;
+		font-weight: 600;
+		font-style: italic;
+		color: var(--color-cream);
+		margin-bottom: 0.75rem;
+	}
+	.bases p + p,
+	.bases ol {
+		margin-top: 0.75rem;
+	}
+	.bases ol {
+		list-style: decimal;
+		padding-left: 1.5rem;
+	}
+	.bases ol li + li {
+		margin-top: 0.4rem;
+	}
+	.bases a {
+		text-decoration: underline;
+		text-underline-offset: 4px;
+	}
+	.bases a:hover {
+		color: var(--color-gold-soft);
+	}
+	.bases strong {
+		color: var(--color-cream);
+		font-weight: 600;
+	}
+	.bases dl {
+		border-top: 1px solid var(--color-line);
+	}
+	.bases dt {
+		padding-top: 0.9rem;
+		font-size: 0.75rem;
+		letter-spacing: 0.16em;
+		text-transform: uppercase;
+		color: var(--color-muted);
+	}
+	.bases dd {
+		padding-bottom: 0.9rem;
+		border-bottom: 1px solid var(--color-line);
+	}
+</style>

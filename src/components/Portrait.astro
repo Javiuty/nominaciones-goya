@@ -1,0 +1,95 @@
+---
+import type { ImageMetadata } from 'astro';
+import { Image } from 'astro:assets';
+import type { Person } from '../lib/goya';
+
+interface Props {
+	person: Person;
+	width?: number;
+	sizes?: string;
+	loading?: 'lazy' | 'eager';
+	/** Imagen principal de la página: se descarga con prioridad alta. */
+	priority?: boolean;
+	transition?: boolean;
+}
+
+const {
+	person,
+	width = 320,
+	sizes = `${width}px`,
+	priority = false,
+	loading = priority ? 'eager' : 'lazy',
+	transition = false,
+} = Astro.props;
+
+// Retratos descargados con `pnpm tmdb` en src/assets/people/<slug>.jpg
+const portraits = import.meta.glob<{ default: ImageMetadata }>('../assets/people/*.jpg', { eager: true });
+const image = portraits[`../assets/people/${person.slug}.jpg`]?.default;
+const initials = person.nombre
+	.split(/\s+/)
+	.map((word) => word[0])
+	.slice(0, 2)
+	.join('')
+	.toUpperCase();
+---
+
+<div class="portrait" style={transition ? `view-transition-name:persona-${person.slug}` : undefined}>
+	{
+		image ? (
+			<Image
+				src={image}
+				alt={`Retrato de ${person.nombre}`}
+				width={width}
+				height={Math.round(width * 1.5)}
+				widths={[Math.round(width * 0.625), width, Math.round(width * 1.5), width * 2]}
+				sizes={sizes}
+				quality={70}
+				fit="cover"
+				position="top"
+				loading={loading}
+				fetchpriority={priority ? 'high' : undefined}
+				class="portrait__image"
+			/>
+		) : (
+			<span class="portrait__initials" aria-hidden="true">
+				{initials}
+			</span>
+		)
+	}
+</div>
+
+<style>
+	.portrait {
+		container-type: inline-size;
+		position: relative;
+		aspect-ratio: 2 / 3;
+		overflow: hidden;
+		border-radius: 3px;
+		background: radial-gradient(120% 70% at 30% 0%, #3a2a26 0%, transparent 62%), linear-gradient(170deg, #241b19, #0d0a09);
+		box-shadow:
+			0 0 0 1px rgb(255 255 255 / 0.06),
+			0 24px 40px -22px rgb(0 0 0 / 0.9);
+	}
+
+	.portrait__image {
+		position: absolute;
+		inset: 0;
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+		object-position: center top;
+		filter: saturate(0.9);
+	}
+
+	.portrait__initials {
+		position: absolute;
+		inset: 0;
+		display: grid;
+		place-items: center;
+		font-family: var(--font-display);
+		font-size: 34cqw;
+		font-style: italic;
+		font-weight: 700;
+		color: color-mix(in srgb, var(--color-gold) 55%, transparent);
+	}
+</style>
