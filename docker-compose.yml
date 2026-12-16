@@ -1,0 +1,22 @@
+# Uso:
+#   docker compose up -d --build     compila la web y la sirve
+#   docker compose logs -f web       registros
+#   docker compose down              la detiene
+#
+# Compose lee el archivo .env de esta carpeta para rellenar las variables de abajo.
+services:
+  web:
+    build:
+      context: .
+      args:
+        # Solo valores públicos: quedan incrustados en la web al compilar
+        SITE_URL: ${SITE_URL:?Falta SITE_URL en .env}
+        PUBLIC_SUPABASE_URL: ${PUBLIC_SUPABASE_URL:?Falta PUBLIC_SUPABASE_URL en .env}
+        PUBLIC_SUPABASE_KEY: ${PUBLIC_SUPABASE_KEY:?Falta PUBLIC_SUPABASE_KEY en .env}
+    image: nominaciones-goya
+    container_name: nominaciones-goya
+    restart: unless-stopped
+    ports:
+      # Solo accesible desde el propio servidor: delante va tu proxy con HTTPS.
+      # Cambia el puerto con WEB_PORT en .env si el 8080 está ocupado.
+      - "127.0.0.1:${WEB_PORT:-8080}:80"

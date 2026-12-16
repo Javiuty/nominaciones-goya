@@ -78,6 +78,18 @@ Con el primer ganador la portada pasa a «El palmarés», aparece la sección «
 
 Gana quien más categorías acierte; los empates se resuelven por la pregunta de desempate y, después, por el envío más temprano. Si cambias `cierre` en `data/quiniela.json`, cambia también la fecha en `supabase/cambiar-cierre.sql` y ejecútalo en Supabase.
 
+## Despliegue con Docker
+
+La imagen compila el sitio y lo sirve con nginx. Necesita en `.env` los tres valores públicos (`SITE_URL`, `PUBLIC_SUPABASE_URL` y `PUBLIC_SUPABASE_KEY`), que quedan incrustados en la web al compilar; el `.env` en sí no entra en la imagen.
+
+```sh
+docker compose up -d --build   # compila y arranca
+docker compose logs -f web     # registros
+docker compose down            # detiene
+```
+
+El contenedor escucha en `127.0.0.1:8080` (cámbialo con `WEB_PORT` en `.env`); delante debe ir un proxy inverso con HTTPS para el dominio. Como el sitio es estático, cualquier cambio en los datos (por ejemplo, marcar ganadores) requiere volver a ejecutar `docker compose up -d --build`.
+
 ## Estructura
 
 ```text
