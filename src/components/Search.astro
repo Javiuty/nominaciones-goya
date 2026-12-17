@@ -46,6 +46,8 @@
 </dialog>
 
 <script>
+	import { track } from '../lib/track';
+
 	interface Item {
 		t: string;
 		s: string;
@@ -67,6 +69,11 @@
 
 	let index: (Item & { title: string; all: string })[] | undefined;
 	let active = -1;
+
+	// Analítica: búsquedas sin resultados, cuando se deja de escribir (no una por tecla)
+	const termFor = () => input.value.trim().slice(0, 60);
+	let noResultsTimer: ReturnType<typeof setTimeout> | undefined;
+	let lastNoResults = '';
 
 	async function open() {
 		if (dialog.open) return;
@@ -112,6 +119,10 @@
 			const li = document.createElement('li');
 			const link = document.createElement('a');
 			link.href = item.u;
+			// Umami registra el clic (o Enter) en un resultado: qué se buscó y qué se eligió
+			link.dataset.umamiEvent = 'busqueda';
+			link.dataset.umamiEventTermino = termFor();
+			link.dataset.umamiEventResultado = item.t;
 			link.className =
 				'flex items-baseline justify-between gap-4 px-5 py-2.5 hover:bg-velvet data-[active]:bg-velvet focus-visible:bg-velvet';
 			const text = document.createElement('span');
@@ -135,6 +146,17 @@
 		status.hidden = matches.length > 0;
 		status.textContent = `Sin resultados para «${input.value.trim()}».`;
 		if (matches.length) setActive(0);
+
+		clearTimeout(noResultsTimer);
+		if (!matches.length) {
+			noResultsTimer = setTimeout(() => {
+				const term = termFor();
+				if (term.length >= 3 && term !== lastNoResults) {
+					lastNoResults = term;
+					track('busqueda-sin-resultados', { termino: term });
+				}
+			}, 1500);
+		}
 	}
 
 	opener.addEventListener('click', open);

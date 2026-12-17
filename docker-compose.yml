@@ -13,6 +13,8 @@ services:
         SITE_URL: ${SITE_URL:?Falta SITE_URL en .env}
         PUBLIC_SUPABASE_URL: ${PUBLIC_SUPABASE_URL:?Falta PUBLIC_SUPABASE_URL en .env}
         PUBLIC_SUPABASE_KEY: ${PUBLIC_SUPABASE_KEY:?Falta PUBLIC_SUPABASE_KEY en .env}
+        # Opcional: sin él, la web no carga la analítica de Umami
+        PUBLIC_UMAMI_WEBSITE_ID: ${PUBLIC_UMAMI_WEBSITE_ID:-}
     image: nominaciones-goya
     container_name: nominaciones-goya
     restart: unless-stopped

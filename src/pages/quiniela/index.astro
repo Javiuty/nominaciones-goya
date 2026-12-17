@@ -72,6 +72,7 @@ const inputClass =
         </p>
         <ShareButtons
           class="mt-3"
+          origen="invitacion"
           text={`¿Quién se lleva el Goya? Haz tu quiniela de los ${edition.nombre} y gana ${quiniela.premio}. Es gratis:`}
         />
       </div>
@@ -127,6 +128,7 @@ const inputClass =
         <ShareButtons
           class="mt-3"
           label="Compartir mi participación"
+          origen="tras-participar"
           text={`He hecho mi quiniela de los ${edition.nombre}. ¿Aciertas más que yo? Participa gratis y gana ${quiniela.premio}:`}
         />
       </div>
@@ -340,6 +342,8 @@ const inputClass =
 </Layout>
 
 <script>
+  import { track } from "../../lib/track";
+
   interface ClientData {
     maxPremios: number | null;
     categorias: {
@@ -609,6 +613,8 @@ const inputClass =
 
       const entry: Entry = { nombre, pronosticos: chosen, desempate: tieValue };
       store.set(SENT_KEY, entry);
+      // Solo el hecho de participar: nunca nombre, email ni pronósticos
+      track("quiniela-enviada");
       try {
         localStorage.removeItem(DRAFT_KEY);
       } catch {}

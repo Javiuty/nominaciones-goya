@@ -21,6 +21,9 @@ const origin = Astro.site ?? Astro.url;
 const canonical = new URL(Astro.url.pathname, origin).href;
 const imageUrl = new URL(image, origin).href;
 const pageTitle = title ? `${title} · ${edition.nombre}` : `Nominaciones ${edition.nombre}`;
+// Analítica con Umami (sin cookies). Sin PUBLIC_UMAMI_WEBSITE_ID en .env no se carga.
+const umamiId = import.meta.env.PUBLIC_UMAMI_WEBSITE_ID;
+const umamiDomain = Astro.site?.hostname;
 ---
 
 <!doctype html>
@@ -48,6 +51,20 @@ const pageTitle = title ? `${title} · ${edition.nombre}` : `Nominaciones ${edit
 		<title>{pageTitle}</title>
 		<Font cssVariable="--font-playfair" preload />
 		<Font cssVariable="--font-inter" />
+		{
+			/* Se sirve desde nuestro dominio: el nginx del contenedor lo reenvía al contenedor de Umami
+			   (ver docker/nginx.conf). Así no pasa por Cloudflare (bloqueos de LaLiga) y los datos se
+			   envían a /stats/api/send. data-domains evita contar las visitas en local. */
+			umamiId && (
+				<script
+					is:inline
+					defer
+					src="/stats/script.js"
+					data-website-id={umamiId}
+					data-domains={umamiDomain}
+				/>
+			)
+		}
 	</head>
 	<body class="min-h-screen bg-ink text-cream">
 		<a

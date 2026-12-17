@@ -7,9 +7,11 @@ interface Props {
 	/** Etiqueta accesible del grupo de botones. */
 	label?: string;
 	class?: string;
+	/** Desde dónde se comparte, para la analítica (evento «compartir» en Umami). */
+	origen: string;
 }
 
-const { text, label = 'Compartir la quiniela', class: className } = Astro.props;
+const { text, label = 'Compartir la quiniela', class: className, origen } = Astro.props;
 
 // Enlace absoluto a la quiniela (SITE_URL); en local, la dirección del servidor
 const url = new URL('/quiniela/', Astro.site ?? Astro.url).href;
@@ -22,7 +24,16 @@ const button =
 
 <div class:list={['share', className]} role="group" aria-label={label}>
 	<div class="flex flex-wrap gap-3">
-		<a href={`https://wa.me/?text=${encodeURIComponent(message)}`} target="_blank" rel="noopener" class={button}>
+		<!-- data-umami-event*: Umami registra el clic solo, sin código extra -->
+		<a
+			href={`https://wa.me/?text=${encodeURIComponent(message)}`}
+			target="_blank"
+			rel="noopener"
+			class={button}
+			data-umami-event="compartir"
+			data-umami-event-red="whatsapp"
+			data-umami-event-origen={origen}
+		>
 			<svg viewBox="0 0 24 24" class="size-5" fill="currentColor" aria-hidden="true" set:html={icon('whatsapp')} />
 			WhatsApp
 		</a>
@@ -31,12 +42,22 @@ const button =
 			target="_blank"
 			rel="noopener"
 			class={button}
+			data-umami-event="compartir"
+			data-umami-event-red="linkedin"
+			data-umami-event-origen={origen}
 		>
 			<svg viewBox="0 0 24 24" class="size-5" fill="currentColor" aria-hidden="true" set:html={icon('linkedin')} />
 			LinkedIn
 		</a>
 		<!-- Instagram no admite compartir un enlace desde la web: se copia el mensaje para pegarlo en una historia -->
-		<button type="button" class={button} data-share-copy={message}>
+		<button
+			type="button"
+			class={button}
+			data-share-copy={message}
+			data-umami-event="compartir"
+			data-umami-event-red="instagram"
+			data-umami-event-origen={origen}
+		>
 			<svg viewBox="0 0 24 24" class="size-5" fill="currentColor" aria-hidden="true" set:html={icon('instagram')} />
 			Instagram
 		</button>
