@@ -26,7 +26,8 @@ RUN pnpm build
 
 # ---- 2) Servidor: solo nginx con los archivos generados ----
 FROM nginx:1.29-alpine
-COPY docker/nginx.conf /etc/nginx/conf.d/default.conf
+# Como plantilla: al arrancar se rellena ${SUPABASE_URL} y se escribe en conf.d/default.conf
+COPY docker/nginx.conf /etc/nginx/templates/default.conf.template
 COPY --from=build /app/dist /usr/share/nginx/html
 EXPOSE 80
 HEALTHCHECK --interval=30s --timeout=3s --retries=3 CMD wget -q --spider http://127.0.0.1/ || exit 1

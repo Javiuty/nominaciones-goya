@@ -16,7 +16,17 @@ services:
     image: nominaciones-goya
     container_name: nominaciones-goya
     restart: unless-stopped
+    environment:
+      # Destino del proxy /api/quiniela en docker/nginx.conf
+      SUPABASE_URL: ${PUBLIC_SUPABASE_URL}
     ports:
       # Solo accesible desde el propio servidor: delante va tu proxy con HTTPS.
       # Cambia el puerto con WEB_PORT en .env si el 8080 está ocupado.
       - "127.0.0.1:${WEB_PORT:-8080}:80"
+    networks:
+      # Red compartida con Nginx Proxy Manager: allí el destino es nominaciones-goya:80
+      - proxy
+
+networks:
+  proxy:
+    external: true

@@ -9,9 +9,10 @@ const total = quiniela.categorias.length;
 const { min, max, pregunta } = quiniela.desempate;
 
 // Claves públicas de Supabase (ver .env.example). Sin ellas el formulario avisa de que no puede enviar.
-const endpoint = import.meta.env.PUBLIC_SUPABASE_URL
-  ? `${String(import.meta.env.PUBLIC_SUPABASE_URL).replace(/\/+$/, "")}/rest/v1/quiniela`
-  : "";
+// El navegador no llama a Supabase directamente: envía a /api/quiniela de nuestro dominio y el nginx
+// del contenedor lo reenvía (ver docker/nginx.conf). Supabase va detrás de Cloudflare y las operadoras
+// españolas bloquean IPs de Cloudflare en días de partido; nuestro servidor no sufre esos bloqueos.
+const endpoint = import.meta.env.PUBLIC_SUPABASE_URL ? "/api/quiniela" : "";
 const apiKey = import.meta.env.PUBLIC_SUPABASE_KEY ?? "";
 
 // Datos que necesita el navegador para mostrar el resumen y, tras la gala, los aciertos
