@@ -2,6 +2,7 @@
 import Layout from '../../layouts/Layout.astro';
 import PosterCard from '../../components/PosterCard.astro';
 import { ogImageFor } from '../../lib/og';
+import { breadcrumbSchema, categorySchema } from '../../lib/schema';
 import { categories, nominationsLabel, shortCategory, type Category } from '../../lib/goya';
 
 export function getStaticPaths() {
@@ -35,11 +36,18 @@ const ogImage = await ogImageFor(
 		.sort((a, b) => Number(b.ganador) - Number(a.ganador) || b.film.nominaciones - a.film.nominaciones)
 		.map((entry) => entry.film.slug),
 );
+// Datos estructurados para Google (src/lib/schema.ts)
+const origin = Astro.site ?? Astro.url;
+const schema = [
+	categorySchema(category, origin),
+	breadcrumbSchema([{ name: 'Categorías', path: '/categorias/' }, { name: category.nombre, path: `/categorias/${category.slug}/` }], origin),
+];
 ---
 
 <Layout
 	title={category.nombre}
 	image={ogImage}
+	schema={schema}
 	description={`Nominados a ${category.nombre} en los Premios Goya 2027.`}
 >
 	<section class="mx-auto max-w-7xl px-5 pt-10 sm:px-8 sm:pt-16">

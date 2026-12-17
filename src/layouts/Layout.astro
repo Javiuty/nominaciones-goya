@@ -3,23 +3,33 @@ import { Font } from 'astro:assets';
 import '../styles/global.css';
 import Search from '../components/Search.astro';
 import { edition } from '../lib/goya';
+import { websiteSchema, type Schema } from '../lib/schema';
 
 interface Props {
 	title?: string;
 	description?: string;
 	/** Imagen de vista previa al compartir, 1200×630: ruta en public/ o la que da src/lib/og.ts. Sin ella, og.jpg. */
 	image?: string;
+	/** Datos estructurados de la página (src/lib/schema.ts). */
+	schema?: Schema[];
 }
 
 const {
 	title,
 	description = `Todas las nominaciones a los ${edition.nombre}: ${edition.totalNominaciones} candidaturas, ${edition.totalCategorias} categorías y ${edition.totalTitulos} títulos.`,
 	image = '/og.jpg',
+	schema = [],
 } = Astro.props;
 // Las redes exigen URL absolutas: se construyen con `site` (SITE_URL en .env)
 const origin = Astro.site ?? Astro.url;
 const canonical = new URL(Astro.url.pathname, origin).href;
 const imageUrl = new URL(image, origin).href;
+// JSON-LD: el nombre del sitio va en la portada; el resto lo manda cada página.
+// Se escapa "<" para que ningún texto pueda cerrar la etiqueta <script>.
+const graph = [...(Astro.url.pathname === '/' ? [websiteSchema(origin)] : []), ...schema];
+const jsonLd = graph.length
+	? JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c')
+	: null;
 const pageTitle = title ? `${title} · ${edition.nombre}` : `Nominaciones ${edition.nombre}`;
 // Menú principal; se marca la sección en la que se está (también en sus fichas: /peliculas/x/)
 const nav = [
@@ -57,6 +67,7 @@ const umamiDomain = Astro.site?.hostname;
 		<meta name="twitter:card" content="summary_large_image" />
 		<meta name="theme-color" content="#0b0908" />
 		<title>{pageTitle}</title>
+		{jsonLd && <script is:inline type="application/ld+json" set:html={jsonLd} />}
 		<Font cssVariable="--font-playfair" preload />
 		<Font cssVariable="--font-inter" />
 		{

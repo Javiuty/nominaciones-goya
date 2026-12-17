@@ -4,6 +4,7 @@ import Backdrop from '../../components/Backdrop.astro';
 import Poster from '../../components/Poster.astro';
 import Trailer from '../../components/Trailer.astro';
 import { ogImageFor } from '../../lib/og';
+import { breadcrumbSchema, movieSchema } from '../../lib/schema';
 import {
 	awardsLabel,
 	categorySlug,
@@ -34,6 +35,12 @@ const { film, prev, next } = Astro.props;
 const info = film.tmdb;
 // Vista previa al compartir: el fotograma de la película
 const ogImage = await ogImageFor([film.slug]);
+// Datos estructurados para Google (src/lib/schema.ts)
+const origin = Astro.site ?? Astro.url;
+const schema = [
+	await movieSchema(film, origin),
+	breadcrumbSchema([{ name: 'Películas', path: '/peliculas/' }, { name: film.pelicula, path: `/peliculas/${film.slug}/` }], origin),
+];
 
 const facts = info
 	? [
@@ -63,6 +70,7 @@ const linkClass =
 <Layout
 	title={film.pelicula}
 	image={ogImage}
+	schema={schema}
 	description={`${film.pelicula}: ${nominationsLabel(film.nominaciones)} a los Premios Goya 2027.${info?.sinopsis ? ` ${info.sinopsis.slice(0, 110)}…` : ''}`}
 >
 	<div class="relative isolate">
