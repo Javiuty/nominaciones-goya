@@ -2,6 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 import Backdrop from '../components/Backdrop.astro';
 import Poster from '../components/Poster.astro';
+import CategoryCard from '../components/CategoryCard.astro';
 import PosterCard from '../components/PosterCard.astro';
 import QuinielaTicket from '../components/QuinielaTicket.astro';
 import SectionHeading from '../components/SectionHeading.astro';
@@ -10,6 +11,17 @@ import { awardsLabel, categories, edition, films, hasWinners, nominationsLabel, 
 const [favorite, ...rest] = films;
 const contenders = rest.filter((film) => film.nominaciones > 1);
 const singles = rest.filter((film) => film.nominaciones === 1);
+
+// Categorías que se ven en la portada (el resto, en /categorias/)
+const FEATURED = [
+	'Mejor película',
+	'Mejor dirección',
+	'Mejor actriz protagonista',
+	'Mejor actor protagonista',
+	'Mejor actriz de reparto',
+	'Mejor actor de reparto',
+];
+const featuredCategories = FEATURED.flatMap((nombre) => categories.filter((category) => category.nombre === nombre));
 
 // Modo palmarés: solo cuando hay ganadores marcados en los datos
 const winners = films.filter((film) => film.premios > 0).sort((a, b) => b.premios - a.premios || a.posicion - b.posicion);
@@ -229,49 +241,23 @@ const stats = [
 		</ul>
 	</section>
 
-	<!-- Categorías -->
+	<!-- Categorías: resumen con las principales; el listado completo está en /categorias/ -->
 	<section aria-labelledby="categorias" class="mx-auto max-w-7xl px-5 pt-24 sm:px-8 sm:pt-32">
-		<SectionHeading eyebrow="Sobre a sobre" title="Todas las categorías" id="categorias">
-			{edition.totalCategorias} premios y cinco finalistas en cada uno.
+		<SectionHeading eyebrow="Sobre a sobre" title="Las categorías principales" id="categorias">
+			{edition.totalCategorias} premios y cinco finalistas en cada uno. Aquí, los más esperados de la noche.
 		</SectionHeading>
 
 		<div class="grid gap-px overflow-hidden rounded-sm border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
-			{
-				categories.map((category, index) => (
-					<article class="flex flex-col bg-ink p-6 transition-colors hover:bg-stage sm:p-7">
-						<p class="font-display text-sm italic text-gold/80">{String(index + 1).padStart(2, '0')}</p>
-						<h3 class="mt-1 font-display text-2xl font-semibold leading-tight">
-							<a href={`/categorias/${category.slug}/`} class="transition-colors hover:text-gold-soft">
-								{category.nombre}
-							</a>
-						</h3>
-						<ol class="mt-5 space-y-2.5 text-sm">
-							{
-								category.entradas.map(({ film, nominado, ganador }) => (
-									<li class:list={['leading-snug', ganador && '-mx-3 border-l-2 border-gold bg-gold/10 px-3 py-2']}>
-										<a href={`/peliculas/${film.slug}/`} class="group block">
-											{ganador && (
-												<span class="mb-0.5 block text-[0.625rem] font-bold uppercase tracking-[0.2em] text-gold">★ Goya</span>
-											)}
-											{nominado ? (
-												<>
-													<span class="font-medium text-cream transition-colors group-hover:text-gold-soft">{nominado}</span>
-													<span class="block text-xs italic text-muted">{film.pelicula}</span>
-												</>
-											) : (
-												<>
-													<span class="font-medium text-cream transition-colors group-hover:text-gold-soft">{film.pelicula}</span>
-													{film.pais && <span class="block text-xs text-muted">{film.pais}</span>}
-												</>
-											)}
-										</a>
-									</li>
-								))
-							}
-						</ol>
-					</article>
-				))
-			}
+			{featuredCategories.map((category) => <CategoryCard category={category} numbered={false} />)}
+		</div>
+
+		<div class="mt-10 flex justify-end">
+			<a
+				href="/categorias/"
+				class="inline-flex items-center gap-2 border-b border-gold pb-1 text-sm font-medium text-gold-soft transition-colors hover:border-cream hover:text-cream"
+			>
+				Ver las {categories.length} categorías <span aria-hidden="true">→</span>
+			</a>
 		</div>
 	</section>
 </Layout>

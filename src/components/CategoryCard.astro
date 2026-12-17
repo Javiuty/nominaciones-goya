@@ -1,0 +1,48 @@
+---
+import { categories, type Category } from '../lib/goya';
+
+interface Props {
+	category: Category;
+	/** Nivel del título según la página: h2 en /categorias/, h3 dentro de una sección de la portada. */
+	heading?: 'h2' | 'h3';
+	/** Número de la categoría en la lista completa; en la portada (selección) se oculta. */
+	numbered?: boolean;
+}
+
+const { category, heading: Heading = 'h3', numbered = true } = Astro.props;
+// Posición en la lista completa de /categorias/
+const number = String(categories.indexOf(category) + 1).padStart(2, '0');
+---
+
+<article class="flex flex-col bg-ink p-6 transition-colors hover:bg-stage sm:p-7">
+	{numbered && <p class="mb-1 font-display text-sm italic text-gold/80">{number}</p>}
+	<Heading class="font-display text-2xl font-semibold leading-tight">
+		<a href={`/categorias/${category.slug}/`} class="transition-colors hover:text-gold-soft">
+			{category.nombre}
+		</a>
+	</Heading>
+	<ol class="mt-5 space-y-2.5 text-sm">
+		{
+			category.entradas.map(({ film, nominado, ganador }) => (
+				<li class:list={['leading-snug', ganador && '-mx-3 border-l-2 border-gold bg-gold/10 px-3 py-2']}>
+					<a href={`/peliculas/${film.slug}/`} class="group block">
+						{ganador && (
+							<span class="mb-0.5 block text-[0.625rem] font-bold uppercase tracking-[0.2em] text-gold">★ Goya</span>
+						)}
+						{nominado ? (
+							<>
+								<span class="font-medium text-cream transition-colors group-hover:text-gold-soft">{nominado}</span>
+								<span class="block text-xs italic text-muted">{film.pelicula}</span>
+							</>
+						) : (
+							<>
+								<span class="font-medium text-cream transition-colors group-hover:text-gold-soft">{film.pelicula}</span>
+								{film.pais && <span class="block text-xs text-muted">{film.pais}</span>}
+							</>
+						)}
+					</a>
+				</li>
+			))
+		}
+	</ol>
+</article>

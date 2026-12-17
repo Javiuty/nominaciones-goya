@@ -1,0 +1,26 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import CategoryCard from '../../components/CategoryCard.astro';
+import { categories, edition } from '../../lib/goya';
+---
+
+<Layout
+	title="Todas las categorías"
+	description={`Las ${categories.length} categorías de los ${edition.nombre} con sus cinco finalistas.`}
+>
+	<section class="mx-auto max-w-7xl px-5 pt-10 sm:px-8 sm:pt-16">
+		<p class="eyebrow">Sobre a sobre</p>
+		<h1 class="mt-4 font-display text-5xl font-black leading-[0.95] tracking-tight text-balance sm:text-7xl">
+			Todas las categorías
+		</h1>
+		<p class="mt-5 max-w-2xl text-base leading-relaxed text-muted">
+			{categories.length} premios y cinco finalistas en cada uno. Entra en cada categoría para ver los pósteres y
+			el resto de candidaturas de cada película.
+		</p>
+		<hr class="rule-gold mt-8" />
+
+		<div class="mt-12 grid gap-px overflow-hidden rounded-sm border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
+			{categories.map((category) => <CategoryCard category={category} heading="h2" />)}
+		</div>
+	</section>
+</Layout>

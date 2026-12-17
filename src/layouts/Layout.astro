@@ -21,6 +21,14 @@ const origin = Astro.site ?? Astro.url;
 const canonical = new URL(Astro.url.pathname, origin).href;
 const imageUrl = new URL(image, origin).href;
 const pageTitle = title ? `${title} · ${edition.nombre}` : `Nominaciones ${edition.nombre}`;
+// Menú principal; se marca la sección en la que se está (también en sus fichas: /peliculas/x/)
+const nav = [
+	{ href: '/peliculas/', label: 'Películas' },
+	{ href: '/categorias/', label: 'Categorías' },
+	{ href: '/personas/', label: 'Personas' },
+	{ href: '/quiniela/', label: 'Quiniela', destacado: true },
+];
+const currentPath = Astro.url.pathname.endsWith('/') ? Astro.url.pathname : `${Astro.url.pathname}/`;
 // Analítica con Umami (sin cookies). Sin PUBLIC_UMAMI_WEBSITE_ID en .env no se carga.
 const umamiId = import.meta.env.PUBLIC_UMAMI_WEBSITE_ID;
 const umamiDomain = Astro.site?.hostname;
@@ -75,20 +83,37 @@ const umamiDomain = Astro.site?.hostname;
 		</a>
 
 		<header class="sticky top-0 z-40 border-b border-line/70 bg-ink/80 backdrop-blur-md">
-			<div class="mx-auto flex h-14 max-w-7xl items-center justify-between px-5 sm:px-8">
-				<a href="/" class="group flex items-baseline gap-2">
+			<!-- Móvil y tablet: logo y buscador arriba, menú en una segunda fila a todo el ancho.
+			     Desde md: todo en una fila (el orden visual lo cambian las clases order-*). -->
+			<div class="mx-auto flex max-w-7xl flex-wrap items-center justify-between px-5 sm:px-8 md:h-14 md:flex-nowrap">
+				<a href="/" class="group order-1 flex h-12 items-baseline gap-2 pt-3 md:h-auto md:pt-0">
 					<span class="font-display text-xl font-bold italic tracking-tight text-cream">Goya</span>
-					<span class="hidden text-xs font-semibold tracking-[0.3em] text-gold transition-colors group-hover:text-gold-soft sm:inline">
+					<span class="text-xs font-semibold tracking-[0.3em] text-gold transition-colors group-hover:text-gold-soft">
 						2027
 					</span>
 				</a>
-				<div class="flex items-center gap-3 sm:gap-6">
-					<nav aria-label="Principal" class="flex gap-3 text-[0.625rem] font-medium uppercase tracking-[0.06em] text-muted sm:gap-6 sm:text-xs sm:tracking-[0.18em]">
-						<a href="/peliculas/" class="transition-colors hover:text-cream">Películas</a>
-						<a href="/#categorias" class="hidden transition-colors hover:text-cream sm:inline">Categorías</a>
-						<a href="/personas/" class="transition-colors hover:text-cream">Personas</a>
-						<a href="/quiniela/" class="font-semibold text-gold transition-colors hover:text-gold-soft">Quiniela</a>
-					</nav>
+				<nav
+					aria-label="Principal"
+					class="order-3 flex w-full justify-between border-t border-line/50 py-2.5 text-[0.6875rem] font-medium uppercase tracking-[0.06em] text-muted min-[360px]:tracking-[0.12em] md:order-2 md:ml-auto md:mr-6 md:w-auto md:justify-end md:gap-6 md:border-0 md:py-0 md:text-xs md:tracking-[0.18em]"
+				>
+					{
+						nav.map((item) => (
+							<a
+								href={item.href}
+								aria-current={currentPath.startsWith(item.href) ? 'page' : undefined}
+								class:list={[
+									'py-1 underline-offset-[0.6em] transition-colors aria-[current=page]:underline aria-[current=page]:decoration-gold',
+									item.destacado
+										? 'font-semibold text-gold hover:text-gold-soft'
+										: 'hover:text-cream aria-[current=page]:text-cream',
+								]}
+							>
+								{item.label}
+							</a>
+						))
+					}
+				</nav>
+				<div class="order-2 md:order-3">
 					<Search />
 				</div>
 			</div>

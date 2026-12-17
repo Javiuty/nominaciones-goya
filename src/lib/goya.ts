@@ -231,7 +231,46 @@ for (const film of films) {
 	}
 }
 
-export const categories: Category[] = [...categoryMap.values()];
+// Orden de la lista de nominaciones de la Academia (en los datos vienen según aparecen las películas).
+// Una categoría que no esté aquí (p. ej. nueva en otra edición) va al final, sin romper nada.
+const CATEGORY_ORDER = [
+	'Mejor película',
+	'Mejor dirección',
+	'Mejor dirección novel',
+	'Mejor guion original',
+	'Mejor guion adaptado',
+	'Mejor música original',
+	'Mejor canción original',
+	'Mejor actriz protagonista',
+	'Mejor actor protagonista',
+	'Mejor actriz de reparto',
+	'Mejor actor de reparto',
+	'Mejor actriz revelación',
+	'Mejor actor revelación',
+	'Mejor dirección de producción',
+	'Mejor dirección de fotografía',
+	'Mejor montaje',
+	'Mejor dirección de arte',
+	'Mejor diseño de vestuario',
+	'Mejor maquillaje y peluquería',
+	'Mejor sonido',
+	'Mejores efectos especiales',
+	'Mejor película de animación',
+	'Mejor película documental',
+	'Mejor película iberoamericana',
+	'Mejor película europea',
+	'Mejor cortometraje de ficción',
+	'Mejor cortometraje documental',
+	'Mejor cortometraje de animación',
+];
+const categoryRank = (nombre: string) => {
+	const rank = CATEGORY_ORDER.indexOf(nombre);
+	return rank === -1 ? CATEGORY_ORDER.length : rank;
+};
+
+export const categories: Category[] = [...categoryMap.values()].sort(
+	(a, b) => categoryRank(a.nombre) - categoryRank(b.nombre),
+);
 export const people: Person[] = [...peopleMap.values()];
 
 export const categorySlug = (nombre: string) => categoryMap.get(nombre)?.slug ?? slugify(nombre);
