@@ -102,6 +102,12 @@ src/pages/               portada, /peliculas, /categorias, /personas, 404 y busc
 src/styles/global.css    tema (colores y tipografías)
 ```
 
+## Licencia
+
+El código de este proyecto se publica bajo la [licencia MIT](LICENSE).
+
+La licencia cubre solo el código. Los pósteres, fotogramas, retratos, sinopsis y biografías proceden de TMDB y pertenecen a sus respectivos titulares; no se pueden reutilizar al amparo de esta licencia.
+
 ## Créditos
 
 Las nominaciones proceden de RTVE. Las imágenes y fichas usan la API de [TMDB](https://www.themoviedb.org/); este sitio no está avalado ni certificado por TMDB. La disponibilidad en plataformas procede de JustWatch.
