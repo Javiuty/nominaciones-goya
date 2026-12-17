@@ -2,6 +2,7 @@
 import { defineConfig, fontProviders } from 'astro/config';
 
 import tailwindcss from '@tailwindcss/vite';
+import sitemap from '@astrojs/sitemap';
 
 // Dirección pública de la web (p. ej. https://goya.midominio.es). Hace falta para
 // que las vistas previas al compartir (Open Graph) lleven URL absolutas.
@@ -16,6 +17,8 @@ const { SITE_URL } = process.env;
 // https://astro.build/config
 export default defineConfig({
   site: SITE_URL || undefined,
+  // sitemap-index.xml para Google (necesita `site`); robots.txt lo enlaza (src/pages/robots.txt.ts)
+  integrations: [sitemap()],
   fonts: [
     {
       provider: fontProviders.fontsource(),

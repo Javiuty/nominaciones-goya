@@ -3,6 +3,7 @@ import Layout from '../../layouts/Layout.astro';
 import Backdrop from '../../components/Backdrop.astro';
 import Poster from '../../components/Poster.astro';
 import Trailer from '../../components/Trailer.astro';
+import { ogImageFor } from '../../lib/og';
 import {
 	awardsLabel,
 	categorySlug,
@@ -31,6 +32,8 @@ interface Props {
 
 const { film, prev, next } = Astro.props;
 const info = film.tmdb;
+// Vista previa al compartir: el fotograma de la película
+const ogImage = await ogImageFor([film.slug]);
 
 const facts = info
 	? [
@@ -59,6 +62,7 @@ const linkClass =
 
 <Layout
 	title={film.pelicula}
+	image={ogImage}
 	description={`${film.pelicula}: ${nominationsLabel(film.nominaciones)} a los Premios Goya 2027.${info?.sinopsis ? ` ${info.sinopsis.slice(0, 110)}…` : ''}`}
 >
 	<div class="relative isolate">

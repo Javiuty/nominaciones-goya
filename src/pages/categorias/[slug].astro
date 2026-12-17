@@ -1,6 +1,7 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import PosterCard from '../../components/PosterCard.astro';
+import { ogImageFor } from '../../lib/og';
 import { categories, nominationsLabel, shortCategory, type Category } from '../../lib/goya';
 
 export function getStaticPaths() {
@@ -27,10 +28,18 @@ const entries = category.entradas.map((entry) => {
 	return { ...entry, first };
 });
 const winner = entries.find((entry) => entry.ganador);
+
+// Vista previa al compartir: la ganadora si ya la hay; si no, la finalista con más nominaciones
+const ogImage = await ogImageFor(
+	[...entries]
+		.sort((a, b) => Number(b.ganador) - Number(a.ganador) || b.film.nominaciones - a.film.nominaciones)
+		.map((entry) => entry.film.slug),
+);
 ---
 
 <Layout
 	title={category.nombre}
+	image={ogImage}
 	description={`Nominados a ${category.nombre} en los Premios Goya 2027.`}
 >
 	<section class="mx-auto max-w-7xl px-5 pt-10 sm:px-8 sm:pt-16">

@@ -2,6 +2,7 @@
 import Layout from '../../layouts/Layout.astro';
 import Portrait from '../../components/Portrait.astro';
 import PosterCard from '../../components/PosterCard.astro';
+import { ogImageFor } from '../../lib/og';
 import { categorySlug, filmByTmdbId, formatDate, nominationsLabel, people, shortCategory, type Person } from '../../lib/goya';
 
 export function getStaticPaths() {
@@ -14,6 +15,8 @@ interface Props {
 
 const { person } = Astro.props;
 const info = person.tmdb;
+// Vista previa al compartir: el fotograma de su película (la primera con fotograma)
+const ogImage = await ogImageFor(person.nominaciones.map(({ film }) => film.slug));
 
 const departments: Record<string, string> = { Acting: 'Interpretación', Directing: 'Dirección', Writing: 'Guion' };
 const facts = info
@@ -36,6 +39,7 @@ for (const { film, categoria, ganador } of person.nominaciones) {
 
 <Layout
 	title={person.nombre}
+	image={ogImage}
 	description={`${person.nombre}: ${nominationsLabel(person.nominaciones.length)} a los Premios Goya 2027.`}
 >
 	<article class="mx-auto max-w-7xl px-5 pt-10 sm:px-8 sm:pt-16">

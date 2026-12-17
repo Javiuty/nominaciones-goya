@@ -7,7 +7,7 @@ import { edition } from '../lib/goya';
 interface Props {
 	title?: string;
 	description?: string;
-	/** Imagen de vista previa al compartir (ruta dentro de public/, 1200×630). */
+	/** Imagen de vista previa al compartir, 1200×630: ruta en public/ o la que da src/lib/og.ts. Sin ella, og.jpg. */
 	image?: string;
 }
 
